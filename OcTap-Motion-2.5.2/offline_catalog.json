@@ -1,0 +1,83 @@
+{
+  "format": "octap-motion-offline-catalog-v1",
+  "packages": [
+    {
+      "feature": "video",
+      "environment": "gvhmr-1.6.1-py311-cu128",
+      "version": "1.0.0",
+      "manifest_sha256": "ad39cba77d02636ec26d649d3f83c80d50710b3e2ba3f5f83da316ec4ad95a93"
+    },
+    {
+      "feature": "hands",
+      "environment": "mediapipe-0.10.21-py311",
+      "version": "1.0.0",
+      "manifest_sha256": "38517a81da6063e241db18ff188d2f0f5b1422d954594261e502b60a475d747f"
+    },
+    {
+      "feature": "text",
+      "environment": "kimodo-soma30-75ed52d2",
+      "version": "1.0.0",
+      "manifest_sha256": "68d71cee12c3814440163038a87c67a4599f8d8959d903f98ae1d7b963e60f55"
+    },
+    {
+      "feature": "smplx",
+      "environment": "smplx-neutral-10475",
+      "version": "1.0.0",
+      "manifest_sha256": "bb2b52b5f3409c1e779beb3519e92fbee4a6a34271f0a0bdd0fce5b23af669d4"
+    },
+    {
+      "feature": "library",
+      "environment": "motion-library-v1",
+      "version": "1.0.0",
+      "manifest_sha256": "9746de30220b4a3e820abe04040281043b297d502fb58ed45217aba1a9e8d3f8"
+    },
+    {
+      "feature": "library",
+      "environment": "motion-library-v1",
+      "version": "1.0.1",
+      "manifest_sha256": "8c4a207baea5dca2df0eab5f73cf09ad11a21025a7002c109590aecae08cae1c"
+    },
+    {
+      "feature": "interaction",
+      "environment": "closeint-0904267-hmr2b-samurai",
+      "version": "1.0.0",
+      "manifest_sha256": "db005c53d4fadaa7ecd0b36c524de46a43fe72ca6c749afa233a4a0e6572b11f"
+    },
+    {
+      "feature": "interaction_pose",
+      "environment": "vitpose-h-coco-50e33f40",
+      "version": "1.0.0",
+      "manifest_sha256": "7fa247828347181ab1f5308406a49e6c672adbfd7f534ea6ddc0682af3b944a1"
+    },
+    {
+      "feature": "identity",
+      "environment": "osnet-msmt17-48df972f",
+      "version": "1.0.0",
+      "manifest_sha256": "f3b2cfc963e68efd4562277f9bcb0b6340b8063b7fce15367193e7e01896897d"
+    },
+    {
+      "feature": "camera",
+      "environment": "da3-base-3d835ec1-py311",
+      "version": "1.0.0",
+      "manifest_sha256": "ed3f3e0826fd4a7929255cb463a1b2da60363659751d0012c4cd8baee5612f4a"
+    },
+    {
+      "feature": "ort_compat",
+      "environment": "onnxruntime-gpu-1.21.0-cp311-win-amd64",
+      "version": "1.0.0",
+      "manifest_sha256": "a44aaf9694d4b31cccac41ac07a85221170bc195611e54d4539d601a0a6c725f"
+    },
+    {
+      "feature": "semantics",
+      "environment": "qwen2.5-vl-7b-nf4-transformers4576",
+      "version": "1.0.0",
+      "manifest_sha256": "306c02da55fc4d0b3754d42f5287d519c929eaf08e9c934884b268d726437e9b"
+    },
+    {
+      "feature": "motionbricks",
+      "environment": "motionbricks-soma-0.2.0-856419dc72ae",
+      "version": "1.0.0",
+      "manifest_sha256": "a0efdbd2d14b665bd4c31aef3ca0b5fe1af0bc52d13876a56dd96e36bd277c79"
+    }
+  ]
+}

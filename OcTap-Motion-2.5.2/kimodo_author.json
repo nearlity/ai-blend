@@ -1,0 +1,15 @@
+{
+  "contract": "octap-kimodo-author-v1",
+  "max_frames": 1800,
+  "sequence": true,
+  "conditions": true,
+  "continuation": true,
+  "filename": "kimodo_author.exe",
+  "sha256": "39decdca29341d37fca1688b0d825cf282de4dbf88aa3e74f103fa682fa16cc2",
+  "source_commit": "75ed52d2d3ec767a9bac79d11060b65d99f61a89",
+  "ggml_commit": "8c63e70982c95ceb862e3a1073a2c1beef75d60a",
+  "authoring_source": {
+    "author.cpp": "ac0c2a11d419b2090b36c961368920a6b49a5a3488386b55d29b0fa825d4958b",
+    "CMakeLists.txt": "ebf4b5e1ab8baf45e4771f92e2ad893a1213a62999f3a4a359109a4c91a3d1e4"
+  }
+}

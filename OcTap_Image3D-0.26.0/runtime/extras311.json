@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "python_minor": 11,
+  "converter": {
+    "dependencies": [
+      {
+        "name": "onnx",
+        "version": "1.23.2",
+        "wheel": "onnx-1.23.2-cp311-cp311-win_amd64.whl",
+        "size": 7875390,
+        "sha256": "a40265d62b7a614041593e11370d316880f9628eb5a0d49d9028c9c0e7f1cc08",
+        "url": "https://files.pythonhosted.org/packages/81/0d/3aaf8f1fea3430282bd65acb3808d80fbdfeb90f20cfecb4072604e37ca6/onnx-1.23.2-cp311-cp311-win_amd64.whl"
+      },
+      {
+        "name": "ml_dtypes",
+        "version": "0.6.0",
+        "wheel": "ml_dtypes-0.6.0-cp311-cp311-win_amd64.whl",
+        "size": 433670,
+        "sha256": "3035518e3e19add1a4cac9236ab22888b208a4074912514313ccb2d6d242cde8",
+        "url": "https://files.pythonhosted.org/packages/07/23/8870bb62d6e499d6bcbc1242b9f11689bae00a3d39d3684a9aefad8b6ee6/ml_dtypes-0.6.0-cp311-cp311-win_amd64.whl"
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0",
+        "wheel": "typing_extensions-4.16.0-py3-none-any.whl",
+        "size": 45571,
+        "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+        "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl"
+      },
+      {
+        "name": "onnxconverter-common",
+        "version": "1.16.0",
+        "wheel": "onnxconverter_common-1.16.0-py2.py3-none-any.whl",
+        "size": 89511,
+        "sha256": "df39ee96f17fff119dff10dd245467651b60b9e8a96020eb93402239794852f7",
+        "url": "https://files.pythonhosted.org/packages/4a/67/8dca1868a6e226f8d3f7d666cb6a48b79a60aad5267b16b24627cd8d9eb8/onnxconverter_common-1.16.0-py2.py3-none-any.whl"
+      },
+      {
+        "name": "numpy",
+        "version": "2.2.6",
+        "wheel": "numpy-2.2.6-cp311-cp311-win_amd64.whl",
+        "size": 12907455,
+        "sha256": "e8213002e427c69c45a52bbd94163084025f533a55a59d6f9c5b820774ef3303",
+        "metadata_url": "https://pypi.org/pypi/numpy/2.2.6/json",
+        "url": "https://files.pythonhosted.org/packages/31/0a/f354fb7176b81747d870f7991dc763e157a934c717b67b58456bc63da3df/numpy-2.2.6-cp311-cp311-win_amd64.whl"
+      },
+      {
+        "name": "packaging",
+        "version": "25.0",
+        "wheel": "packaging-25.0-py3-none-any.whl",
+        "size": 66469,
+        "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484",
+        "metadata_url": "https://pypi.org/pypi/packaging/25.0/json",
+        "url": "https://files.pythonhosted.org/packages/20/12/38679034af332785aac8774540895e234f4d07f7545804097de4b666afd8/packaging-25.0-py3-none-any.whl"
+      },
+      {
+        "name": "protobuf",
+        "version": "6.33.0",
+        "wheel": "protobuf-6.33.0-cp310-abi3-win_amd64.whl",
+        "size": 436882,
+        "sha256": "9a031d10f703f03768f2743a1c403af050b6ae1f3480e9c140f39c45f81b13ee",
+        "metadata_url": "https://pypi.org/pypi/protobuf/6.33.0/json",
+        "url": "https://files.pythonhosted.org/packages/7b/c6/7a465f1825872c55e0341ff4a80198743f73b69ce5d43ab18043699d1d81/protobuf-6.33.0-cp310-abi3-win_amd64.whl"
+      },
+      {
+        "name": "pip",
+        "version": "25.3",
+        "wheel": "pip-25.3-py3-none-any.whl",
+        "size": 1778622,
+        "sha256": "9655943313a94722b7774661c21049070f6bbb0a1516bf02f7c8d5d9201514cd",
+        "metadata_url": "https://pypi.org/pypi/pip/25.3/json",
+        "url": "https://files.pythonhosted.org/packages/44/3c/d717024885424591d5376220b5e836c2d5293ce2011523c9de23ff7bf068/pip-25.3-py3-none-any.whl"
+      }
+    ],
+    "licenses": {
+      "onnx": "Apache-2.0",
+      "ml_dtypes": "Apache-2.0",
+      "typing_extensions": "PSF-2.0",
+      "onnxconverter-common": "MIT"
+    }
+  },
+  "background_fp16": {
+    "id": "birefnet-lite-tiny-general-fp16",
+    "source_id": "birefnet-lite-tiny-general",
+    "source_revision": "v1-asset186739942-epoch232",
+    "source_sha256": "5600024376f572a557870a5eb0afb1e5961636bef4e1e22132025467d0f03333",
+    "filename": "BiRefNet-general-bb_swin_v1_tiny-epoch_232.fp16.onnx",
+    "size": 114538787,
+    "sha256": "311cfd8088ee71224ba0687b00dfad1ed28fc05aae0ce64e87965cc3d4b29d6a",
+    "recipe": "onnxconverter_common.float16.convert_float_to_float16(model, keep_io_types=True)",
+    "license": "MIT (derived from BiRefNet weights)",
+    "measured": "RTX 3080 Ti DirectML: 0.15 s/run, +5.2 GiB vs fp32 0.22 s, +10.1 GiB; IoU@0.5 0.98-0.9999"
+  },
+  "upscale": {
+    "id": "realesr-general-x4v3",
+    "revision": "8e7094416ad91ec7477e968d348cd78742e20dc6",
+    "filename": "realesr-general-x4v3.onnx",
+    "size": 4945202,
+    "sha256": "4ca39b3a965ecab832861860f046400bdac7727e10f40cc75ab2393104346e08",
+    "url": "https://raw.githubusercontent.com/ningtoba/Browsersnip-Upscale/8e7094416ad91ec7477e968d348cd78742e20dc6/public/models/realesr-general-x4v3.onnx",
+    "source_url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-general-x4v3.pth",
+    "source_sha256": "8dc7edb9ac80ccdc30c3a5dca6616509367f05fbc184ad95b731f05bece96292",
+    "source_docs": "https://github.com/xinntao/Real-ESRGAN/blob/v0.3.0/docs/model_zoo.md",
+    "export_source": "https://github.com/ningtoba/Browsersnip-Upscale/blob/8e7094416ad91ec7477e968d348cd78742e20dc6/scripts/export_onnx.py",
+    "weights_license": "BSD-3-Clause",
+    "weights_license_url": "https://github.com/xinntao/Real-ESRGAN/blob/v0.3.0/LICENSE",
+    "contract": "opset18 float32 RGB 0..1 NCHW input -> 4x output; SRVGGNetCompact 32 conv; alpha is resampled separately"
+  },
+  "depth_high": {
+    "id": "moge-2-vitb-normal",
+    "revision": "2d247a122ada42ce700fe59273cd62e076da1f32",
+    "filename": "model.onnx",
+    "size": 419411850,
+    "sha256": "bbf14e07a30f11e69d36ab861590123f5598ababcbc8946a063eb4a966f35a21",
+    "url": "https://huggingface.co/Ruicheng/moge-2-vitb-normal-onnx/resolve/2d247a122ada42ce700fe59273cd62e076da1f32/model.onnx",
+    "weights_license": "MIT",
+    "weights_license_url": "https://huggingface.co/Ruicheng/moge-2-vitb-normal/blob/ca5f0e07ff01d3e5a364c1d954ed12ee1814b368/README.md",
+    "code_license": "MIT; bundled DINOv2 Apache-2.0"
+  }
+}

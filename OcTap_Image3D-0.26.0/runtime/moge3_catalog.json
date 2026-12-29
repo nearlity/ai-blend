@@ -1,0 +1,1520 @@
+{
+  "schema_version": 1,
+  "runtime_id": "image-scene-builder-moge3-runtime-v1",
+  "provider": "PyTorchCUDA",
+  "platform": "win_amd64",
+  "python": {
+    "major": 3,
+    "minor": 11,
+    "bits": 64
+  },
+  "cuda": "12.8",
+  "python_runtime": {
+    "version": "3.11.9",
+    "url": "https://api.nuget.org/v3-flatcontainer/python/3.11.9/python.3.11.9.nupkg",
+    "size": 17478009,
+    "sha256": "9283876d58c017e0e846f95b490da3bca0fc0a6ee1134b2870677cfb7eec3c67",
+    "python": "python/tools/python.exe",
+    "include": "python/tools/include",
+    "libs": "python/tools/libs",
+    "license": "PSF-2.0",
+    "license_file": "python/tools/LICENSE.txt",
+    "filename": "python.3.11.9.nupkg",
+    "required_files": {
+      "tools/python.exe": {
+        "size": 103192,
+        "sha256": "5f7b89a612c9b8af1d6456cdfcd1dbe5ca630849e79aebced9bee9a6694952ec"
+      },
+      "tools/include/Python.h": {
+        "size": 2963,
+        "sha256": "95c2b86df38ab7e696229feb3bb5b9ad7754afed6d0f585dcf65c2601e12fd45"
+      },
+      "tools/libs/python311.lib": {
+        "size": 360632,
+        "sha256": "e46f77c9c93172d4df1d959b86fe94c49b239271da8f7bebcb374eb8e08ca33d"
+      },
+      "tools/LICENSE.txt": {
+        "size": 36874,
+        "sha256": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419"
+      }
+    }
+  },
+  "dependencies": [
+    {
+      "name": "anyio",
+      "version": "4.15.1",
+      "wheel": "anyio-4.15.1-py3-none-any.whl",
+      "size": 132079,
+      "sha256": "6152fdbbf9a77fdec97731721bebf7c4c44f7c29b424b0065826173efc7ed101",
+      "url": "https://files.pythonhosted.org/packages/12/b8/4bd346e22b28902df4d651910f5242c28d84e4a5c2435ca5c3f797ed7e2e/anyio-4.15.1-py3-none-any.whl",
+      "license_expression": "MIT"
+    },
+    {
+      "name": "click",
+      "version": "8.5.0",
+      "wheel": "click-8.5.0-py3-none-any.whl",
+      "size": 125251,
+      "sha256": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360",
+      "url": "https://files.pythonhosted.org/packages/58/50/6c0d534c5f134586a8e1ba4e330569e32f057e33372ae556463212fb4cd3/click-8.5.0-py3-none-any.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "wheel": "colorama-0.4.6-py2.py3-none-any.whl",
+      "size": 25335,
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "filelock",
+      "version": "4.2.4",
+      "wheel": "filelock-4.2.4-py3-none-any.whl",
+      "size": 162475,
+      "sha256": "301241438c57936ef93f4243a94f2559022268bfcf9b375a9a72eb0f8db8358e",
+      "url": "https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl",
+      "license_expression": "MIT"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "wheel": "fsspec-2026.9.0-py3-none-any.whl",
+      "size": 221738,
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+      "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "wheel": "h11-0.16.0-py3-none-any.whl",
+      "size": 37515,
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.7.0",
+      "wheel": "hf_xet-1.7.0-cp38-abi3-win_amd64.whl",
+      "size": 3822644,
+      "sha256": "2b7bb5727889b0f2436dbaaad8fc4c3e66b8240d992716989e0c086b4278b1bc",
+      "url": "https://files.pythonhosted.org/packages/4d/59/b35106dfa71b6eef605dc88bd038fe99c7f86fb132a15b60d0bf2f235b2c/hf_xet-1.7.0-cp38-abi3-win_amd64.whl",
+      "license_expression": "Apache-2.0"
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.16.0",
+      "wheel": "httpcore2-2.16.0-py3-none-any.whl",
+      "size": 85070,
+      "sha256": "5c4358319f2602d984ad93182c9fee5160f22e9da7babdda870a5e7c4e2dc34f",
+      "url": "https://files.pythonhosted.org/packages/af/c2/ce417c397afa5181f0e3c6ff01a4d01639414e1adef08730d97571297151/httpcore2-2.16.0-py3-none-any.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "httpx2",
+      "version": "2.16.0",
+      "wheel": "httpx2-2.16.0-py3-none-any.whl",
+      "size": 97880,
+      "sha256": "fd2c5d7909e8d86fe92d53020c310ca0e4e431b838c207c5754b9bbf0308d49a",
+      "url": "https://files.pythonhosted.org/packages/7b/3d/2e4bc4fd1ef9770871669adb348d612a6e4786b303a23f9935b81c48dd60/httpx2-2.16.0-py3-none-any.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "2.3.0",
+      "wheel": "huggingface_hub-2.3.0-py3-none-any.whl",
+      "size": 855161,
+      "sha256": "5da369600233568a126eb5578754935b2add9446b42d9e2fc0927d56840ac1a5",
+      "url": "https://files.pythonhosted.org/packages/c7/89/5f6ef1162d0323f167b6baab04d1b4bd6a946161a8af6d86f622d9d79aa1/huggingface_hub-2.3.0-py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "wheel": "idna-3.20-py3-none-any.whl",
+      "size": 69583,
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+      "url": "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "jinja2",
+      "version": "3.1.6",
+      "wheel": "jinja2-3.1.6-py3-none-any.whl",
+      "size": 134899,
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "wheel": "markupsafe-3.0.4-cp311-cp311-win_amd64.whl",
+      "size": 14328,
+      "sha256": "fdb4ca07ab75ffadab4a8b135ad59cdbb3156b99310f3d565370da74a15d6bd3",
+      "url": "https://files.pythonhosted.org/packages/91/89/f2b509f7bf79352e40117824c1070dbeafd4df67031d3fa98165a3134228/markupsafe-3.0.4-cp311-cp311-win_amd64.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "wheel": "mpmath-1.3.0-py3-none-any.whl",
+      "size": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1",
+      "wheel": "networkx-3.6.1-py3-none-any.whl",
+      "size": 2068504,
+      "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762",
+      "url": "https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "numpy",
+      "version": "2.2.6",
+      "wheel": "numpy-2.2.6-cp311-cp311-win_amd64.whl",
+      "size": 12907455,
+      "sha256": "e8213002e427c69c45a52bbd94163084025f533a55a59d6f9c5b820774ef3303",
+      "url": "https://files.pythonhosted.org/packages/31/0a/f354fb7176b81747d870f7991dc763e157a934c717b67b58456bc63da3df/numpy-2.2.6-cp311-cp311-win_amd64.whl",
+      "license_expression": null
+    },
+    {
+      "name": "opencv-python-headless",
+      "version": "5.0.0.93",
+      "wheel": "opencv_python_headless-5.0.0.93-cp37-abi3-win_amd64.whl",
+      "size": 43825962,
+      "sha256": "829717b6a95554f273e49e357cee3b3a2a26b6f4842fbc1bed2b45bdd8f87e0e",
+      "url": "https://files.pythonhosted.org/packages/b8/88/763b967f7efd7226b82c9fae16d560cba049b1f0c036647e65c610fd636e/opencv_python_headless-5.0.0.93-cp37-abi3-win_amd64.whl",
+      "license_expression": null
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "wheel": "packaging-26.3-py3-none-any.whl",
+      "size": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "url": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl",
+      "license_expression": "Apache-2.0 OR BSD-2-Clause"
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "wheel": "pillow-13.0.0-cp311-cp311-win_amd64.whl",
+      "size": 7278471,
+      "sha256": "d7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3",
+      "url": "https://files.pythonhosted.org/packages/7d/f6/6e2d96413e4c9dbec12ea584d9e646d602877d4cce3ea669099f959deac6/pillow-13.0.0-cp311-cp311-win_amd64.whl",
+      "license_expression": "MIT-CMU"
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "wheel": "pyyaml-6.0.3-cp311-cp311-win_amd64.whl",
+      "size": 158763,
+      "sha256": "9f3bfb4965eb874431221a3ff3fdcddc7e74e3b07799e0e84ca4a0f867d449bf",
+      "url": "https://files.pythonhosted.org/packages/da/e3/ea007450a105ae919a72393cb06f122f288ef60bba2dc64b26e2646fa315/pyyaml-6.0.3-cp311-cp311-win_amd64.whl",
+      "license_expression": null
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.1",
+      "wheel": "scipy-1.17.1-cp311-cp311-win_amd64.whl",
+      "size": 36607512,
+      "sha256": "d30e57c72013c2a4fe441c2fcb8e77b14e152ad48b5464858e07e2ad9fbfceff",
+      "url": "https://files.pythonhosted.org/packages/95/da/0d1df507cf574b3f224ccc3d45244c9a1d732c81dcb26b1e8a766ae271a8/scipy-1.17.1-cp311-cp311-win_amd64.whl",
+      "license_expression": null
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "wheel": "setuptools-84.2.1-py3-none-any.whl",
+      "size": 876263,
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+      "license_expression": "MIT"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "wheel": "sympy-1.14.0-py3-none-any.whl",
+      "size": 6299353,
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "wheel": "tqdm-4.70.1-py3-none-any.whl",
+      "size": 80199,
+      "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+      "url": "https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "triton-windows",
+      "version": "3.4.0.post21",
+      "wheel": "triton_windows-3.4.0.post21-cp311-cp311-win_amd64.whl",
+      "size": 42674137,
+      "sha256": "2740d13717bb1d38b77fb8e29e78c3be2ec3e89e8bba624d90abb554e0158cc6",
+      "url": "https://files.pythonhosted.org/packages/12/a4/b1ea37c934929f0782d8fd8acb26e3d7c8520dbe07a89af4d17f47ece9c1/triton_windows-3.4.0.post21-cp311-cp311-win_amd64.whl",
+      "license_expression": null
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "wheel": "truststore-0.10.5-py3-none-any.whl",
+      "size": 19017,
+      "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+      "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+      "license_expression": "MIT"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "wheel": "typing_extensions-4.16.0-py3-none-any.whl",
+      "size": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+      "license_expression": "PSF-2.0"
+    },
+    {
+      "name": "wheel",
+      "version": "0.48.0",
+      "wheel": "wheel-0.48.0-py3-none-any.whl",
+      "size": 33320,
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "url": "https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl",
+      "license_expression": "MIT"
+    },
+    {
+      "name": "torch",
+      "version": "2.8.0+cu128",
+      "wheel": "torch-2.8.0+cu128-cp311-cp311-win_amd64.whl",
+      "size": 3461420395,
+      "sha256": "34c55443aafd31046a7963b63d30bc3b628ee4a704f826796c865fdfd05bb596",
+      "url": "https://download-r2.pytorch.org/whl/cu128/torch-2.8.0%2Bcu128-cp311-cp311-win_amd64.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.23.0+cu128",
+      "wheel": "torchvision-0.23.0+cu128-cp311-cp311-win_amd64.whl",
+      "size": 7539965,
+      "sha256": "70b3d8bfe04438006ec880c162b0e3aaac90c48b759aa41638dd714c732b182c",
+      "url": "https://download-r2.pytorch.org/whl/cu128/torchvision-0.23.0%2Bcu128-cp311-cp311-win_amd64.whl",
+      "license_expression": "BSD-3-Clause"
+    }
+  ],
+  "sources": [
+    {
+      "repository": "https://github.com/microsoft/MoGe",
+      "revision": "74fbce054ebed49800de42d0ad0e83495065719a",
+      "url": "https://codeload.github.com/microsoft/MoGe/zip/74fbce054ebed49800de42d0ad0e83495065719a",
+      "filename": "moge-74fbce054ebed49800de42d0ad0e83495065719a.zip",
+      "size": 11600986,
+      "sha256": "c256a67674c7779ef5e873199353ecff507b9430e4cea5fedfbfce23ceb68035",
+      "archive_prefix": "MoGe-74fbce054ebed49800de42d0ad0e83495065719a",
+      "license": "MIT",
+      "id": "moge",
+      "files": {
+        ".gitignore": {
+          "size": 7107,
+          "sha256": "1512612002ba8918b5cc7503798fcf3f02d27f066e149562990d1eef7c8ace1f"
+        },
+        "CHANGELOG.md": {
+          "size": 1635,
+          "sha256": "25dd1fb896e0f0e2cb64a38a40940784667c82f105a53f845831b615fd10ccb5"
+        },
+        "CODE_OF_CONDUCT.md": {
+          "size": 444,
+          "sha256": "9daeae709a0bd71bcfd1c96dc5822ecec5210327eff929da64b0ae7f8faf1444"
+        },
+        "LICENSE": {
+          "size": 12500,
+          "sha256": "ad7d951c80c5fc2b2bce035f2041bc0a0dbf9028c8ecc4c9a8e1fba8130b6b59"
+        },
+        "README.md": {
+          "size": 15822,
+          "sha256": "b940dbb7c39bdc96cdd9a707b0ec7c19733c8ef92681b734ac4d9393adad5c21"
+        },
+        "SECURITY.md": {
+          "size": 2656,
+          "sha256": "7b6976eec43edfa68b79a459dd089c56b7a395916dbf1a01bd11e6d86e12128f"
+        },
+        "SUPPORT.md": {
+          "size": 1244,
+          "sha256": "149773411caf2c59cb1a6bfb2c6f070d1d054f1f018e7a80be319a8c384eeaf5"
+        },
+        "assets/normal_comaprison.jpg": {
+          "size": 2552556,
+          "sha256": "c653f5e14d29ede3964aa038d9c9529c18de71cacc8aee34cfddf215589c5ebe"
+        },
+        "assets/overview_simplified.png": {
+          "size": 414314,
+          "sha256": "7025a671e863bddbc22e79dc3e2eca8b7aeaf35fe93f6ef7f2b18f4fc9e093e6"
+        },
+        "assets/panorama_pipeline.png": {
+          "size": 738233,
+          "sha256": "ed28c5309162bddda016ca600307ecc73f7e6415f9eaaefb9f6fffadf6951aaa"
+        },
+        "baselines/da_v2.py": {
+          "size": 3955,
+          "sha256": "897958984c030b2388c9801aa25053cd1bf1dd3be98bb4c131e8826d38685ae2"
+        },
+        "baselines/da_v2_metric.py": {
+          "size": 4472,
+          "sha256": "d339b3e229b57601a28491cde80a93968826989a76251cbe4f7eff1ee87a49ee"
+        },
+        "baselines/metric3d_v2.py": {
+          "size": 5024,
+          "sha256": "7f40a3f200f84947b30003d70f539da6f5e8242413b06d0edeef69977eb97d33"
+        },
+        "baselines/moge.py": {
+          "size": 4687,
+          "sha256": "3e7ad4d0a36583799a68760db2d47659f1ab27bd526dbc42771de1fda547eccf"
+        },
+        "configs/eval/benchmarks/ddad.json": {
+          "size": 177,
+          "sha256": "a9454935f6472a42bc27c263b583123b1d85e2ca0e2df568c452c44c3c2a4278"
+        },
+        "configs/eval/benchmarks/diode.json": {
+          "size": 179,
+          "sha256": "4a0bd101ad63377ec76253fd07f15ef92d5f08aff1f47051f7b65f062d77f9b2"
+        },
+        "configs/eval/benchmarks/eth3d.json": {
+          "size": 205,
+          "sha256": "e32f1d7a6377b2e468d172b560b17e6dd674cddc94437644ba42ef1398c75f4f"
+        },
+        "configs/eval/benchmarks/gso.json": {
+          "size": 130,
+          "sha256": "54e8f7bc4243541c42d79c5fbbf6f5e727b48d6633e73587978ec4ce43d241b9"
+        },
+        "configs/eval/benchmarks/hammer.json": {
+          "size": 198,
+          "sha256": "aaf6ea2c6fc4a82b2c37428539c89d9dc18e77e481b9c78ab0f55826fdabb252"
+        },
+        "configs/eval/benchmarks/ibims-1.json": {
+          "size": 218,
+          "sha256": "07563ed0059bfcc2ea2a46bd4362bfc0816ffe5455d1c0d87c082e2cfdbc7d19"
+        },
+        "configs/eval/benchmarks/kitti.json": {
+          "size": 163,
+          "sha256": "caf8893ff50bbeb7f8b1e41c524d07508ca88853c3dd6a8d184fe8bee1cd919e"
+        },
+        "configs/eval/benchmarks/nyu.json": {
+          "size": 134,
+          "sha256": "0bb9b1ee087944ae05a0b393e80f35026b9abfe7057df258a8c8e50dddda63ec"
+        },
+        "configs/eval/benchmarks/sintel.json": {
+          "size": 220,
+          "sha256": "6390b8aa7e6ff49a3b22fad4fd5ae4bd4c6a192baa60dfd5615851265a1bec19"
+        },
+        "configs/eval/benchmarks/spring.json": {
+          "size": 272,
+          "sha256": "371dffae9a32f193e28f0c0d2014212b0510c69049ee0bcdffd99d7ed1170042"
+        },
+        "configs/eval/benchmarks/synth4k.json": {
+          "size": 262,
+          "sha256": "10e6477ce8fc27a79419f03adfb742ffa391c589940b8b83a5eea49259b55119"
+        },
+        "configs/eval/moge2.json": {
+          "size": 1886,
+          "sha256": "910154c6680a9ffcf2d58fde9ce246be75097c7cc3989820bb9de2e4be6c353c"
+        },
+        "configs/eval/moge3.json": {
+          "size": 1909,
+          "sha256": "d7d95099fbe7571eb4e0315b9627e707785f2eacfa03e1e178fd3f17e173c5b6"
+        },
+        "configs/train/v1.json": {
+          "size": 6683,
+          "sha256": "718eaf754f25479130f203fb5bf6dc8c58e048f3876a5c5cb69865e07905364b"
+        },
+        "configs/train/v2.json": {
+          "size": 23459,
+          "sha256": "e913609fd36fc3861a64964e2816686595cacfadeb14700d226c5008cc1f3e35"
+        },
+        "configs/train/v3.json": {
+          "size": 30193,
+          "sha256": "f064d8c5f2e768a883926ff7ef5740f8e838c5fb9ca24d669b7022b1c83152c9"
+        },
+        "docs/eval.md": {
+          "size": 7267,
+          "sha256": "505bf13628336b1f2ee44f39074f48d476af1bbfe36fbebf0b92dde4ca876973"
+        },
+        "docs/normal.md": {
+          "size": 1143,
+          "sha256": "2a074d5cc140800e1ffbddbc8c23065f6cedf17b7d7fcc38b2422003d97f5a65"
+        },
+        "docs/onnx.md": {
+          "size": 3077,
+          "sha256": "e670ef794ed1d703dfe464894252f3fb1fa0f07bbeef811da60ad11f4a56f39b"
+        },
+        "docs/train.md": {
+          "size": 12011,
+          "sha256": "3132d1f7c87793f02ebdbae232e61fc4d09970ac77944d96c929be53a998153f"
+        },
+        "example_images/01_HouseIndoor.jpg": {
+          "size": 322353,
+          "sha256": "3eb519bc68d4262af0c68166ca69e786cac5f6656a1083f4c585c4a94005c859"
+        },
+        "example_images/02_Office.jpg": {
+          "size": 197508,
+          "sha256": "28767640002f93b703b24a34a6d75ca24b1ef093a19f52ef0f9d3b074ef68c61"
+        },
+        "example_images/03_Traffic.jpg": {
+          "size": 1125098,
+          "sha256": "4fa8b46849dd3de5b3b0a141d6aafe98e190f578ccec0c9dacc440cd8434db11"
+        },
+        "example_images/04_BunnyCake.jpg": {
+          "size": 69126,
+          "sha256": "7ddd187d91ebc2cf626bc51a26e1fc71d478237ce348732ae547f83655f05260"
+        },
+        "example_images/05_Mountain.jpg": {
+          "size": 665958,
+          "sha256": "670d322f6588713f7d9c7349091de0aacb2a5b0b37c7b7433995e110fb2bcfbc"
+        },
+        "example_images/06_MaitreyaBuddha.png": {
+          "size": 1224680,
+          "sha256": "396c5fd722bf5a21b931cbb70b883d6b1d5f9bab439cc426ec2f606fc2b7872d"
+        },
+        "example_images/07_Breads.jpg": {
+          "size": 156435,
+          "sha256": "a95c2cab81412e252ee5a56a6100df31bb83de0f117607ca8476478f7f152a7b"
+        },
+        "example_images/08_CatGirl.png": {
+          "size": 1689759,
+          "sha256": "57fa6d587d598e7a428e8997b86d5c3a06e0e18529bfad8bab78ae03a1f5820f"
+        },
+        "example_images/09_Restaurant.jpg": {
+          "size": 794391,
+          "sha256": "b2bb7b5a1e91a174101109b0976b8ae2a4d6bb7d6eadad6569106ed102d0d5a6"
+        },
+        "example_images/10_MedievalVillage.jpg": {
+          "size": 465285,
+          "sha256": "718ed1aeb1e0010194c5cf0e95371e6a29d45b84e93efbed63ff4cc60e74508b"
+        },
+        "example_images/panorama/Braunschweig_Panoram.jpg": {
+          "size": 562674,
+          "sha256": "abc31b78f03a0b5254f3735bc3201c28d21b6855708f971ce4b6a740dfbddcba"
+        },
+        "moge/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "moge/model/__init__.py": {
+          "size": 621,
+          "sha256": "402d26d194a06b3708a720997c7596721d34fd4f039d893d22a49102ffb37f95"
+        },
+        "moge/model/modules/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "moge/model/modules/conv_stack.py": {
+          "size": 8806,
+          "sha256": "871c8cacf44814a483948a8ffeb6d58ff7b606fcde043b6737a6a786ec4124c3"
+        },
+        "moge/model/modules/dinov2/__init__.py": {
+          "size": 218,
+          "sha256": "0d2b87b7e71c7f7279ccc4b4f8b541d26071425284a0ea01a5a435fac4511cfe"
+        },
+        "moge/model/modules/dinov2/hub/__init__.py": {
+          "size": 195,
+          "sha256": "2932e94a2d67be87b717c49468214c1127be7864aedf37f5891d26be7bc1437f"
+        },
+        "moge/model/modules/dinov2/hub/backbones.py": {
+          "size": 4991,
+          "sha256": "11c3b7e3da2a843ba5953191e8fc2027b37490313dfb315c0d4ad1a0ea31d27d"
+        },
+        "moge/model/modules/dinov2/hub/utils.py": {
+          "size": 1260,
+          "sha256": "c0533919016531b320bf9aef7cd7001249bc8ef8957cdb29246c15b67d5abdf8"
+        },
+        "moge/model/modules/dinov2/layers/__init__.py": {
+          "size": 393,
+          "sha256": "fd1e75383af9bf7d44c28f3ba3c58d48598fc16012665d463ff6178c4dcde188"
+        },
+        "moge/model/modules/dinov2/layers/attention.py": {
+          "size": 1675,
+          "sha256": "69ac7cc7cbf37f3bc0a9a7808af1ec3d4919341e1d1705f0e962b9ac68a63159"
+        },
+        "moge/model/modules/dinov2/layers/block.py": {
+          "size": 4124,
+          "sha256": "62acf7c26453641de811994c4ee03dc7608c3b21b6e22484f09ebd158c12862c"
+        },
+        "moge/model/modules/dinov2/layers/dino_head.py": {
+          "size": 2007,
+          "sha256": "9fdb1fa61c0609dc0876f711f9d0d828c33bf9fd972aab3d9c968d44e16b98d1"
+        },
+        "moge/model/modules/dinov2/layers/drop_path.py": {
+          "size": 1157,
+          "sha256": "b9f8236e86054b9d9a71275efcad2a9ecaa1f86b529d4b8d6109ddb5e806f67a"
+        },
+        "moge/model/modules/dinov2/layers/layer_scale.py": {
+          "size": 820,
+          "sha256": "abb7bbfae152a9de2e6d0961ab5e75c79428e849281bfe50dd07b66b54b485d1"
+        },
+        "moge/model/modules/dinov2/layers/mlp.py": {
+          "size": 1269,
+          "sha256": "255825c73b60a916dd00eb1e38aacbcdbf316e40d6a005efb46e245b7edb43aa"
+        },
+        "moge/model/modules/dinov2/layers/patch_embed.py": {
+          "size": 2829,
+          "sha256": "40da6add3d811198ea3e17cb99cdd4e5cda59e369efbbe3d18d89308618cf142"
+        },
+        "moge/model/modules/dinov2/layers/swiglu_ffn.py": {
+          "size": 2188,
+          "sha256": "4c75f68d902cf497cb51e770ab8720057fa9957dd4c93da83aaf4f8893d14538"
+        },
+        "moge/model/modules/dinov2/models/__init__.py": {
+          "size": 1486,
+          "sha256": "87b360c71997314f41be1c497cc42326fc32617d3a2840f2f19d3795ca8b85ee"
+        },
+        "moge/model/modules/dinov2/models/vision_transformer.py": {
+          "size": 14237,
+          "sha256": "3252299a8de0134f48aa18191ece68092ed62191a5f9589254262f4a6c98ada6"
+        },
+        "moge/model/modules/dinov2/utils/__init__.py": {
+          "size": 195,
+          "sha256": "2932e94a2d67be87b717c49468214c1127be7864aedf37f5891d26be7bc1437f"
+        },
+        "moge/model/modules/dinov2/utils/cluster.py": {
+          "size": 3010,
+          "sha256": "ea195476b1f5316520c07233eb73ff4b0e5fe3f7a2645aacec5b416e7bed157c"
+        },
+        "moge/model/modules/dinov2/utils/config.py": {
+          "size": 2211,
+          "sha256": "588574a78951ccfe7ffaad9ef7cab53d37e837e3ae98cfc1b6a976189073d87c"
+        },
+        "moge/model/modules/dinov2/utils/dtype.py": {
+          "size": 1104,
+          "sha256": "610251537bcf55de8961a17dd625560eae5cfa5082e9382bbd9ded86db92e1c6"
+        },
+        "moge/model/modules/dinov2/utils/param_groups.py": {
+          "size": 3761,
+          "sha256": "ec1daae9eb7c50492091504f97087e3179d46a080d7b7f131967c07cb15cf6d4"
+        },
+        "moge/model/modules/dinov2/utils/utils.py": {
+          "size": 3240,
+          "sha256": "10bfc824fdb00cf0c4afc0a875b5763ad4c5f33ec38c2515b12528307b789305"
+        },
+        "moge/model/modules/dinov2_encoder.py": {
+          "size": 3261,
+          "sha256": "18db83e4198f6bb46eae483295ed4d58c75f752ba5ac2245672d7d2e180c018e"
+        },
+        "moge/model/modules/flex_sparse_blocks.py": {
+          "size": 3846,
+          "sha256": "55f284ee207ad57f39c6d16a3d37dc7242da3332107fa4e69c64ef6bb2dc554e"
+        },
+        "moge/model/modules/mlp.py": {
+          "size": 421,
+          "sha256": "fa31829198b13f83a5cc89d8854bc9de1bc0c34655631f2a69af94d6fbf80eb3"
+        },
+        "moge/model/modules/sparse_unet.py": {
+          "size": 10814,
+          "sha256": "556d52d3f3a4e64063fde540713bc36b8fec042bce8a178bd1a57d845c74aa83"
+        },
+        "moge/model/utils.py": {
+          "size": 2449,
+          "sha256": "efa9338c20543d3b0a736c5d42b846bdcaf3bc5912ffbc594fda71431daf22dd"
+        },
+        "moge/model/v1.py": {
+          "size": 18964,
+          "sha256": "0ecbbc0be149944297efd4d4f8fbd00921e778ace40d308bc4a4dc27397afeef"
+        },
+        "moge/model/v2.py": {
+          "size": 15372,
+          "sha256": "d70c1be8c7c62770a98bbf9e7c84e7c6d536eb1cf31ac78fcc136d36a0eaab3f"
+        },
+        "moge/model/v3.py": {
+          "size": 17454,
+          "sha256": "ef05f98715455e30d730416dd42bc2f8847fab05866df9c10498612f1274b63f"
+        },
+        "moge/scripts/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "moge/scripts/app.py": {
+          "size": 14538,
+          "sha256": "6143a0e670b3f638640c9a95eb7e607dcbd6b6cbe9eab8d096c1b8d513faad69"
+        },
+        "moge/scripts/cli.py": {
+          "size": 785,
+          "sha256": "86419e34bbfd15d0646b1d3821fa68651cb21f316428be862ed1df0a126395d0"
+        },
+        "moge/scripts/eval_baseline.py": {
+          "size": 19673,
+          "sha256": "8646def64d40c70228ea3ad94f068c1e7a3cfcf8ad487e08c4c410e3e9bfdca1"
+        },
+        "moge/scripts/infer.py": {
+          "size": 9569,
+          "sha256": "c92743ad7e2fbe8828bd24ca3b5018ca1a8670538c9e386e4e0a41070f4f856b"
+        },
+        "moge/scripts/infer_baseline.py": {
+          "size": 7629,
+          "sha256": "eb4da94744197ff59bb8f7f392b2b280e89e6dbee498817a2786a4934be79afb"
+        },
+        "moge/scripts/infer_panorama.py": {
+          "size": 8894,
+          "sha256": "901aedfc06ea740de8fd3151db7b34c8eb1007c595206d5e846f77c4f666ff15"
+        },
+        "moge/scripts/vis_data.py": {
+          "size": 3287,
+          "sha256": "80a47b1af86045e7f55f603d0c21dc0ed075e43b3d13e5381c64fa64901e492a"
+        },
+        "moge/test/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "moge/test/baseline.py": {
+          "size": 1825,
+          "sha256": "8f62da7022ab16f3f00556ac38580f085c68477d9200722646c77a78720a0d75"
+        },
+        "moge/test/dataloader.py": {
+          "size": 14487,
+          "sha256": "00d66b43a9e28ec1d60be31f9a01d991dfbbe862e61dfce5aa5541e4a2faa571"
+        },
+        "moge/test/metrics.py": {
+          "size": 31122,
+          "sha256": "c698ab70b9765d1089213581f5395c21e0c9e6cf2968fb9345ffcd3588f25d80"
+        },
+        "moge/train/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "moge/train/checkpoint.py": {
+          "size": 16034,
+          "sha256": "d362bcbf5784fb9abc24da0dc59081de4b191e0e02f612766b591f4feb366e24"
+        },
+        "moge/train/dataloader.py": {
+          "size": 24342,
+          "sha256": "b671334622ef4e74a61af4cdbcf41529b1cc06ac60c9991067be38ef203de2f4"
+        },
+        "moge/train/debug.py": {
+          "size": 8960,
+          "sha256": "c1b1590e622059c4de9275ed0459901a5f590f4cff7ca7f54c67a4e4e141016e"
+        },
+        "moge/train/experiment.py": {
+          "size": 7991,
+          "sha256": "d40c6169a76b11c7f51e7ecea0a1323c78e5abf2276937b831af92354e642305"
+        },
+        "moge/train/losses.py": {
+          "size": 39300,
+          "sha256": "2867fa9bfeeb71a5800d22e23229bd66db651bd39c6d7043cb9860718292f941"
+        },
+        "moge/train/train_moge12.py": {
+          "size": 25691,
+          "sha256": "d0c7637d4dfe398ba9dd7fcf41bc47fe237719dd0b9c6c64eda74024c487a21d"
+        },
+        "moge/train/train_moge3.py": {
+          "size": 36647,
+          "sha256": "09a553ab3f67a1ef15ee190c630f2d191115f602f41fb4e7e2e59549bf9ab6ef"
+        },
+        "moge/train/utils.py": {
+          "size": 20678,
+          "sha256": "1893fe71c5b743e9eef4e235dc6352739c390d58c01144b979b80a7cef709eda"
+        },
+        "moge/train/visualization.py": {
+          "size": 5976,
+          "sha256": "ebd851538e771054b2d5595ea68a7e728649c5ccef7707c6ce40a2b217d03080"
+        },
+        "moge/utils/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "moge/utils/alignment.py": {
+          "size": 27652,
+          "sha256": "fab0ade86ad23ca9787b3ac241d2ff0e86819df0517df94047ad98140c72d513"
+        },
+        "moge/utils/data_augmentation.py": {
+          "size": 11885,
+          "sha256": "a6c177e586239d9b06ca9ff959c8f51607e26d6c8f8592250083474e6bfaf333"
+        },
+        "moge/utils/download.py": {
+          "size": 1971,
+          "sha256": "929fde9df713247927b93807809ffa9b5a49572d6bd5bd1ae57235d2c8f4fc91"
+        },
+        "moge/utils/geometry_numpy.py": {
+          "size": 14906,
+          "sha256": "1e648d22a4f45392d8fbb25ce8e8287e2f62fd0222df4cfa697eaad4509e935b"
+        },
+        "moge/utils/geometry_torch.py": {
+          "size": 16850,
+          "sha256": "1fd013761c30a411dc48b08031925518b980ab53c323a85e9d86e8a95c98c43f"
+        },
+        "moge/utils/gradio_3d_viewer/__init__.py": {
+          "size": 79,
+          "sha256": "ee5e4d3209965af14349d93159b5dde1dfb2750d1529aff1d729265039e60850"
+        },
+        "moge/utils/gradio_3d_viewer/assets/LICENSE": {
+          "size": 1081,
+          "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+        },
+        "moge/utils/gradio_3d_viewer/assets/OrbitControls.js": {
+          "size": 32134,
+          "sha256": "80efaadea4f8a636a65fb0bd08bfef62f3d93a0bb94e2e7500f23176c5c07f4e"
+        },
+        "moge/utils/gradio_3d_viewer/assets/three.module.js": {
+          "size": 1304820,
+          "sha256": "0a3368c165eea773490aec7b77c22de70e3eac288503409256fdbf4d12578416"
+        },
+        "moge/utils/gradio_3d_viewer/gradio_3d_viewer.py": {
+          "size": 4375,
+          "sha256": "6c7af43a32a4c4afc8f8c72391b73d4d236d080d58247499564cd90afae55cdf"
+        },
+        "moge/utils/gradio_3d_viewer/gradio_3d_viewer.pyi": {
+          "size": 4637,
+          "sha256": "80bde981fab6790e706d0e691283df7437dfa29a5b9ab5886426fecf729a2e48"
+        },
+        "moge/utils/gradio_3d_viewer/viewer.html": {
+          "size": 7198,
+          "sha256": "7eead54a113acba4c92430c20f2b47365593823b0b823b136ab830fdc848e913"
+        },
+        "moge/utils/io.py": {
+          "size": 9156,
+          "sha256": "36dcbc1fc933dcd19d2c97d3a7a3d556ce3f3a191055bb4cc6f93168c4ef32ba"
+        },
+        "moge/utils/panorama.py": {
+          "size": 9776,
+          "sha256": "f0bf1b07c3b6c80ea9759595b2bdd41f05a8f38878b43599bdfb48da4c9b5f24"
+        },
+        "moge/utils/tools.py": {
+          "size": 8682,
+          "sha256": "06db2d34227318edb6e5319ad677b84cf6a8b3c6a34e698d6620f3fcfb6899ee"
+        },
+        "moge/utils/vis.py": {
+          "size": 2948,
+          "sha256": "4a3fb22a1dc14171d793961b1ca669b6c906574daf9ca353df41397845b3b47f"
+        },
+        "moge/utils/webfile.py": {
+          "size": 2223,
+          "sha256": "3ffcd69e343b9c867cf52c80ec1923f76478a6e8bda712cc677bfefb077b0777"
+        },
+        "moge/utils/webzipfile.py": {
+          "size": 5131,
+          "sha256": "5e68057dad8f05ecbd08883f2b960211512c28bdb0243d32700ec5102b735668"
+        },
+        "pyproject.toml": {
+          "size": 1986,
+          "sha256": "4762386cdae7b581e259525d4bea811c24e5d05123cb2c4fb8d4daf45b03b580"
+        },
+        "pyrightconfig.json": {
+          "size": 121,
+          "sha256": "b2b2dc093467b72670b2df73dd4e3263c59d6b8aa131cd327438790a57ec4e45"
+        },
+        "requirements.txt": {
+          "size": 671,
+          "sha256": "c087a3903970428bc3361799fcf34cc969cb653b7306b6bad7489f4cf655dc23"
+        },
+        "uv.lock": {
+          "size": 626070,
+          "sha256": "0952778d585a6c2aa3a2aac12ba3e8b36fc1fd09330cad9b2cc871d00fdee86d"
+        }
+      }
+    },
+    {
+      "repository": "https://github.com/JeffreyXiang/FlexGEMM",
+      "revision": "b2fadb29d41846c7981ade6801ffc689fae119cf",
+      "url": "https://codeload.github.com/JeffreyXiang/FlexGEMM/zip/b2fadb29d41846c7981ade6801ffc689fae119cf",
+      "filename": "flex_gemm-b2fadb29d41846c7981ade6801ffc689fae119cf.zip",
+      "size": 607878,
+      "sha256": "2c51087d2e4329c275f580f071087f9d41d46552e33459c5b1aaea4b11460e06",
+      "archive_prefix": "FlexGEMM-b2fadb29d41846c7981ade6801ffc689fae119cf",
+      "license": "MIT",
+      "id": "flex_gemm",
+      "files": {
+        ".gitignore": {
+          "size": 6902,
+          "sha256": "2ee42a8a1ead54db95ba09fcd4d6abcf2e77b449066309f6351a24838e29826a"
+        },
+        "LICENSE": {
+          "size": 1093,
+          "sha256": "d98159921cc2bfa41fff0cea296bd9876ed8fc7b64ae8ef314e5e47c787e705d"
+        },
+        "README.md": {
+          "size": 6918,
+          "sha256": "ad6470f9249510df4700b88f1952759725ebc1d7138ca27ec5f6af984b789f0b"
+        },
+        "assets/benchmark_train_fp16.png": {
+          "size": 131747,
+          "sha256": "ced374438729b7b8cf45faddea8c4e87150cbb0e24422b4b42f8901c4a338ae8"
+        },
+        "assets/benchmark_train_fp32.png": {
+          "size": 179681,
+          "sha256": "c0fc5d80c46da47cac0f1c7d0c75b2f3f666e675029025abdb2688c07ab67f2b"
+        },
+        "assets/benchmark_train_tf32.png": {
+          "size": 133675,
+          "sha256": "2fdb76bae1776ab805e8abac63288578cda22b1ffcb7cbf2ef31ee078f4ef5cd"
+        },
+        "benchmarks/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "benchmarks/bench_amp_submanifold_conv.py": {
+          "size": 7200,
+          "sha256": "d23fcebb3310c697f4fbd0630c9e2d77b2ede8a6bc589884f43f308af6716cc1"
+        },
+        "benchmarks/bench_grid_sample.py": {
+          "size": 6822,
+          "sha256": "4968662f78f0d90868522382083d2700a736c3a9ce37d3222247fafbfc69f06d"
+        },
+        "benchmarks/bench_hashmap.py": {
+          "size": 7602,
+          "sha256": "0cc7026c1985f880d75763751f874eef7daeae6dfced25c323f7a7bd83f35269"
+        },
+        "benchmarks/bench_neighbor_cache.py": {
+          "size": 9994,
+          "sha256": "011eef9503bf58b9ff376423899ee193afae1cfaf731bd708d61034c0a4af8a6"
+        },
+        "benchmarks/bench_sparse_conv.py": {
+          "size": 11860,
+          "sha256": "75df96a01b3648a7a18fd2938347c99291b477dcc570c17016ce5504c01dac20"
+        },
+        "benchmarks/bench_sparse_pool.py": {
+          "size": 5272,
+          "sha256": "feb9476385226c64ed4734ad40f226d6ab1bd28c5e4cfe251a1183b7cd297576"
+        },
+        "benchmarks/bench_submanifold_conv.py": {
+          "size": 15927,
+          "sha256": "744a26e49f01788aa406f1c93b4edae1882a2611947219c5f9f3a789de38e049"
+        },
+        "benchmarks/bench_submanifold_pool.py": {
+          "size": 5825,
+          "sha256": "1d3ac0397ad69ac5903c38c51edc5319e4b2c330c8cc5deec5e3303b71905891"
+        },
+        "benchmarks/bench_upsample.py": {
+          "size": 5789,
+          "sha256": "6e4242f61ad97cb947065dae31065dcfea34bf727d5a4d5e9cb9d4484b199281"
+        },
+        "benchmarks/utils.py": {
+          "size": 4479,
+          "sha256": "5d806c4149c1bb31a37a4bf5236e4eda8e72ec6ea0ea0ae29b6242a6580006a4"
+        },
+        "docs/flex_gemm_2.0_plan.md": {
+          "size": 17290,
+          "sha256": "e96db677d4ed102b36e16c8983c4e8d58c1dbd46b81294a9adb5eeb0c05725db"
+        },
+        "examples/sparse_conv.py": {
+          "size": 1080,
+          "sha256": "fb1a553338d51779955a12aaa5e84aae6e8e82a50e49763b2593863b51d062e2"
+        },
+        "examples/submanifold_conv.py": {
+          "size": 1249,
+          "sha256": "0aec8663c0ff3a9cc6ceef5d1011c39ec68c5dc36b1c90224dce346b0b833a43"
+        },
+        "examples/utils.py": {
+          "size": 1405,
+          "sha256": "a6d77201ba40438fcfaf4d2772f2beb948b0599b895cc7d94e7905756c260a7d"
+        },
+        "flex_gemm/__init__.py": {
+          "size": 203,
+          "sha256": "1afb376e3b1a0613623b2186b27ed039ef803acd8f3a1de5e657fb727ffabd36"
+        },
+        "flex_gemm/autotuner.py": {
+          "size": 25733,
+          "sha256": "a0b7612e62008a373d8a4b6303eee717c7e7256f382e1870e88888060f863364"
+        },
+        "flex_gemm/config.py": {
+          "size": 3847,
+          "sha256": "9972a651220dbaadd91a89a052646da2dcafe26074cae4497847926040a321e4"
+        },
+        "flex_gemm/kernels/__init__.py": {
+          "size": 407,
+          "sha256": "732c3e472ed06664ae14c83615cafff657e69b636a262bdc884e083437783579"
+        },
+        "flex_gemm/kernels/cuda/ext.cpp": {
+          "size": 1957,
+          "sha256": "87e739555f3e364716c8c062b2a0f201b0f6f23fc7852318e38e7f67043db2c0"
+        },
+        "flex_gemm/kernels/cuda/grid_sample/api.h": {
+          "size": 254,
+          "sha256": "fa8b1263c1641f3947c6105c9de680b303d627db3e14cd95964cb6d693a3a91d"
+        },
+        "flex_gemm/kernels/cuda/grid_sample/grid_sample.cu": {
+          "size": 10600,
+          "sha256": "701c0d93b85daf1a117849809fb9d8534f0d330ef48039196e78afa8b679fde2"
+        },
+        "flex_gemm/kernels/cuda/grid_sample/grid_sample.h": {
+          "size": 2328,
+          "sha256": "20456068ddb454e8775ca83fefdc015ba0a1635ff59bbe151a27552aee1152a2"
+        },
+        "flex_gemm/kernels/cuda/hash/api.h": {
+          "size": 3589,
+          "sha256": "6a845164de8564ff2fdf42be698e7e00f781bde9560c1c9a348f9f9948b4d110"
+        },
+        "flex_gemm/kernels/cuda/hash/hash.cu": {
+          "size": 16531,
+          "sha256": "4ff15138a8f9c28e3191a4e7d3bfe197e852716304debe2b1a9612a18f7f1049"
+        },
+        "flex_gemm/kernels/cuda/hash/hash.cuh": {
+          "size": 4450,
+          "sha256": "bacc43e4dbb52bbdcccf09edfa66d330e3370917d22373f14c76d530bd2044b2"
+        },
+        "flex_gemm/kernels/cuda/serialize/api.cu": {
+          "size": 7394,
+          "sha256": "3ca044ad2614f055be5350f4cd4ab186ab9ceac09e9b9dd54c81562d0cac3e19"
+        },
+        "flex_gemm/kernels/cuda/serialize/api.h": {
+          "size": 1743,
+          "sha256": "a162bd912389332923dc336d65d45f4a9d4d8ebf50793c08f0fb8dbc2bf93aa7"
+        },
+        "flex_gemm/kernels/cuda/serialize/hilbert.h": {
+          "size": 6933,
+          "sha256": "17244eb4042304f76ee36dc4ec4c3e2ed42da1d0d5619f25e7bec9941e5e205a"
+        },
+        "flex_gemm/kernels/cuda/serialize/utils.h": {
+          "size": 1674,
+          "sha256": "22d493be17a17a1abd889b432e9f977bc247847617011f9a96bdd92b5a5bf7e1"
+        },
+        "flex_gemm/kernels/cuda/serialize/z_order.h": {
+          "size": 5118,
+          "sha256": "310b295e81706d890a64fa5377de5bfc96b53911cc43d83773552b5eae569ec6"
+        },
+        "flex_gemm/kernels/cuda/spconv/api.h": {
+          "size": 331,
+          "sha256": "d3c7dadd8244260f5af9f5853022666c0966f892e9c0ed7ed9848cc0d865e9a6"
+        },
+        "flex_gemm/kernels/cuda/spconv/migemm_neighmap_pp.cu": {
+          "size": 12587,
+          "sha256": "715ea73950590968138533c7b508ab66aad49c98e9b22d1facf61c2897f68d4a"
+        },
+        "flex_gemm/kernels/cuda/spconv/migemm_neighmap_pp.h": {
+          "size": 2383,
+          "sha256": "653d3073f94d92d753972688b802326e47e5b6aeb25d6a4d1d329c36754e0dba"
+        },
+        "flex_gemm/kernels/cuda/spconv/sparse_neighbor_map.cu": {
+          "size": 23139,
+          "sha256": "02516d86fc62776b993675d430666f8063da75aa7f79d3c7338ba5a5d7aa961a"
+        },
+        "flex_gemm/kernels/cuda/spconv/sparse_neighbor_map.h": {
+          "size": 5441,
+          "sha256": "46e3653aa60f014e4d8a621d3f66a2196a7513c823afd3a8aea1f1e9bab21304"
+        },
+        "flex_gemm/kernels/cuda/spconv/subm_neighbor_map.cu": {
+          "size": 5886,
+          "sha256": "7e6ffd2e476ec2144d53388e48c862640ff6bb2e882ad6f6380d6825fd18649c"
+        },
+        "flex_gemm/kernels/cuda/spconv/subm_neighbor_map.h": {
+          "size": 1575,
+          "sha256": "241b2a465073192d1f24e4a25cd274fc8923fa0963de2da8f3721b4abe0382b6"
+        },
+        "flex_gemm/kernels/cuda/spconv/utils.h": {
+          "size": 2851,
+          "sha256": "d1179c72d2b7d47fc66180f9523043a2f96177be2b272a1fadceef397adfa10d"
+        },
+        "flex_gemm/kernels/triton/__init__.py": {
+          "size": 134,
+          "sha256": "547de046be6466e6220ecf1260b3ccadfde5ef6f8fc69d59519945c701cf234d"
+        },
+        "flex_gemm/kernels/triton/hashmap.py": {
+          "size": 23393,
+          "sha256": "c1afc82063284d36918b06477ca83b03506b85891cdd0ec126ffce2803904289"
+        },
+        "flex_gemm/kernels/triton/index_segment_reduce.py": {
+          "size": 15132,
+          "sha256": "f812e8d9f55db3b68e0203ae701587aeb6888ea09f6ac1ec3307fc74d04fd39c"
+        },
+        "flex_gemm/kernels/triton/neighbor_cache/__init__.py": {
+          "size": 146,
+          "sha256": "f68a3e2ac3ab9fa6d05a8646c0ff05e959d79781a03f2050886468ad9e202875"
+        },
+        "flex_gemm/kernels/triton/neighbor_cache/neighbor_map.py": {
+          "size": 24545,
+          "sha256": "cc38cad47d8226cb2dab871d2130bfdfb7a0e9bc819c16a3f9e8343a4067bf90"
+        },
+        "flex_gemm/kernels/triton/neighbor_cache/output_coords.py": {
+          "size": 62382,
+          "sha256": "19b457842567e5105b563d67d15f17bc3f3f0fe45ce862f8a3cc189f7e54067b"
+        },
+        "flex_gemm/kernels/triton/neighbor_cache/post_process.py": {
+          "size": 7825,
+          "sha256": "7fdb81cbb76ffb48c23fef1f130c5c598b2920a2c0c56fbdb4b145fd231798b4"
+        },
+        "flex_gemm/kernels/triton/neighbor_cache/scatter_rank.py": {
+          "size": 2168,
+          "sha256": "e2a14785af47c4bd8d817719c0c6775b2b55539ed29a3170d7b6ee4c59327c48"
+        },
+        "flex_gemm/kernels/triton/neighbor_cache/scatter_to_segment.py": {
+          "size": 2264,
+          "sha256": "800874c22a569086c89f72b58c53759aaf2686a3b2219ed5a79e11a0b92909b8"
+        },
+        "flex_gemm/kernels/triton/sample/__init__.py": {
+          "size": 164,
+          "sha256": "0bdda5a9f5a48533cb19d75a8348cf39a6f8ed6cbdd8f1ca45f3f7945e4af81f"
+        },
+        "flex_gemm/kernels/triton/sample/config.py": {
+          "size": 825,
+          "sha256": "f523e5293e6ad8a47dc2699f7e5a57e7939c369f10b362582ae0b73f2e3c01ba"
+        },
+        "flex_gemm/kernels/triton/sample/grid_sample.py": {
+          "size": 13589,
+          "sha256": "37005cdb421b3aa9e2e4d05846226ea5b088f3e62be8e6e8a18e79ee81a92a90"
+        },
+        "flex_gemm/kernels/triton/sample/index_weighted_sum.py": {
+          "size": 10623,
+          "sha256": "0253e2c75f192b50b3bf8e7210db82aabd38c8f844b0d60c2d0789f693a14a79"
+        },
+        "flex_gemm/kernels/triton/spconv/__init__.py": {
+          "size": 783,
+          "sha256": "681ef2af39b12b8abd9bdacc63b1901bac4c848fd42d52a2537c200baa482c34"
+        },
+        "flex_gemm/kernels/triton/spconv/config.py": {
+          "size": 11457,
+          "sha256": "101091e3bbe2c72a9a6788b94ebeff986967d574d0bb753d0c64e75c38429dff"
+        },
+        "flex_gemm/kernels/triton/spconv/sparse_conv_implicit_gemm.py": {
+          "size": 13796,
+          "sha256": "0e1c963e150587d5c66be40b9b4460a17805f8aa9606b82d359d4acd8d23c824"
+        },
+        "flex_gemm/kernels/triton/spconv/sparse_conv_implicit_gemm_splitk.py": {
+          "size": 16463,
+          "sha256": "746a58d2edacfbe411ac41a3183b16835cefdd84b3ad167d1d03cc9fc71d5d6b"
+        },
+        "flex_gemm/kernels/triton/spconv/sparse_conv_masked_implicit_gemm.py": {
+          "size": 14868,
+          "sha256": "85ae0d8ae53bf58672d15ba5256fd3b1506b0d6d7485d3324856e77cb57ad736"
+        },
+        "flex_gemm/kernels/triton/spconv/sparse_conv_masked_implicit_gemm_splitk.py": {
+          "size": 18959,
+          "sha256": "60dbf637dfaac077cd803ea6f554a47cd1ca7782f5a049b83e69b3a5f69e7dda"
+        },
+        "flex_gemm/kernels/triton/utils.py": {
+          "size": 15074,
+          "sha256": "e12a723ec3a5ef303f0e1a757ea2ad147de2596559e11b05cc61090c2d42767d"
+        },
+        "flex_gemm/nn/__init__.py": {
+          "size": 2009,
+          "sha256": "43c89d91bccb366f14e232e048cb9320acceccf36d6c8d1ddb435c9d9464804d"
+        },
+        "flex_gemm/nn/pixel_shuffle.py": {
+          "size": 2678,
+          "sha256": "07aa6559ea197727cb43b148eb14251ffab6cf1901b8b5a9090ebd7760f8a904"
+        },
+        "flex_gemm/nn/pixel_unshuffle.py": {
+          "size": 2780,
+          "sha256": "885da9585a0045806de3399d2e520ab5a66305e8596dd3c3b9070ec47f50d0ed"
+        },
+        "flex_gemm/nn/pool.py": {
+          "size": 7878,
+          "sha256": "60433ec05459ead62dc470d4a9d493b8ef85127e8ba6ec25754016fb7405eac2"
+        },
+        "flex_gemm/nn/sparse_conv.py": {
+          "size": 14754,
+          "sha256": "c6ea173a8686ad7c09f652dbe55feb263f703bc1e3c95afee615d22e17d893db"
+        },
+        "flex_gemm/nn/submanifold_conv.py": {
+          "size": 7043,
+          "sha256": "9a42bfc26c3e2dedbf8ffa8dc16e83b65e83515de198a31bbf65e67f94f51b0e"
+        },
+        "flex_gemm/nn/upsample.py": {
+          "size": 3719,
+          "sha256": "4fb3134a99e30df837d19cd7f42329d5ca682ee38dcec96f964de4f9c0671002"
+        },
+        "flex_gemm/ops/__init__.py": {
+          "size": 2742,
+          "sha256": "3339a3ff5202dc5a9cbf684051d3f4b362060819fd7e99cf246c9e81cb0393e9"
+        },
+        "flex_gemm/ops/index_segment_reduce.py": {
+          "size": 3755,
+          "sha256": "da9588daef8fde189bfb319148d6079a16fbc8fa843201e5a98f6d717d70df8d"
+        },
+        "flex_gemm/ops/index_select_add.py": {
+          "size": 1518,
+          "sha256": "1688d398118ed3e5a16be9be3062bb7883817a05558034c0ad4776ed4d0ed376"
+        },
+        "flex_gemm/ops/neighbor_cache.py": {
+          "size": 80617,
+          "sha256": "615f01230a80b9bf85acb13df96d0e0d2c3edc3fb67bab6461d0adaaec7935df"
+        },
+        "flex_gemm/ops/pool/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "flex_gemm/ops/pool/sparse_pool.py": {
+          "size": 8498,
+          "sha256": "c53096d7a2d250dd69cb1507760c4f63a6dab47f99cbcc4245daa8b4fe643eb6"
+        },
+        "flex_gemm/ops/pool/submanifold_pool.py": {
+          "size": 6297,
+          "sha256": "687b9bc5b72fa29cb31dda20ea3261843e027115654082def31dd9a2bc8aff52"
+        },
+        "flex_gemm/ops/sample/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "flex_gemm/ops/sample/grid_sample.py": {
+          "size": 11090,
+          "sha256": "24580f7bd5d6d2ef20183225e04760ba94a2908ed0aa63370b150abc29c2771c"
+        },
+        "flex_gemm/ops/sample/pixel_shuffle.py": {
+          "size": 8247,
+          "sha256": "d73d0450c53d2c2d77b1a819005eaac3b99779721328cb0ca3bac250378f26de"
+        },
+        "flex_gemm/ops/sample/pixel_unshuffle.py": {
+          "size": 8549,
+          "sha256": "884a34066447588b6219bd3009afae506cfd6c4045475c17d5c4a8a7c66d23de"
+        },
+        "flex_gemm/ops/sample/upsample.py": {
+          "size": 16208,
+          "sha256": "c8d226d039d42ba226b6f6cd91142d69e3fa039118145add452b9596b43e5487"
+        },
+        "flex_gemm/ops/spconv/__init__.py": {
+          "size": 2935,
+          "sha256": "8e6a1ae44bafd7f67dd769f1d5259772d2a81445db9a8b64aac9711b05933b99"
+        },
+        "flex_gemm/ops/spconv/functions.py": {
+          "size": 18535,
+          "sha256": "cd7e6795c454eb270b210e0d3168733dc3009d2f48e87c10a4e47ac876356e0b"
+        },
+        "flex_gemm/ops/spconv/sparse_conv.py": {
+          "size": 16837,
+          "sha256": "9a5134cb1f74614845ca5d321bc2a9996082d36118e0cb6b874ed8c1dba4239e"
+        },
+        "flex_gemm/ops/spconv/sparse_conv_transpose.py": {
+          "size": 17295,
+          "sha256": "4512dd828c1b5b4faead1b0fd63fbad0e717726746f38885148886ac3f148b89"
+        },
+        "flex_gemm/ops/spconv/submanifold_conv.py": {
+          "size": 12877,
+          "sha256": "9ba9fb5057a59aa5ed8aecea8ddeec54faa2ec09fd84a99f72ec4f3093e8b697"
+        },
+        "flex_gemm/ops/utils.py": {
+          "size": 11098,
+          "sha256": "32247d648eeb6d3e8818ed12a489ace0895cec3f737147ebc9aab735d5dc2156"
+        },
+        "pyproject.toml": {
+          "size": 657,
+          "sha256": "08b13cccff8e6154dc459ab49cf0048b77e1d02864dc1ed7280b94141ca5c257"
+        },
+        "setup.py": {
+          "size": 3368,
+          "sha256": "9c0c166b6fac4375b7f29644fff29bda8fd2e77915ab47dd5af4159b8ba62e4d"
+        },
+        "tests/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tests/conftest.py": {
+          "size": 246,
+          "sha256": "5633ea6208ea46249f4d460382b2240b8bacc8e3f5f07eed9c0966901b1daf37"
+        },
+        "tests/test_amp_submanifold_conv.py": {
+          "size": 7863,
+          "sha256": "6b79f761ab1a93966321714b0e6e880e3d22e51a39a3e6fd87a32f84d93940ca"
+        },
+        "tests/test_grid_sample.py": {
+          "size": 9161,
+          "sha256": "ab16c9874bd322cc6c011eef0b2fee67e0cf23b06bee1da44f86dce8c16b724a"
+        },
+        "tests/test_hashmap.py": {
+          "size": 10004,
+          "sha256": "91e58bae5d341c94a262c88e8605686dd04ee8f6213d100f9a12010ee634644e"
+        },
+        "tests/test_neighbor_cache.py": {
+          "size": 19501,
+          "sha256": "d9e47751097534e83765f50be8ce2c7c0ca418d8a59c8b98324383a28aed5683"
+        },
+        "tests/test_nn_neighbor_cache.py": {
+          "size": 10762,
+          "sha256": "8067a6020236cb3b33cffeedafb06ba2b3a9f49a1726e8edb598c32e7e8c0d18"
+        },
+        "tests/test_sparse_conv.py": {
+          "size": 14087,
+          "sha256": "dd186eab1e01ac9352fe81bdfac1ac88e22ade574280b041b9d0c4333fab663a"
+        },
+        "tests/test_sparse_pool.py": {
+          "size": 6446,
+          "sha256": "a2386cb8d1a3d5dbb16deab8c425117484f146935eed4d84c2a4351b36220783"
+        },
+        "tests/test_submanifold_conv.py": {
+          "size": 14055,
+          "sha256": "39dfaff907cca6f621d8d403b842a3b2adda7dfec97733094745e882ba591306"
+        },
+        "tests/test_submanifold_pool.py": {
+          "size": 5357,
+          "sha256": "783c7faa2092fa2f3230ed8f5104ffca8b779e9687cccc6745e09faaaee37c57"
+        },
+        "tests/test_upsample.py": {
+          "size": 11623,
+          "sha256": "c1094fe6b036b759c51706cc6db807eea672e2c7cfd2f55e72769b0045bcf2d8"
+        },
+        "tests/utils.py": {
+          "size": 3490,
+          "sha256": "4f870fbe45b69d2a750cd7868d8f9a80d946e6d8a10a31493e6bfb458f06c972"
+        }
+      }
+    },
+    {
+      "repository": "https://github.com/EasternJournalist/utils3d-moge",
+      "revision": "62f09d58509485564e24d5d9f6aac9ee9ebc0c37",
+      "url": "https://codeload.github.com/EasternJournalist/utils3d-moge/zip/62f09d58509485564e24d5d9f6aac9ee9ebc0c37",
+      "filename": "utils3d-62f09d58509485564e24d5d9f6aac9ee9ebc0c37.zip",
+      "size": 395250,
+      "sha256": "be8aa3a645fb5014d98004ac371efd8bca80ea40d0580545bfcf2d0a6779f07d",
+      "archive_prefix": "utils3d-moge-62f09d58509485564e24d5d9f6aac9ee9ebc0c37",
+      "license": "MIT",
+      "id": "utils3d",
+      "files": {
+        ".gitattributes": {
+          "size": 66,
+          "sha256": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b"
+        },
+        ".gitignore": {
+          "size": 1381,
+          "sha256": "6d70ec124af12b5a4d378dc2c3829b19d549ac637c8d6453efb80fae54a05816"
+        },
+        "AGENTS.md": {
+          "size": 3902,
+          "sha256": "069184c17640907b4e4a8946de33a7b8db2c1e19a9b73e7c88d5f7d164151dc3"
+        },
+        "LICENSE": {
+          "size": 1074,
+          "sha256": "197b6e9eeec3ebf5ff80edc89c0eecc9f33fff0b9074500c042ce67ff6665d3d"
+        },
+        "README.md": {
+          "size": 48680,
+          "sha256": "d7d8ae6da9e92af9f2bb531b202d267b7047eaa95bff64acaafe7bcaeea51b46"
+        },
+        "doc/flood_fill.png": {
+          "size": 18118,
+          "sha256": "1c94324d57c8b633d7a4adda81b1f8800383e9a9119a68ecdc4d6f5e38cb3f0a"
+        },
+        "doc/fractal_perlin_base_frequeny2_octaves7_gain0.7.png": {
+          "size": 42903,
+          "sha256": "5b036dfc1fdb5097ce4a98b297ef20acc9b3df7f26ee5b236cd116b8f8b82c19"
+        },
+        "doc/masked_nearest_resize.png": {
+          "size": 83242,
+          "sha256": "a2178adcf0548ed76d1ff1b266a9f800b2475671e460bcc2f6a8ecf2072b6834"
+        },
+        "doc/teaser.jpg": {
+          "size": 39216,
+          "sha256": "2e5927fb017953e31403618dc8613c0996e0789c7947342b3f42adbf91dcd0b3"
+        },
+        "gen_doc.py": {
+          "size": 3714,
+          "sha256": "c5e0acf23fe28667b1ad329c4e1b769cfcb177676a0badc058ed979ddd2ba002"
+        },
+        "gen_interface.py": {
+          "size": 4762,
+          "sha256": "642242df4e71239c17461a5e4a57ea0a1012ff147ad85b24651bf3c97c4c975c"
+        },
+        "pyproject.toml": {
+          "size": 775,
+          "sha256": "b03a6ab32176842649a1e4abe3d604b9e1955da09fdf1a587e47c819377f6a59"
+        },
+        "test.py": {
+          "size": 2802,
+          "sha256": "4d95af9b7602740d027cba1fffdf7c50127c29d733265dbff557904bc0b30eef"
+        },
+        "utils3d_moge/__init__.py": {
+          "size": 890,
+          "sha256": "fd78bfc0aef28e2b745aa687bc4c37f307e1873f41967cf80e14f3bbc8d784da"
+        },
+        "utils3d_moge/helpers.py": {
+          "size": 7137,
+          "sha256": "dab38bd7b5b0c3f160abf2a336ac1345b8d3169e048263245afa6160481bdb11"
+        },
+        "utils3d_moge/interface/__init__.py": {
+          "size": 47715,
+          "sha256": "dcffd0e61008a36f1598d0d5001e5f9777bf1f078592b7fe130a0be67ce7a041"
+        },
+        "utils3d_moge/interface/__init__.pyi": {
+          "size": 243092,
+          "sha256": "b5d40c25dc1529af625c55d33ab1badab23ff511377afa16737a68d18bf76e71"
+        },
+        "utils3d_moge/numpy/__init__.py": {
+          "size": 598,
+          "sha256": "f90eaef80061cd51e2c4013da38d57c93ead24846f66072b2ee1e18d7fc07403"
+        },
+        "utils3d_moge/numpy/_io.__all__.py": {
+          "size": 260,
+          "sha256": "69b0256a4048b6b615dec5a97a8f8927fc93f7ce9aba6720e99952cae6365f0d"
+        },
+        "utils3d_moge/numpy/_maps.__all__.py": {
+          "size": 648,
+          "sha256": "6e727d21992de2714d39b4ff04d86e254a1ac345507f071bdd7ca5134320c54a"
+        },
+        "utils3d_moge/numpy/_mesh.__all__.py": {
+          "size": 685,
+          "sha256": "e80a2524bfe8630403627714be46f307b178b320374e60fa17594fd0002670ab"
+        },
+        "utils3d_moge/numpy/_pose.__all__.py": {
+          "size": 244,
+          "sha256": "e944b62aa0dea3cd6e882336f880643ab1047d9daa0cbedca2039037d0619c23"
+        },
+        "utils3d_moge/numpy/_rasterization.__all__.py": {
+          "size": 237,
+          "sha256": "44aa9683437a28841e62ebdc49390a83d840f00618ac1c14e1d473579b7714c7"
+        },
+        "utils3d_moge/numpy/_segment_ops.__all__.py": {
+          "size": 235,
+          "sha256": "fff75e6d8332665585f1d7a2a3ee96947c95a2cc19ee9300b6215fd07dbf950a"
+        },
+        "utils3d_moge/numpy/_transforms.__all__.py": {
+          "size": 1489,
+          "sha256": "2a0fc651e4d99728eb5c24a681169b51776d0d79b9185e0c11502a6548b12fdd"
+        },
+        "utils3d_moge/numpy/_utils.__all__.py": {
+          "size": 259,
+          "sha256": "204c58b4590b64a3ef294b0d70db83a897a133e3e075f3cd111e343522f6b707"
+        },
+        "utils3d_moge/numpy/helpers.py": {
+          "size": 4042,
+          "sha256": "c6a2af30b3d0bf0361f17aa26ef4162803ebf708e05e9399bf62f6ac483a47d6"
+        },
+        "utils3d_moge/numpy/io/__init__.py": {
+          "size": 395,
+          "sha256": "c09021aee684d7f8d80d24e0cb250d17c1fd92033386cb4f8a0b1613cabead95"
+        },
+        "utils3d_moge/numpy/io/_colmap.__all__.py": {
+          "size": 194,
+          "sha256": "e7bade0d96d14ea957d04b3671d02f0d29a60b1c30a76d543458d1eb1cd064d3"
+        },
+        "utils3d_moge/numpy/io/_obj.__all__.py": {
+          "size": 89,
+          "sha256": "b35753ce1ae228d2ce57692ed756332428eff643da6759f344c87625ee4cf64f"
+        },
+        "utils3d_moge/numpy/io/_ply.__all__.py": {
+          "size": 89,
+          "sha256": "b89fec87901b8e41594d0e42eb5f2f7c09f93870186e1783d1ce6a78494829ca"
+        },
+        "utils3d_moge/numpy/io/colmap.py": {
+          "size": 6480,
+          "sha256": "9ada83ae20f4ca06290ee529b17d770229df286ac5a4ca8ff0f579c0b08cbfb3"
+        },
+        "utils3d_moge/numpy/io/obj.py": {
+          "size": 15477,
+          "sha256": "d86101fc1b922e688e7523d22328012793fe5bc95f1796caf4007f17d0a97aef"
+        },
+        "utils3d_moge/numpy/io/ply.py": {
+          "size": 31536,
+          "sha256": "39e36039ad739e72da8cfe24e0bf6a4c1a67a11a5f06ab9f9f0a4b780cd748a4"
+        },
+        "utils3d_moge/numpy/maps.py": {
+          "size": 48101,
+          "sha256": "cabfdf5bc3dd227c7b1ed356be51657baffc4f94ebd6accf4352295149bf39c7"
+        },
+        "utils3d_moge/numpy/mesh.py": {
+          "size": 56719,
+          "sha256": "da10a1d0e3c7c2be6579d188455a90ff028790010c9e5d73724f74e4dfa93f06"
+        },
+        "utils3d_moge/numpy/pose.py": {
+          "size": 33129,
+          "sha256": "4087e69d51aed700875305346be54e87d7eb859cd2f64c5a98a2101ec4279275"
+        },
+        "utils3d_moge/numpy/rasterization.py": {
+          "size": 73020,
+          "sha256": "6274aaf85663c853e5d2e6e968c379754a9d9c1903060e0cfd708e284aea6f19"
+        },
+        "utils3d_moge/numpy/segment_ops.py": {
+          "size": 10549,
+          "sha256": "987def69ddb84d74daa4252bf0f20f158f21edbb2d359d4cc8a96e3549ade276"
+        },
+        "utils3d_moge/numpy/spline.py": {
+          "size": 3394,
+          "sha256": "910d1197736abc8041050bd4f6bccd945e907f223a57dbd7bb0eed6adf6a9410"
+        },
+        "utils3d_moge/numpy/transforms.py": {
+          "size": 54211,
+          "sha256": "4bff0e6b753fd75703df0e09b76112226bcedc0910cd2bc8761d20a4de32acf0"
+        },
+        "utils3d_moge/numpy/utils.py": {
+          "size": 21563,
+          "sha256": "cc0e66289f057a18ceb526c9d7cb8dddff05a65fd1a767f5d3f928a2125adf6a"
+        },
+        "utils3d_moge/torch/__init__.py": {
+          "size": 762,
+          "sha256": "f4622acd5dc6f939f5de06f89399255b3ba3358ad949dcfc5759f4b44c3e23cd"
+        },
+        "utils3d_moge/torch/_maps.__all__.py": {
+          "size": 515,
+          "sha256": "bf881fdb66c73d338d815308fea145942b0dbbb45fe73278762fa665addc127c"
+        },
+        "utils3d_moge/torch/_mesh.__all__.py": {
+          "size": 749,
+          "sha256": "7fa9ca568a09eeb7b827df8d74597b10176cdfaaab68cf77401721896cb5573c"
+        },
+        "utils3d_moge/torch/_pose.__all__.py": {
+          "size": 380,
+          "sha256": "c71b9e87981228a4e222b9ce3d1316766174b514e11af8e028c7a09dbdd13d0d"
+        },
+        "utils3d_moge/torch/_rasterization.__all__.py": {
+          "size": 184,
+          "sha256": "2ec86f1377ed8a295ed1dc88a8e678a83985f4717bcf155600077eb865643204"
+        },
+        "utils3d_moge/torch/_segment_ops.__all__.py": {
+          "size": 466,
+          "sha256": "ecd717661ad1ef71d2ba602c46cbd2981f1a45e9a9c20a2b1ded18ddd66efe29"
+        },
+        "utils3d_moge/torch/_transforms.__all__.py": {
+          "size": 1417,
+          "sha256": "0755e6bebedf9dba6ad5016d02d643436f90a2f2992130b3a025b7b36a3f9035"
+        },
+        "utils3d_moge/torch/_triton/__init__.py": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "utils3d_moge/torch/_triton/hashmap.py": {
+          "size": 14253,
+          "sha256": "43b09345796d2273507af02a1d3c047c8be9d9eb19b885dca4457713ca3b98e7"
+        },
+        "utils3d_moge/torch/_triton/searchsorted.py": {
+          "size": 3322,
+          "sha256": "993d38a455ad0d10daab2abe2f27f97fb115c50cb672eff3b2111acd4dff8462"
+        },
+        "utils3d_moge/torch/_utils.__all__.py": {
+          "size": 433,
+          "sha256": "176b4a67b64e4c3bd740abca6903237b1c8ffd5bbc3ef293d7aa3ad4db48c69d"
+        },
+        "utils3d_moge/torch/helpers.py": {
+          "size": 4375,
+          "sha256": "6b491bcd43b0fc26b60d4ffbb7d6a87e511f07e15e374509cd62722fec9bff48"
+        },
+        "utils3d_moge/torch/maps.py": {
+          "size": 35938,
+          "sha256": "260c0f1369416fd7774a842703f17bd5f2c5bdffa13a2f3aea169b5bd387bf6a"
+        },
+        "utils3d_moge/torch/mesh.py": {
+          "size": 38187,
+          "sha256": "4e04f364e22ace5ae4da04426566ca838ed4cc7a4c46218d1befcb1072a1f715"
+        },
+        "utils3d_moge/torch/pose.py": {
+          "size": 62535,
+          "sha256": "ee67872dd076d2eedff2de6dceb35ac0fe559896c4fcec7c010566e701cd811e"
+        },
+        "utils3d_moge/torch/rasterization.py": {
+          "size": 27374,
+          "sha256": "cddea4aeeec8ef85024e0f7c85ca27e0823dd54a3cd0e03ce5f35d7089ec4588"
+        },
+        "utils3d_moge/torch/segment_ops.py": {
+          "size": 31366,
+          "sha256": "19f7aaddc038c3f8b2920ae6e25376149108f1d5f4f5586c6780184f194f7206"
+        },
+        "utils3d_moge/torch/transforms.py": {
+          "size": 52899,
+          "sha256": "2dcfbf16e037d9afe93656b821eb8b08f90312db6f39125cd4e3c72850f62f77"
+        },
+        "utils3d_moge/torch/utils.py": {
+          "size": 23715,
+          "sha256": "c33b6b3073749bc37202e111713df054ad699a0564d8965d5e8075fef56b1b02"
+        }
+      }
+    }
+  ],
+  "model": {
+    "id": "moge-3-vitl",
+    "revision": "184008f877d7ad1ad4c2cd2182a9bd1f63d0e5be",
+    "filename": "model.pt",
+    "size": 1481333394,
+    "sha256": "9b41b7b9f65ad80aab7ad686f5e9cc0d1fd33f1964022618dfbcd52fc1fb7925",
+    "url": "https://huggingface.co/Ruicheng/moge-3-vitl/resolve/184008f877d7ad1ad4c2cd2182a9bd1f63d0e5be/model.pt?download=true",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "octap_motion2imgvid"
+version = "2.5.2"
+name = "OcTap Motion"
+tagline = "Rig characters, reuse motion, and turn video into animation"
+maintainer = "OcTap"
+type = "add-on"
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Animation", "Rigging"]
+platforms = ["windows-x64"]
+[permissions]
+files = "Import characters and motion, store local models and cache"
+network = "Activate license, download AI models, and access Mixamo"

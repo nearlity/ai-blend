@@ -1,0 +1,31 @@
+{
+  "version": "3.11.9",
+  "url": "https://api.nuget.org/v3-flatcontainer/python/3.11.9/python.3.11.9.nupkg",
+  "size": 17478009,
+  "sha256": "9283876d58c017e0e846f95b490da3bca0fc0a6ee1134b2870677cfb7eec3c67",
+  "python": "python/tools/python.exe",
+  "include": "python/tools/include",
+  "libs": "python/tools/libs",
+  "license": "PSF-2.0",
+  "license_file": "python/tools/LICENSE.txt",
+  "filename": "python.3.11.9.nupkg",
+  "required_files": {
+    "tools/python.exe": {
+      "size": 103192,
+      "sha256": "5f7b89a612c9b8af1d6456cdfcd1dbe5ca630849e79aebced9bee9a6694952ec"
+    },
+    "tools/include/Python.h": {
+      "size": 2963,
+      "sha256": "95c2b86df38ab7e696229feb3bb5b9ad7754afed6d0f585dcf65c2601e12fd45"
+    },
+    "tools/libs/python311.lib": {
+      "size": 360632,
+      "sha256": "e46f77c9c93172d4df1d959b86fe94c49b239271da8f7bebcb374eb8e08ca33d"
+    },
+    "tools/LICENSE.txt": {
+      "size": 36874,
+      "sha256": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419"
+    }
+  },
+  "expanded_size": 45644754
+}

@@ -1,0 +1,75 @@
+{
+  "model": "Pixal3D texture flow + TRELLIS.2 shape encoder",
+  "pixal_model_revision": "b0cb2e1b794cab9aa0ac38a95d794a4d9337437f",
+  "pixal_code_revision": "f7cf38429b0bd264f1995f0f8743a88b1c728b94",
+  "encoder_revision": "af44b45f2e35a493886929c6d786e563ec68364d",
+  "pixal": [
+    {
+      "path": "models/pixal3d/pipeline.json",
+      "size": 4068,
+      "sha256": "1647217de06e32477702d14895e826fea73497d94537b809a53637f13482a237"
+    },
+    {
+      "path": "models/pixal3d/ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.json",
+      "size": 535,
+      "sha256": "f18455729d08d2ce7ef809f947ffa47f6f468b3bcf8a86473e8c326e80128ac2"
+    },
+    {
+      "path": "models/pixal3d/ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.safetensors",
+      "size": 5546960656,
+      "sha256": "65df179ad02f9e92bc18335d7861fadd95f268e6249217352468dd83cb79d1d0"
+    },
+    {
+      "path": "models/pixal3d/ckpts/shape_dec_next_dc_f16c32_fp16.json",
+      "size": 678,
+      "sha256": "5f1b856dffce79466fb18f5f0eefc08f08c673b24b3c05b20359c0b6d318a209"
+    },
+    {
+      "path": "models/pixal3d/ckpts/shape_dec_next_dc_f16c32_fp16.safetensors",
+      "size": 948490494,
+      "sha256": "e3b718d3e43e4f8780e9a24ac6fff231811a67e3b058e336e10fe654c911d581"
+    },
+    {
+      "path": "models/pixal3d/ckpts/tex_dec_next_dc_f16c32_fp16.json",
+      "size": 705,
+      "sha256": "22074e4ab5b28e2b72d33a3fe61bf416134b89e12d0fc5c729f37da75da0c4d1"
+    },
+    {
+      "path": "models/pixal3d/ckpts/tex_dec_next_dc_f16c32_fp16.safetensors",
+      "size": 948458812,
+      "sha256": "97ea69addea2ecd9312910f5f548234665eef51c088386180b7cd5b258645e3c"
+    },
+    {
+      "path": "models/dinov3/config.json",
+      "size": 745,
+      "sha256": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5"
+    },
+    {
+      "path": "models/dinov3/model.safetensors",
+      "size": 1212559808,
+      "sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179"
+    },
+    {
+      "path": "models/naf_release.pth",
+      "size": 2664431,
+      "sha256": "c096c1ab2217a5c3ac136365f721685e2201379cb69d509cfb0261183847c98f"
+    }
+  ],
+  "encoder": [
+    {
+      "path": "models/trellis2-4b/ckpts/shape_enc_next_dc_f16c32_fp16.json",
+      "size": 653,
+      "sha256": "5a960a5c419d70f8d4a7a6b6e52ae689cd948c88bd7ed92346adfbf82cd12007"
+    },
+    {
+      "path": "models/trellis2-4b/ckpts/shape_enc_next_dc_f16c32_fp16.safetensors",
+      "size": 708797208,
+      "sha256": "f37c5ff5b983b68e9946060000f09bc131f3e84318a2c8b7430a81e4b4636c41"
+    },
+    {
+      "path": "models/trellis2-4b/texturing_pipeline.json",
+      "size": 2965,
+      "sha256": "64009974a391fe9c948b2943fd2846dc4526bc569c1d56dafb8f9e5c181fcac3"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+MoGe-3 independent runtime distribution
+
+MoGe source and model: Microsoft / Ruicheng; MIT.
+  Source commit 74fbce054ebed49800de42d0ad0e83495065719a.
+  Model revision 184008f877d7ad1ad4c2cd2182a9bd1f63d0e5be.
+  See MoGe3-moge-LICENSE.txt and the complete pinned source archive.
+FlexGEMM: Jeffrey Xiang; MIT. See MoGe3-flex_gemm-LICENSE.txt.
+utils3d-moge: MIT. See MoGe3-utils3d-LICENSE.txt.
+
+Python 3.11.9: Python Software Foundation; full license travels inside the
+unmodified official NuGet archive at python/tools/LICENSE.txt after extraction.
+PyTorch / torchvision: BSD-3-Clause and bundled third-party notices.
+Triton Windows: MIT and bundled third-party CUDA/compiler notices.
+Every wheel is redistributed unmodified, retaining its original license files.
+Exact sources, revisions, wheel versions and SHA256 hashes: moge3_catalog.json.
+
+Only the upstream inference modules are used. Full source archives are retained;
+the upstream optional web UI, example CLI and training dependency sets are not
+installed. A CUDA build import check is not a successful GPU inference test.

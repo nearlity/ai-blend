@@ -1,0 +1,282 @@
+{
+  "model": "Hunyuan3D-Paint-v2-0-Turbo",
+  "model_revision": "9cd649ba6913f7a852e3286bad86bfa9a2d83dcf",
+  "source_revision": "f8db63096c8282cb27354314d896feba5ba6ff8a",
+  "files": [
+    {
+      "path": "models/hunyuan3d-delight-v2-0/feature_extractor/preprocessor_config.json",
+      "size": 466,
+      "sha256": "205d45875859846dc1ca211b9a19f5db72f47e953b396954ee34d48d8e95c3c6"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/model_index.json",
+      "size": 621,
+      "sha256": "13a10da7af47b30e4da0e76ab44902d8826457afaa431024f7033a369a2572c0"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/scheduler/scheduler_config.json",
+      "size": 533,
+      "sha256": "ba61cbc02207f4a6276fd7cd3a76b96ac12ed6d847aad48d65e54cd9be928b69"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/text_encoder/config.json",
+      "size": 583,
+      "sha256": "55c23f6c5b5a2dc5aea935ad82eb6e13a9fa839cf3acd3608fac419a4efd893d"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/tokenizer/merges.txt",
+      "size": 524619,
+      "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/tokenizer/special_tokens_map.json",
+      "size": 574,
+      "sha256": "c2d0fb8b86ad86b1f46134d4a5f93fd1e688c932a78efc8d149087c33a53ad06"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/tokenizer/tokenizer_config.json",
+      "size": 855,
+      "sha256": "516314ccab66918d7cb647480ac27abd3520d14e1e5825aac99f50c851c16071"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/tokenizer/vocab.json",
+      "size": 1059962,
+      "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/unet/config.json",
+      "size": 1835,
+      "sha256": "ba51cb0cff8c8404dd028dc9b55a4dc706114fca2e0feb6a844f54ae981d2d2a"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/vae/config.json",
+      "size": 787,
+      "sha256": "f4aa821fb7a627f93e17b83face435b9d38e34f45c37dae91925e2a6c81f497f"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/feature_extractor/preprocessor_config.json",
+      "size": 342,
+      "sha256": "2a1da83b5e1032aaeef397552ddb408dca0d8cd1dc58f61bf6abf38d6f33a0a2"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/model_index.json",
+      "size": 620,
+      "sha256": "e694bfd55557d302ba1ce6818f2eace695fb3b2839c38f4de9e66b5106e85f53"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/scheduler/scheduler_config.json",
+      "size": 387,
+      "sha256": "9a6a7268e4d7c1bc5000450927070e338dc57a51f4530078627c88f5828e792d"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/text_encoder/config.json",
+      "size": 613,
+      "sha256": "7e33bfc475f6cf76e69b28b101993ca834d1f22ff4d35caefde32d63d4f42fba"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/tokenizer/merges.txt",
+      "size": 524619,
+      "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/tokenizer/special_tokens_map.json",
+      "size": 460,
+      "sha256": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/tokenizer/tokenizer_config.json",
+      "size": 807,
+      "sha256": "d562b18a0c6d32a168fce3d7a342fce64579ebacffb98fb71b0affc494fc32d8"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/tokenizer/vocab.json",
+      "size": 1059962,
+      "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/unet/config.json",
+      "size": 911,
+      "sha256": "ce0c6d379e3b1d3e1f79338de70c80a1e36f17a6372439a8249b6fb0dfa1b608"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/vae/config.json",
+      "size": 553,
+      "sha256": "424117cb534ce03497c41305ed868980123917b2b6abba4bbaa615e968772903"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/vae/diffusion_pytorch_model.bin",
+      "size": 334707217,
+      "sha256": "1b4889b6b1d4ce7ae320a02dedaeff1780ad77d415ea0d744b476155c6377ddc"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/text_encoder/pytorch_model.bin",
+      "size": 1361671895,
+      "sha256": "c3e254d7b61353497ea0be2c4013df4ea8f739ee88cffa0ba58cd085459ed565"
+    },
+    {
+      "path": "models/hunyuan3d-paint-v2-0-turbo/unet/diffusion_pytorch_model.safetensors",
+      "size": 3722161032,
+      "sha256": "d6acffa4a22f4da61d87f446bfa83e7ac245481c1535fbf25b200fe4462d0b22"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/vae/diffusion_pytorch_model.safetensors",
+      "size": 167335342,
+      "sha256": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/text_encoder/model.safetensors",
+      "size": 680820392,
+      "sha256": "bc1827c465450322616f06dea41596eac7d493f4e95904dcb51f0fc745c4e13f"
+    },
+    {
+      "path": "models/hunyuan3d-delight-v2-0/unet/diffusion_pytorch_model.safetensors",
+      "size": 3463772592,
+      "sha256": "0ce61d15a43d11ba19079ab8f24dfce78b876d3f5291470079ef64b17e08ca58"
+    },
+    {
+      "path": "source/hy3dgen/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source/hy3dgen/texgen/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source/hy3dgen/texgen/custom_rasterizer/custom_rasterizer/__init__.py",
+      "size": 1150,
+      "sha256": "fc8d879119366a423c592854d98b75ba949ab80771a84b567b1b9389fd3dfd73"
+    },
+    {
+      "path": "source/hy3dgen/texgen/custom_rasterizer/custom_rasterizer/io_glb.py",
+      "size": 10279,
+      "sha256": "2a09c2b2430fe60f4b7634616a386211469aee02686e8752368b19d5582b4b82"
+    },
+    {
+      "path": "source/hy3dgen/texgen/custom_rasterizer/custom_rasterizer/io_obj.py",
+      "size": 2663,
+      "sha256": "60ae829e19b1c46a11575582a4716a64444a795d88009eec348ad752b2b7016b"
+    },
+    {
+      "path": "source/hy3dgen/texgen/custom_rasterizer/custom_rasterizer/render.py",
+      "size": 1613,
+      "sha256": "88f3690d33109e8806b651db353d1a1fb4badcebef8320f5fd40b89a122c26c1"
+    },
+    {
+      "path": "source/hy3dgen/texgen/custom_rasterizer/lib/custom_rasterizer_kernel/__init__.py",
+      "size": 921,
+      "sha256": "9f1da29263d33f2791aecea183b3cbaceadae13a78a701db0b673a56c3c0f75b"
+    },
+    {
+      "path": "source/hy3dgen/texgen/custom_rasterizer/setup.py",
+      "size": 692,
+      "sha256": "96f658cb17dedcc4c165c7d16e49c2eb7440362cc8daff7b1d5bb83d4419cb68"
+    },
+    {
+      "path": "source/hy3dgen/texgen/differentiable_renderer/__init__.py",
+      "size": 920,
+      "sha256": "e1a0f10f65a41667fadafc1fa2fe31a5b2c7f5dea7a659b3039e029d75ce1db0"
+    },
+    {
+      "path": "source/hy3dgen/texgen/differentiable_renderer/camera_utils.py",
+      "size": 3863,
+      "sha256": "c72ebc731203034ca441525f3035317369bd37ccefca429a8b2e953548f5a160"
+    },
+    {
+      "path": "source/hy3dgen/texgen/differentiable_renderer/mesh_processor.py",
+      "size": 3834,
+      "sha256": "5cc49ad4c7e01f51eec4bf8001ed5c5942df60f888907ad8cc61a0fe9b96cfc5"
+    },
+    {
+      "path": "source/hy3dgen/texgen/differentiable_renderer/mesh_render.py",
+      "size": 31448,
+      "sha256": "8dc8091531eda30e8297ceca5cef7d4a3331751e3a6b82f0c6b56dd5bb98ee23"
+    },
+    {
+      "path": "source/hy3dgen/texgen/differentiable_renderer/mesh_utils.py",
+      "size": 1596,
+      "sha256": "bf0db0d79a0ee7294105e368927bc2132c10ca517d5aa5e41491de0afda3880f"
+    },
+    {
+      "path": "source/hy3dgen/texgen/differentiable_renderer/setup.py",
+      "size": 2526,
+      "sha256": "1ca37e73b7a99b53fe4f77f3f64940072c79908ea81d7396d8e193e7d4f17ed3"
+    },
+    {
+      "path": "source/hy3dgen/texgen/hunyuanpaint/__init__.py",
+      "size": 920,
+      "sha256": "e1a0f10f65a41667fadafc1fa2fe31a5b2c7f5dea7a659b3039e029d75ce1db0"
+    },
+    {
+      "path": "source/hy3dgen/texgen/hunyuanpaint/pipeline.py",
+      "size": 34416,
+      "sha256": "ebea1064b42e84b1ff0cc58d51e35b6eb45149f528c434eb7b4cf2500080dfe4"
+    },
+    {
+      "path": "source/hy3dgen/texgen/hunyuanpaint/unet/__init__.py",
+      "size": 920,
+      "sha256": "e1a0f10f65a41667fadafc1fa2fe31a5b2c7f5dea7a659b3039e029d75ce1db0"
+    },
+    {
+      "path": "source/hy3dgen/texgen/hunyuanpaint/unet/modules.py",
+      "size": 26195,
+      "sha256": "f0d0587c7622bda132650648b9d10f0ec5d1b6af85385ac8b9d3802a4bfed194"
+    },
+    {
+      "path": "source/hy3dgen/texgen/pipelines.py",
+      "size": 10376,
+      "sha256": "0238600ecb5bfac271f2fc36e238a89476e354da82f4939fddee53eeaf9f3448"
+    },
+    {
+      "path": "source/hy3dgen/texgen/utils/__init__.py",
+      "size": 920,
+      "sha256": "e1a0f10f65a41667fadafc1fa2fe31a5b2c7f5dea7a659b3039e029d75ce1db0"
+    },
+    {
+      "path": "source/hy3dgen/texgen/utils/alignImg4Tex_utils.py",
+      "size": 4764,
+      "sha256": "04866eab022d744672811ede4ae0bc386666a52ef4f7c935f778563a09bd93fd"
+    },
+    {
+      "path": "source/hy3dgen/texgen/utils/counter_utils.py",
+      "size": 1620,
+      "sha256": "9e7c69b59246ddcd48045e9e1ae21bc3e48953e79c463a8c141a7df7edd865c6"
+    },
+    {
+      "path": "source/hy3dgen/texgen/utils/dehighlight_utils.py",
+      "size": 4643,
+      "sha256": "f82497dcf2d09c47847de84875691468fa7f233aec0c86ec01004bdb2b37d3de"
+    },
+    {
+      "path": "source/hy3dgen/texgen/utils/imagesuper_utils.py",
+      "size": 1628,
+      "sha256": "d5cdb6b4b4f9a5ec382e9b872263a3eaa81368364b2d78c770ade86cd39f529e"
+    },
+    {
+      "path": "source/hy3dgen/texgen/utils/multiview_utils.py",
+      "size": 3856,
+      "sha256": "27d346b0f95fcce1fe3d511c1078fc43f83d551a1c7fbeb0af2b3a4fc876d148"
+    },
+    {
+      "path": "source/hy3dgen/texgen/utils/simplify_mesh_utils.py",
+      "size": 1629,
+      "sha256": "ee768d3da729eb66173c3177900bcc503488c81a78fedb61c75a0616d17bb375"
+    },
+    {
+      "path": "source/hy3dgen/texgen/utils/uv_warp_utils.py",
+      "size": 1379,
+      "sha256": "52936fbcc1719c6a6b2e424d9177ac19e106489b4c958c23605ab7f44bcd233b"
+    },
+    {
+      "path": "source/LICENSE",
+      "size": 17829,
+      "sha256": "94259df223918a5733677965c1bfe1774a2dba25042d9c3b47a3418ea6c1f324"
+    },
+    {
+      "path": "source/NOTICE",
+      "size": 32065,
+      "sha256": "9ef89c88faf6fa97a7cc9ffc15deec7a8c27fb7ac9bca1f57e2884a5f8d48f42"
+    }
+  ]
+}

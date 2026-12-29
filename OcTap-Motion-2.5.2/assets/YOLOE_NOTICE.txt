@@ -1,0 +1,4 @@
+YOLOE-11s prompt-free segmentation checkpoint, distributed by Ultralytics.
+Upstream checkpoint: https://github.com/ultralytics/assets/releases/download/v8.3.0/yoloe-11s-seg-pf.pt
+Model documentation: https://docs.ultralytics.com/models/yoloe/
+Software license supplied by Ultralytics: YOLOE_LICENSE.txt.

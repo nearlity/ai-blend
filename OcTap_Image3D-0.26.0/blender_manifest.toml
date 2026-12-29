@@ -1,0 +1,45 @@
+schema_version = "1.0.0"
+id = "image_scene_builder"
+version = "0.26.0"
+name = "OcTap Image3D"
+tagline = "Build local image based scene elements"
+maintainer = "OcTap"
+type = "add-on"
+blender_version_min = "4.5.0"
+blender_version_max = "5.4.0"
+license = ["SPDX:GPL-3.0-or-later"]
+platforms = ["windows-x64"]
+tags = ["Import-Export", "Object"]
+
+[permissions]
+files = "Read local images and save project assets and diagnostic logs"
+network = "Activate license and download explicitly requested AI files"
+clipboard = "Read pasted images and copy the support contact on request"
+
+[build]
+## Runtime adapters use the existing local model library.
+paths = [
+"generate_0250",
+"runtime/resource_library.py", "runtime/hunyuan21_shape.py", "runtime/flux_diffusers_catalog.json", "runtime/paint21_safetensors_catalog.json",
+"optional_install.py", "runtime/optional_bundle.py",
+"adapters/compact_material.py",
+"runtime/paint_prepare.py",
+"runtime/normal_quality.py",
+"generation_progress.py",
+"settings_page.py", "runtime/resource_discovery.py",
+"runtime/paint_inference.py", "runtime/paint_runtime.py", "runtime/paint_lighting.py", "runtime/paint_fusion.py", "runtime/paint_super.py", "runtime/paint_catalog.json", "runtime/source_budget.py",
+"runtime/paint21_inference.py", "runtime/paint21_catalog.json", "runtime/pixal_texture_inference.py", "runtime/pixal_texture_catalog.json", "runtime/view_orientation.py", "runtime/pixal_prepare.py", "runtime/pixal_inference.py", "runtime/pixal_generate_catalog.json", "runtime/pixal_requirements.lock", "runtime/hi3d_inference.py", "runtime/hi3d_inputs.py", "runtime/hi3d_runtime.py", "runtime/hi3d_catalog.json", "refine_jobs.py", "runtime/optional_engines.py", "runtime/palette_transfer.py",
+"sidebar_sections.py",
+"runtime_locations.py", "runtime/runtime_locations.py",
+"data_location_ui.py", "generation_draft.py", "generation_ui.py", "geometry/body_parts.py", "install_wizard.py", "runtime/data_migration.py", "runtime/data_paths.py", "runtime/hunyuan_catalog.json", "runtime/hunyuan_inference.py", "runtime/hunyuan_prepare.py", "runtime/hunyuan_requirements.lock", "runtime/install_plan.py", "runtime/scan_offline.py", "runtime/mesh_rna.py", "runtime/multiview_inputs.py", "runtime/native_progress.py", "runtime/native_view_texture.py", "runtime/vc_runtime.py", "runtime/view_projection.py",
+"asset_ops.py", "appearance_jobs.py", "appearance_ui.py", "texture_history.py", "normal_binding.py", "prepare_diagnostics.py",
+"adapters/asset_materials.py", "runtime/mesh_asset.py", "runtime/generation_pipeline.py", "runtime/generation_stages.py",
+"runtime/headless_blender.py", "runtime/native_mesh.py", "runtime/native_bake.py",
+"runtime/shape_refinement.py", "runtime/native_shape.py", "structure_jobs.py", "generation_canvas.py", "generation_widgets.py",
+"runtime/shape_evidence.py", "runtime/native_cavity.py",
+"runtime/spherical_parts.py", "runtime/native_sphere.py", "runtime/native_surface.py", "icons/generate.png", "generation_style.py", "icons/front.png", "icons/back.png", "icons/left.png", "icons/right.png",
+"license_core.py", "licensing.py", "license_ui.py", "license_public_key.json",
+"adaptive_depth_cache.py",
+"reference_view.py", "runtime/linked_runtime.py", "runtime/flux_runtime.py", "runtime/flux_inference.py", "runtime/flux_views.py", "runtime/flux_catalog.json", "runtime/trellis2_prepare.py", "runtime/trellis2_inference.py", "runtime/trellis2_memory.py", "runtime/trellis2_catalog.json",
+"request_policy.py", "runtime/depth_input.py", "geometry/cache.py", "geometry/perspective_batch.py", "geometry/perspective_cache.py", "perspective_retry.py",
+"__init__.py", "gpu_policy.py", "cache_cleanup.py", "task_cache.py", "runtime/dml_devices.py", "log.py", "error_reporting.py", "panel.py", "properties.py", "image_ops.py", "clipboard_ops.py", "ui_menus.py", "shape_ops.py", "reference_ai.py", "adaptive_ops.py", "cutout_tool.py", "cutout_controls.py", "cutout_hud.py", "background_threshold.py", "nodes_builder.py", "geometry/cutout.py", "geometry/terrain.py", "geometry/body.py", "geometry/camera.py", "geometry/body_depth.py", "body_depth_assets.py", "ground_ops.py", "generation_ops.py", "adapters/generated.py", "runtime/gen_feature.py", "runtime/gen_inference.py", "runtime/gen_prepare.py", "runtime/gen_catalog.json", "runtime/gen_requirements.lock", "runtime/Gen-LICENSES.txt", "runtime/Gen-TripoSR-LICENSE.txt", "runtime/Gen-PyMCubes-LICENSE.txt", "runtime/Gen-ANTLR-LICENSE.txt", "runtime/Gen-Apache-2.0.txt", "body_ops.py", "body_progress.py", "body_modes.py", "geometry/body_correction.py", "geometry/body_uv.py", "geometry/draft.py", "geometry/reference_pick.py", "body_textures.py", "terrain_ops.py", "geometry/drawing.py", "geometry/balloon.py", "geometry/surface_relief.py", "geometry/auto_form.py", "geometry/perspective.py", "perspective_ops.py", "closure_ops.py", "runtime_status.py", "runtime_actions.py", "depth_ops.py", "contour_ops.py", "contour_edit.py", "ai_jobs.py", "ai_ops.py", "background_ops.py", "bake_ops.py", "adapters/__init__.py", "adapters/clipboard.py", "adapters/images.py", "adapters/materials.py", "adapters/meshes.py", "adapters/depth.py", "adapters/background.py", "adapters/upscale.py", "adapters/assets.py", "geometry/__init__.py", "geometry/plane.py", "geometry/depth.py", "geometry/contour.py", "runtime/__init__.py", "runtime/transport.py", "runtime/protocol.py", "runtime/errors.py", "runtime/worker.py", "runtime/prepare.py", "runtime/base_python.py", "runtime/base_python.json", "runtime/inference.py", "runtime/upscale.py", "runtime/RealESRGAN-LICENSE.txt", "runtime/moge3_prepare.py", "runtime/moge3_inference.py", "runtime/moge3_catalog.json", "runtime/moge3_requirements.lock", "runtime/MoGe3-LICENSES.txt", "runtime/MoGe3-moge-LICENSE.txt", "runtime/MoGe3-flex_gemm-LICENSE.txt", "runtime/MoGe3-utils3d-LICENSE.txt", "runtime/convert_fp16.py", "runtime/extras311.json", "runtime/catalog.json", "runtime/catalog311.json", "runtime/requirements311.lock", "runtime/requirements.lock", "runtime/catalog311dml.json", "runtime/requirements311dml.lock", "LICENSE", "SOURCES.md", "ai_job_persistence.py", "ai_job_worker.py", "body_rebuild.py", "body_refine.py", "body_texture_budget.py", "closure_textures.py", "feedback.py", "geometry/body_components.py", "geometry/image_features.py", "geometry/plane_evidence.py", "geometry/texture_tile.py", "interaction.json", "maintenance_core.py", "maintenance_ops.py"]

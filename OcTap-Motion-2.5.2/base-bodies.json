@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "bodies": [
+    "BASE_1",
+    "BASE_2"
+  ],
+  "vertices": 6890,
+  "joints": 24,
+  "pose_keys": 207,
+  "files": {
+    "base-bodies.npz": "d6a7617ebb0ea191395e6b1618e409acbebb6b482dec9b14514b329235d1e016",
+    "base-pose-0.npz": "146cc4f066242e85c2b7725532e2df9df3bcdab7cca2e86b0866aa72fdf39e0b",
+    "base-pose-1.npz": "099b9a3a206fb7377810826e48829e63e2ba4d3e176f8293e2bfe64ee6160790",
+    "base-pose-2.npz": "c916162a000fcb50f9626ca0c315cf9aa1ba017399c156d7558f6b6bcf477b30"
+  }
+}

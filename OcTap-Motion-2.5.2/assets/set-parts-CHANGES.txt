@@ -1,0 +1,7 @@
+Source: Sam Wasserman (wassermanproductions.com), Blockout
+Revision: 3f2d0564fd575f70fc28e9bfaa7e94b05e3955d9
+https://github.com/wassermanproductions/blockout
+
+OcTap converted selected procedural grey-box meshes into indexed triangles for Blender. The meshes use metres, Z up and Y forward, with the origin centred at the base. OcTap removed zero-area faces, applied neutral materials, and added detector labels, dimensions and orientation metadata. The resource contains mesh data only.
+
+Four separate OcTap assets were authored in Blender from mesh primitives. Their identifiers start with `octap.` and their individual entries list OcTap Blender as the source. The original upstream entries and their attribution are unchanged.

@@ -1,0 +1,403 @@
+{
+  "version": 2,
+  "in_place_threshold_m": 0.1,
+  "loop_angle_deg": 15,
+  "rules": [
+    {
+      "category": "Idle",
+      "label": "待机",
+      "keywords": [
+        "idle",
+        "standing",
+        "stand still"
+      ],
+      "synonyms": [
+        "待机",
+        "站立"
+      ]
+    },
+    {
+      "category": "Walk",
+      "label": "走路",
+      "keywords": [
+        "walk",
+        "walking",
+        "strafe",
+        "strafing"
+      ],
+      "synonyms": [
+        "走",
+        "走路",
+        "步行",
+        "横移"
+      ]
+    },
+    {
+      "category": "Run",
+      "label": "跑步",
+      "keywords": [
+        "run",
+        "running",
+        "jog",
+        "sprint"
+      ],
+      "synonyms": [
+        "跑",
+        "跑步",
+        "慢跑"
+      ]
+    },
+    {
+      "category": "Dance",
+      "label": "舞蹈",
+      "keywords": [
+        "dance",
+        "dancing",
+        "hip hop",
+        "salsa"
+      ],
+      "synonyms": [
+        "舞",
+        "舞蹈",
+        "跳舞",
+        "街舞"
+      ]
+    },
+    {
+      "category": "Jump",
+      "label": "跳跃",
+      "keywords": [
+        "jump",
+        "leap",
+        "hop",
+        "land"
+      ],
+      "synonyms": [
+        "跳",
+        "跳跃",
+        "落地"
+      ]
+    },
+    {
+      "category": "Fight",
+      "label": "格斗",
+      "keywords": [
+        "punch",
+        "kick",
+        "fight",
+        "boxing",
+        "martelo",
+        "body block"
+      ],
+      "synonyms": [
+        "格斗",
+        "拳",
+        "踢",
+        "战斗"
+      ]
+    },
+    {
+      "category": "Sit",
+      "label": "坐下",
+      "keywords": [
+        "sit",
+        "sitting",
+        "seated",
+        "kneel",
+        "kneeling"
+      ],
+      "synonyms": [
+        "坐",
+        "坐下",
+        "跪"
+      ]
+    },
+    {
+      "category": "Death",
+      "label": "倒地",
+      "keywords": [
+        "death",
+        "die",
+        "dying",
+        "fall",
+        "knockdown",
+        "crash"
+      ],
+      "synonyms": [
+        "倒地",
+        "死亡",
+        "摔倒"
+      ]
+    },
+    {
+      "category": "Climb",
+      "label": "攀爬",
+      "keywords": [
+        "climb",
+        "climbing",
+        "ladder"
+      ],
+      "synonyms": [
+        "攀爬",
+        "爬"
+      ]
+    },
+    {
+      "category": "Sword",
+      "label": "持剑",
+      "keywords": [
+        "sword",
+        "saber",
+        "blade"
+      ],
+      "synonyms": [
+        "持剑",
+        "剑"
+      ]
+    },
+    {
+      "category": "Gun",
+      "label": "持枪",
+      "keywords": [
+        "rifle",
+        "pistol",
+        "gun",
+        "shoot",
+        "grenade"
+      ],
+      "synonyms": [
+        "持枪",
+        "枪",
+        "射击",
+        "手雷"
+      ]
+    },
+    {
+      "category": "Crouch",
+      "label": "蹲伏",
+      "keywords": [
+        "crouch",
+        "crouching",
+        "sneak"
+      ],
+      "synonyms": [
+        "蹲",
+        "蹲伏",
+        "潜行"
+      ]
+    },
+    {
+      "category": "Turn",
+      "label": "转身",
+      "keywords": [
+        "turn",
+        "turning"
+      ],
+      "synonyms": [
+        "转身",
+        "转向"
+      ]
+    }
+  ],
+  "official_taxonomy_source": {
+    "url": "https://www.mixamo.com/js/mixamo.min.1295a6f5.js",
+    "verified_on": "2026-10-27",
+    "sha256": "8424a2855c12fb23a7e08755907bcb6a3c72803193fb6fa28d3f19714b07e3e6",
+    "scope": "Official Animation Genre names only; filename rules do not establish official per-motion membership"
+  },
+  "official_genres": [
+    {
+      "name": "Combat",
+      "label": "格斗"
+    },
+    {
+      "name": "Adventure",
+      "label": "冒险"
+    },
+    {
+      "name": "Sport",
+      "label": "运动"
+    },
+    {
+      "name": "Dance",
+      "label": "舞蹈"
+    },
+    {
+      "name": "Fantasy",
+      "label": "奇幻"
+    },
+    {
+      "name": "Superhero",
+      "label": "超级英雄"
+    },
+    {
+      "name": "Skinning Test",
+      "label": "蒙皮测试"
+    }
+  ],
+  "genre_rules": [
+    {
+      "category": "Skinning Test",
+      "label": "蒙皮测试",
+      "keywords": [
+        "skinning test",
+        "skin test",
+        "range of motion",
+        "t pose"
+      ],
+      "synonyms": [
+        "蒙皮测试"
+      ]
+    },
+    {
+      "category": "Superhero",
+      "label": "超级英雄",
+      "keywords": [
+        "superhero",
+        "super hero",
+        "superman",
+        "flying",
+        "heroic"
+      ],
+      "synonyms": [
+        "超级英雄",
+        "英雄"
+      ]
+    },
+    {
+      "category": "Fantasy",
+      "label": "奇幻",
+      "keywords": [
+        "magic",
+        "spell",
+        "wizard",
+        "sorcerer",
+        "witch",
+        "casting",
+        "mutant",
+        "zombie",
+        "creature"
+      ],
+      "synonyms": [
+        "奇幻",
+        "魔法",
+        "怪物",
+        "丧尸"
+      ]
+    },
+    {
+      "category": "Dance",
+      "label": "舞蹈",
+      "keywords": [
+        "dance",
+        "dancing",
+        "hip hop",
+        "salsa",
+        "samba",
+        "rumba",
+        "twist dance",
+        "breakdance"
+      ],
+      "synonyms": [
+        "舞蹈",
+        "跳舞",
+        "街舞"
+      ]
+    },
+    {
+      "category": "Sport",
+      "label": "运动",
+      "keywords": [
+        "tennis",
+        "basketball",
+        "soccer",
+        "football",
+        "baseball",
+        "golf",
+        "swimming",
+        "sport",
+        "sprint",
+        "jog",
+        "gym",
+        "fitness"
+      ],
+      "synonyms": [
+        "运动",
+        "体育",
+        "网球",
+        "篮球",
+        "游泳"
+      ]
+    },
+    {
+      "category": "Combat",
+      "label": "格斗",
+      "keywords": [
+        "combat",
+        "fight",
+        "fighting",
+        "punch",
+        "kick",
+        "boxing",
+        "martelo",
+        "body block",
+        "rifle",
+        "pistol",
+        "gun",
+        "shoot",
+        "grenade",
+        "sword",
+        "saber",
+        "blade",
+        "longbow",
+        "axe",
+        "takedown"
+      ],
+      "synonyms": [
+        "战斗",
+        "格斗",
+        "持枪",
+        "持剑"
+      ]
+    },
+    {
+      "category": "Adventure",
+      "label": "冒险",
+      "keywords": [
+        "adventure",
+        "walk",
+        "walking",
+        "run",
+        "running",
+        "jump",
+        "leap",
+        "land",
+        "sit",
+        "sitting",
+        "stand",
+        "standing",
+        "idle",
+        "climb",
+        "crouch",
+        "sneak",
+        "turn",
+        "wave",
+        "greet",
+        "gesture",
+        "crawl",
+        "fall",
+        "death",
+        "dying",
+        "roll",
+        "reach",
+        "locomotion"
+      ],
+      "synonyms": [
+        "冒险",
+        "移动",
+        "行走",
+        "待机"
+      ]
+    }
+  ]
+}

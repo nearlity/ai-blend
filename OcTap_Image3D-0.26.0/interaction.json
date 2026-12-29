@@ -1,0 +1,191 @@
+{
+  "1": {
+    "IDLE": "套索",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "下笔套索"
+  },
+  "2": {
+    "IDLE": "矩形",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "下笔矩形"
+  },
+  "3": {
+    "IDLE": "折线",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "下笔折线"
+  },
+  "4": {
+    "IDLE": "圆",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "下笔圆"
+  },
+  "5": {
+    "IDLE": "椭圆",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "下笔椭圆"
+  },
+  "Shift Q": {
+    "IDLE": "循环绘制方式",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "下笔绘制方式"
+  },
+  "Ctrl D": {
+    "IDLE": "图片操作",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "图片操作"
+  },
+  "Ctrl F": {
+    "IDLE": "深度档菜单",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "下笔深度档"
+  },
+  "J": {
+    "IDLE": "循环可用深度档",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "下笔深度档"
+  },
+  "F": {
+    "IDLE": "下次厚度",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "当前厚度"
+  },
+  "V": {
+    "IDLE": "去背景阈值",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "去背景阈值"
+  },
+  "P": {
+    "IDLE": "单面透视开关",
+    "DRAW": "状态可见；设置冻结",
+    "PREVIEW": "状态可见；设置冻结",
+    "TRANSFORM": "状态可见；设置冻结",
+    "SELECTED": "下笔单面透视"
+  },
+  "L": {
+    "IDLE": "下笔补面开关",
+    "DRAW": "状态可见；设置冻结",
+    "PREVIEW": "状态可见；设置冻结",
+    "TRANSFORM": "状态可见；设置冻结",
+    "SELECTED": "下笔补面开关"
+  },
+  "K": {
+    "IDLE": "恢复默认；P/L关闭",
+    "DRAW": "设置冻结",
+    "PREVIEW": "设置冻结",
+    "TRANSFORM": "设置冻结",
+    "SELECTED": "下笔恢复默认；P/L关闭"
+  },
+  "H": {
+    "IDLE": "展开或收起简短提示",
+    "DRAW": "展开或收起简短提示",
+    "PREVIEW": "展开或收起简短提示",
+    "TRANSFORM": "展开或收起简短提示",
+    "SELECTED": "展开或收起简短提示"
+  },
+  "W": {
+    "IDLE": "正对图片",
+    "DRAW": "视图设置冻结",
+    "PREVIEW": "视图设置冻结",
+    "TRANSFORM": "视图设置冻结",
+    "SELECTED": "正对图片"
+  },
+  "Esc / Shift E": {
+    "IDLE": "退出绘制工具",
+    "DRAW": "Esc取消整笔；Shift E不响应",
+    "PREVIEW": "Esc取消整笔；Shift E不响应",
+    "TRANSFORM": "折线Esc取消整笔；其他还原变换",
+    "SELECTED": "退出绘制工具"
+  },
+  "左键": {
+    "IDLE": "单击选物；拖拽绘制；折线落首点",
+    "DRAW": "折线落点；P折线第4点生成；其他松开生成",
+    "PREVIEW": "单击确认生成",
+    "TRANSFORM": "折线添点中确认后继续；预览中或其他确认生成",
+    "SELECTED": "单击选物；拖拽下笔；折线落首点"
+  },
+  "右键": {
+    "IDLE": "原生菜单",
+    "DRAW": "折线按可见预览生成；其他取消",
+    "PREVIEW": "折线确认生成；其他取消",
+    "TRANSFORM": "折线确认生成；其他还原变换",
+    "SELECTED": "原生菜单"
+  },
+  "Enter": {
+    "IDLE": "不响应",
+    "DRAW": "确认固定选区",
+    "PREVIEW": "确认生成",
+    "TRANSFORM": "确认当前变换",
+    "SELECTED": "不响应"
+  },
+  "Ctrl Enter / Ctrl 松开": {
+    "IDLE": "不响应",
+    "DRAW": "进入预览",
+    "PREVIEW": "确认生成",
+    "TRANSFORM": "同Enter",
+    "SELECTED": "不响应"
+  },
+  "G / S / R": {
+    "IDLE": "原生变换",
+    "DRAW": "折线移动/缩放/旋转",
+    "PREVIEW": "移动/缩放/旋转选区",
+    "TRANSFORM": "切换变换方式",
+    "SELECTED": "原生变换"
+  },
+  "Space": {
+    "IDLE": "不响应",
+    "DRAW": "按住移动选区",
+    "PREVIEW": "按住移动选区",
+    "TRANSFORM": "临时移动",
+    "SELECTED": "不响应"
+  },
+  "Ctrl Z": {
+    "IDLE": "原生撤销",
+    "DRAW": "撤销草稿一步",
+    "PREVIEW": "撤销草稿一步",
+    "TRANSFORM": "还原当前变换",
+    "SELECTED": "原生撤销"
+  },
+  "Backspace": {
+    "IDLE": "不响应",
+    "DRAW": "折线退一点",
+    "PREVIEW": "不响应",
+    "TRANSFORM": "不响应",
+    "SELECTED": "不响应"
+  },
+  "Alt": {
+    "IDLE": "P折线点击关闭吸附；其他原生行为",
+    "DRAW": "P折线临时关闭角点吸附",
+    "PREVIEW": "不响应",
+    "TRANSFORM": "不响应",
+    "SELECTED": "P折线点击关闭吸附；其他原生行为"
+  },
+  "中键 / 滚轮": {
+    "IDLE": "原生视图；多棱柱滚轮改边数",
+    "DRAW": "视图导航；多棱柱滚轮改边数",
+    "PREVIEW": "视图导航；多棱柱滚轮改边数",
+    "TRANSFORM": "视图导航",
+    "SELECTED": "原生视图；多棱柱滚轮改边数"
+  }
+}

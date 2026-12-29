@@ -1,0 +1,12 @@
+MotionBricks-SOMA-RP-v1 (SOMA FP32 ONNX, MotionBricks 0.2.0)
+Licensed by NVIDIA Corporation under the NVIDIA Open Model Agreement.
+The unmodified model is distributed separately from the Blender add-on.
+Model license: motionbricks-model-license.pdf
+Model and software source: https://github.com/NVlabs/motionbricks/tree/54fc563aeaaf819a753d72cc9fdc6713989cdd43
+The OcTap NumPy adapter uses the SOMA tensor and endpoint conventions of the
+NVIDIA Apache-2.0 implementation. See motionbricks-apache.txt in the add-on.
+The 30 rest frames in motionbricks-rest.json were extracted from the NVIDIA
+MotionBricks SOMA USD asset and converted to metres and XYZW quaternions.
+Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES.
+License for that asset: https://creativecommons.org/licenses/by/4.0/
+No NVIDIA evaluation motion examples are included.

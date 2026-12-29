@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "sha256": "ce858d8bd908928d0b1af3c199168a4e7a6ba8a3646da660980aa4412a61abda",
+  "source_sha256": "de05c7a5600cdb957473504b33f24ba4c098f358af68c42be117d66606379c1a",
+  "meshes": [
+    "立方体",
+    "立方体.001",
+    "立方体.002",
+    "立方体.003",
+    "立方体.004",
+    "立方体.005",
+    "立方体.006",
+    "立方体.007",
+    "立方体.008",
+    "球体"
+  ],
+  "preset": "REFERENCE",
+  "reference_frame": 14,
+  "sole_xy_scale": 1.1,
+  "policy": "FK copy; original controls and file preserved"
+}

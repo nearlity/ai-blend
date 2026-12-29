@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "model": {
+    "id": "microsoft/TRELLIS.2-4B",
+    "revision": "af44b45f2e35a493886929c6d786e563ec68364d",
+    "sha256": "222c359ab1ed9bc6735a640a34f95d47f8681b9bc4aaa101bfb80274676253c6"
+  },
+  "files": [
+    {
+      "root": "models",
+      "path": "pipeline.json",
+      "size": 4186,
+      "sha256": "222c359ab1ed9bc6735a640a34f95d47f8681b9bc4aaa101bfb80274676253c6"
+    },
+    {
+      "root": "sparse",
+      "path": "ckpts/ss_dec_conv3d_16l8_fp16.json",
+      "size": 245,
+      "sha256": "646781293f1cda74720de85d1cef50a957fb4aebd9a4bd014e454e32f2330ac5"
+    },
+    {
+      "root": "sparse",
+      "path": "ckpts/ss_dec_conv3d_16l8_fp16.safetensors",
+      "size": 147591972,
+      "sha256": "1c76d4a40519aa2d711cc263a8404105231ac26db31d946bed48b84fee79009a"
+    },
+    {
+      "root": "models",
+      "path": "ckpts/ss_flow_img_dit_1_3B_64_bf16.json",
+      "size": 467,
+      "sha256": "6cdfb636854f60ffcadd8c49244169cd449f34c5ccdb55b5ff7c04678f9c399e"
+    },
+    {
+      "root": "models",
+      "path": "ckpts/ss_flow_img_dit_1_3B_64_bf16.safetensors",
+      "size": 2584426920,
+      "sha256": "ca01377c485bec418076d38ee80166d32dc776d744f2553b835cba1e97a7abf6"
+    },
+    {
+      "root": "pixal",
+      "path": "models/pixal3d/ckpts/shape_dec_next_dc_f16c32_fp16.json",
+      "size": 678,
+      "sha256": "5f1b856dffce79466fb18f5f0eefc08f08c673b24b3c05b20359c0b6d318a209"
+    },
+    {
+      "root": "pixal",
+      "path": "models/pixal3d/ckpts/shape_dec_next_dc_f16c32_fp16.safetensors",
+      "size": 948490494,
+      "sha256": "e3b718d3e43e4f8780e9a24ac6fff231811a67e3b058e336e10fe654c911d581"
+    },
+    {
+      "root": "models",
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_512_bf16.json",
+      "size": 458,
+      "sha256": "ddbd7a1d34ce9a8e7af2f6ef9ae686d9ab49f69e62dacb98d8409b511cdbd5e2"
+    },
+    {
+      "root": "models",
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_512_bf16.safetensors",
+      "size": 2584574424,
+      "sha256": "ec5e0917ef9b7e25ad51dffc7d19687a42019871f94239f2fa7f86264c55b70f"
+    },
+    {
+      "root": "models",
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_1024_bf16.json",
+      "size": 458,
+      "sha256": "7ebd6d367393f52fee9e92c2b3d727a9026a338549c6a6fa84c7ea122140ffdd"
+    },
+    {
+      "root": "models",
+      "path": "ckpts/slat_flow_img2shape_dit_1_3B_1024_bf16.safetensors",
+      "size": 2584574424,
+      "sha256": "07cd0596f634c5adc1890023d16023afc5eed02fb84b22bb23aff5bf0030fbbd"
+    },
+    {
+      "root": "texture",
+      "path": "ckpts/tex_dec_next_dc_f16c32_fp16.json",
+      "size": 705,
+      "sha256": "22074e4ab5b28e2b72d33a3fe61bf416134b89e12d0fc5c729f37da75da0c4d1"
+    },
+    {
+      "root": "texture",
+      "path": "ckpts/tex_dec_next_dc_f16c32_fp16.safetensors",
+      "size": 948458812,
+      "sha256": "97ea69addea2ecd9312910f5f548234665eef51c088386180b7cd5b258645e3c"
+    },
+    {
+      "root": "texture",
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_512_bf16.json",
+      "size": 458,
+      "sha256": "3093796257a62f838d2e5578ac4580ca3b7d88d10b87d348065d3fdfcc4c2077"
+    },
+    {
+      "root": "texture",
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_512_bf16.safetensors",
+      "size": 2584672728,
+      "sha256": "8371aa1c5d13be79dcd5ddfd2cf3835e902e204dc34427169a1c702828e1a94d"
+    },
+    {
+      "root": "texture",
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.json",
+      "size": 458,
+      "sha256": "31f4fdad9974930e5e9324ac9dfb6ef7de6b30cea51854ba515ef827a8d353b2"
+    },
+    {
+      "root": "texture",
+      "path": "ckpts/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.safetensors",
+      "size": 2584672728,
+      "sha256": "580401269059a339b8318ab9ced459a13ba63391721c83a6c383198c29e77686"
+    },
+    {
+      "root": "pixal",
+      "path": "models/dinov3/config.json",
+      "size": 745,
+      "sha256": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5"
+    },
+    {
+      "root": "pixal",
+      "path": "models/dinov3/config.json.chunks.json",
+      "size": 103,
+      "sha256": "2b5b105eb5ab282c72f5a2efb048ba7235513475f857fbd4c6291bf8aa399a11"
+    },
+    {
+      "root": "pixal",
+      "path": "models/dinov3/LICENSE.md.chunks.json",
+      "size": 104,
+      "sha256": "c731f355b07c312bd27d8e2fdfeaa76aa8aaa47d9e9ebb377d99729618662b0b"
+    },
+    {
+      "root": "pixal",
+      "path": "models/dinov3/model.safetensors",
+      "size": 1212559808,
+      "sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179"
+    },
+    {
+      "root": "pixal",
+      "path": "models/dinov3/model.safetensors.chunks.json",
+      "size": 1471,
+      "sha256": "221bcaba5d05c61cd12000695b935cf817be63306622ff761435f161e03b8d8c"
+    },
+    {
+      "root": "pixal",
+      "path": "models/dinov3/preprocessor_config.json",
+      "size": 585,
+      "sha256": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7"
+    },
+    {
+      "root": "pixal",
+      "path": "models/dinov3/preprocessor_config.json.chunks.json",
+      "size": 103,
+      "sha256": "7143afc5bae8accc3bafafd0294de76ea3596fdf4038f1d4504de7fdd746107f"
+    },
+    {
+      "root": "pixal",
+      "path": "models/dinov3/README.md.chunks.json",
+      "size": 105,
+      "sha256": "2cc8b7c9271bce2c530fd86e472231acee54591b4665e2780b46127d4c9310de"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/__init__.py",
+      "size": 147,
+      "sha256": "b953c8a82e54705708a115dd0e53b7ca5ccf45b71517463a5e9b8e0de318ee43"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/datasets/components.py",
+      "size": 7625,
+      "sha256": "7954db0d5237afdb8d59b2c277325e7845d0897f5122515377fa2dee4a0f0db8"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/datasets/flexi_dual_grid.py",
+      "size": 6946,
+      "sha256": "b365e942258255fe3e4d1d43eaf7320e4fbc415d3186600b44b3f75ee826debc"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/datasets/sparse_structure_latent.py",
+      "size": 6035,
+      "sha256": "c3da42606cffbac6b18c0e53cc9140bb59fb8b4e3a1815c9ca1621d6ca6e81fb"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/datasets/sparse_voxel_pbr.py",
+      "size": 12126,
+      "sha256": "2733ed47078ad11453e71ec964821691c31c61d268d323fe5f3474d58a127d0a"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/datasets/structured_latent.py",
+      "size": 8490,
+      "sha256": "da7db26805b9aaccd179dae84e0faaa0d4a58aff4418fca48cfc4e00ea42bcf7"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/datasets/structured_latent_shape.py",
+      "size": 3833,
+      "sha256": "edbd3037666610ffdb5f3e852c837408410cf336a5c3cf59eac939eea7a22953"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/datasets/structured_latent_svpbr.py",
+      "size": 12932,
+      "sha256": "035f5cbe899c0db645cd5fb34b611fa5bc65435780aded4cb9f516accc4f7d98"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/datasets/__init__.py",
+      "size": 1742,
+      "sha256": "d6fee0dfb41d1ba93c7d1a8c7282f600ef7e5afddcddf46c935ca4cb1d45350a"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/models/sparse_elastic_mixin.py",
+      "size": 906,
+      "sha256": "17b85bc281172d72fec8944821693819643df7eae11713b2a87eed142c09c833"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/models/sparse_structure_flow.py",
+      "size": 10220,
+      "sha256": "5c306b4706be52c3e1fc93ff53e5d50cc949372daae8ced19520325b7cada024"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/models/sparse_structure_vae.py",
+      "size": 10192,
+      "sha256": "bbef234dc85312cc4ccae55837b40e03c897f4267198d8414d403c425ff06dec"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/models/structured_latent_flow.py",
+      "size": 8173,
+      "sha256": "bc4846bda96a13e46a558b43dcb200e8dd931c759aac0d29f53f60d13416bc68"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/models/__init__.py",
+      "size": 2914,
+      "sha256": "2c63422a35003fd2064f22418882ed9c6bcd562fceeadabfb03b84962260789e"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/image_feature_extractor.py",
+      "size": 4578,
+      "sha256": "3783b742302a33518a4947eeeebdf3199a4e9459460939577fadac2c89adaae0"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/norm.py",
+      "size": 946,
+      "sha256": "c699663009bdf6dfa39f89cad3786c7502d9be165a662ef684021bafa59f226f"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/spatial.py",
+      "size": 1811,
+      "sha256": "4a029d5077bb0a5412ee5eceb8de21d3b4c8920a8f53d477441c3c3219a0da3c"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/utils.py",
+      "size": 2005,
+      "sha256": "7a80c712b6d91f0c99046e1fb7666aa1d48fe9ecde1507f05618148f887dc748"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/base.py",
+      "size": 2139,
+      "sha256": "e89016383a84c0cad6cb7f0875c26a01dccc153be3726a00c96f631f3377d670"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/trellis2_image_to_3d.py",
+      "size": 24738,
+      "sha256": "b889e3911cb450cf6ddfb9e63dedbd7208c080ffada81abbc7220ce5514865b4"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/trellis2_texturing.py",
+      "size": 16611,
+      "sha256": "14a6f8ee2bca120f76e0112f2733cd250764637709ff642fd6846ae97c63b1e6"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/__init__.py",
+      "size": 1633,
+      "sha256": "88946215d43bc6e8c095b40dc3de9ea76bb4fb4d175d0228829ec865bb790ba9"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/renderers/mesh_renderer.py",
+      "size": 24597,
+      "sha256": "b09c89073e1f3c80812af6ff674a7a53e2964f04bbfbb692c6708b6b2acb9c94"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/renderers/pbr_mesh_renderer.py",
+      "size": 22941,
+      "sha256": "ab33ba6d04b2d1b7e518b90372b242cbe00ad9043be66a22e681261b04de7872"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/renderers/voxel_renderer.py",
+      "size": 2164,
+      "sha256": "8850ca41baa6570f9926ea86f9c6d8f4e5b38077cc437d83f32012156e12efdc"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/renderers/__init__.py",
+      "size": 1008,
+      "sha256": "53d28a650ef53022270d4a6e9e4a8f66714b1cf8edef0b1d7303e1eb8290a576"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/representations/__init__.py",
+      "size": 897,
+      "sha256": "861585d0d741e2cb592cef0d252ccc08fe414356fb44f7e84a79185eed841d28"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/basic.py",
+      "size": 41018,
+      "sha256": "3ccae80d1eff630d920e26ad5326b2cf47e046e28c1a645da3620f82859fd291"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/utils.py",
+      "size": 2814,
+      "sha256": "66a7d6a13b626a8e170e97881f94b93f28be7796c0c3ba429201a59a11a95e24"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/__init__.py",
+      "size": 2544,
+      "sha256": "89081e15c64c61328300ad1e8a10024d300431359ffad47aab38115d45ba7908"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/data_utils.py",
+      "size": 9113,
+      "sha256": "8868ed0cf40af75e3eaf68a4b5912b7220ed884b063b8058a41f8c53deb393a1"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/dist_utils.py",
+      "size": 2625,
+      "sha256": "0e91c7c5b67c229cf48d12eb32b50f804dd77e6e16fe85544c93c1f17f3fc5fc"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/elastic_utils.py",
+      "size": 8250,
+      "sha256": "eb743b8015232bcc67e33104a4c8d212d41664dbb9a6ea10866dc499f229bc30"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/general_utils.py",
+      "size": 13859,
+      "sha256": "a6d73f04bd00759e3922fa1adc032aa608332534e4aea12dfd2cc51ffd410353"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/grad_clip_utils.py",
+      "size": 3365,
+      "sha256": "c6058be0fdc81dd10da9d88945bad4820f7a35afa2699262b179d81a6686754d"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/loss_utils.py",
+      "size": 3075,
+      "sha256": "0614d65eb03eb43e14263080e8c65f8e4b0592c4fcff9a2edbd7ff541bf4d02d"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/mesh_utils.py",
+      "size": 10044,
+      "sha256": "36d561555bfcc4c41ea123b6d37298fff8d0ec7b6f70fc62c1956f50cb75cec5"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/random_utils.py",
+      "size": 896,
+      "sha256": "675c2f4f3047a0145d18feabbcb6b0028b39177a3fc7b82b48d4dbd8f0107aca"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/render_utils.py",
+      "size": 6110,
+      "sha256": "51c9d745b7c01dbf2e2ea14280eaca145c1ce500321cef1dac0261212cea2d4e"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/vis_utils.py",
+      "size": 1341,
+      "sha256": "5d233119c5d765d0fce62ea11187baff5139f546633dc06d5fb8b43fdd245697"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/utils/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/models/sc_vaes/fdg_vae.py",
+      "size": 3930,
+      "sha256": "6c6802f6fc824cc4e5d116049bfca84444f4561b2a32e2ccd37e9c762321cd21"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/models/sc_vaes/sparse_unet_vae.py",
+      "size": 20400,
+      "sha256": "97c5e88d999068922a0a38749a1989cc7d27f0927039957df1dcbfd2bd9f42b4"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/attention/config.py",
+      "size": 756,
+      "sha256": "a816989fb87e50937f0def7160a40d660219875d3f7bd6416ec0e35c0f553d26"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/attention/full_attn.py",
+      "size": 5534,
+      "sha256": "bd56763190a900d9e2a0e38dabd21072b227f654dd68f001929b8191fcd87625"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/attention/modules.py",
+      "size": 4310,
+      "sha256": "30935ff98c4a9120d866f6bd1c171153c3b3077894032009aba11bc32353a733"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/attention/rope.py",
+      "size": 2033,
+      "sha256": "5d5b1821f3743aa824c9f3b4db6121c18d14d6c8a72d42238b3944feefd829b6"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/attention/__init__.py",
+      "size": 71,
+      "sha256": "c133edbd978adcba7ee913ec6d36eb0911cfcf85b8b3085b27f69fd67f7b1b0e"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/basic.py",
+      "size": 32143,
+      "sha256": "e867e429b9c2fe154000725596b626273fb567025b9c232f3cc79140f00605b7"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/config.py",
+      "size": 1298,
+      "sha256": "7ec35729ec967e63bbd6887bc391d5d8d513e63041a58dd687e01ef5ea03ae6f"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/linear.py",
+      "size": 402,
+      "sha256": "44e8668cc071dc0998a73fe51c8123f285fbc910f5fa4d765ad0a12fe21be059"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/nonlinearity.py",
+      "size": 910,
+      "sha256": "790b4b85edc0ab1a9eb9cb9fbd58c9ac0232ec25a3d9b4bf7e6635ba2de24097"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/norm.py",
+      "size": 2280,
+      "sha256": "6320c2ed1e61ae9d6611cd9d8e14ab7b080546917c373385884febf009ef316f"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/__init__.py",
+      "size": 2303,
+      "sha256": "7bb5f88b769568fc59fd07d208d44c58d2a3a7e22609da6dcb8de573fe1138e7"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/transformer/blocks.py",
+      "size": 6472,
+      "sha256": "bee5ac02e5b054dbc151ec54658489e9e512d5bba627c31b37f11698663f9540"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/transformer/modulated.py",
+      "size": 6451,
+      "sha256": "6e512d22e7693cd5940ac6b4d29a0d2ab170adf4d12762e10a8ee00a16ca182a"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/transformer/__init__.py",
+      "size": 47,
+      "sha256": "9838f0c93475b59778ff055d21372db80a5307d121b18acc328e25c446e97283"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/attention/full_attn.py",
+      "size": 10584,
+      "sha256": "8f9de6c222488bb857a70854203cc461b612c41a86c8623175de6e69c6c8d8a2"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/attention/modules.py",
+      "size": 6474,
+      "sha256": "2c45267b719b26fbaee6af81b1655b7adfa7a62ba114183ca179a934b5101727"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/attention/rope.py",
+      "size": 2683,
+      "sha256": "298572025ccd6e711afd1bcd1851145001757937b28cb6cc97a36887ba3ae86b"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/attention/windowed_attn.py",
+      "size": 9417,
+      "sha256": "fe583d1fe481476261ac87fe58dc53dc818ad44434bc7d7182e71c9f72418704"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/attention/__init__.py",
+      "size": 80,
+      "sha256": "8bae1117f66252c986781f5b754717fe218d20d064a7dca2bd512288f96ebeb6"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/conv/config.py",
+      "size": 347,
+      "sha256": "ed6505a70dcc94785ce6d8f2e9d40dff3a0edc39e5d2bceea60128f9ed48332b"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/conv/conv.py",
+      "size": 1376,
+      "sha256": "a1e9f62fdf70f5443967a81b4ca99c0c863d20b063b44ffe264b0fd68bf3e5e3"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/conv/conv_flex_gemm.py",
+      "size": 2749,
+      "sha256": "281fa1c8449732a94d99a24facb437600ab08d8185214d8434008456d56b83d8"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/conv/conv_spconv.py",
+      "size": 3443,
+      "sha256": "cbd7ecd77bddd974ef0fde04adf38e95b0f424247c58ed08dce179c52c19b580"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/conv/conv_torchsparse.py",
+      "size": 1455,
+      "sha256": "4a75b51a6fef42b740c15767b6b0b3e7e4c292234bb1a8f6147889e294f8e5ca"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/conv/__init__.py",
+      "size": 75,
+      "sha256": "da50648b5c8975ab8eb9574df2582d5c0dc03ddc102d301052003ef65af399e2"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/spatial/basic.py",
+      "size": 4387,
+      "sha256": "0d3c0720c522a29d48c413c6f4fec91e6387909ca6d5c7d7054e5107678779fe"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/spatial/spatial2channel.py",
+      "size": 4510,
+      "sha256": "f36819339e48a89ed368f45feb0987309de23a4fe1d7d43eb347ab30a0b9f09c"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/spatial/__init__.py",
+      "size": 54,
+      "sha256": "088f42726f900354b9fae61b9342a52e4a3ee39ad7cf941d81596d11062957ed"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/transformer/blocks.py",
+      "size": 4993,
+      "sha256": "e8b64d7029fd81e6a291743afd18006dad979fb9dd5740948d59b966214dc626"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/transformer/modulated.py",
+      "size": 6313,
+      "sha256": "414ed771bdd665f33f9f5e5579e82f5f4e11d07c0026976cb3385552b6759da1"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/modules/sparse/transformer/__init__.py",
+      "size": 47,
+      "sha256": "9838f0c93475b59778ff055d21372db80a5307d121b18acc328e25c446e97283"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/rembg/BiRefNet.py",
+      "size": 1311,
+      "sha256": "ef7f34ac7387af5e6bdc91707b7c6bc203851f8576e8a5e681124918b1db84a8"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/rembg/__init__.py",
+      "size": 25,
+      "sha256": "141567eceee1c12c9241bcea1cfa5a6c352a888d3e6946405abaa52ed4e4e271"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/samplers/base.py",
+      "size": 305,
+      "sha256": "10bc216dc255e64746e51d929fc66d88efa7e3763e48a52a4fae3722d1e01869"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/samplers/classifier_free_guidance_mixin.py",
+      "size": 1402,
+      "sha256": "ebc71800c924c339169cdf5710784e0530f2f0893d694a185d7c90ba58ebd15c"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/samplers/flow_euler.py",
+      "size": 7709,
+      "sha256": "3f66e67010e84dcb391accd4a89f904e519409c7f7823ca215728137fa195e65"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/samplers/guidance_interval_mixin.py",
+      "size": 556,
+      "sha256": "0fda15c9f30a8bd6307deeffb53805a570f946b0e461d3629401e805b69092c2"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/pipelines/samplers/__init__.py",
+      "size": 143,
+      "sha256": "849397948f81ad6b344616e1fe59866c83871497aa7b31d8f557ab8d0425dd9f"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/representations/mesh/base.py",
+      "size": 8153,
+      "sha256": "0af8faecb827d2b2a44e2a32ea5a5988289fcd6ba2e14ed6112055e4dd5bd0e8"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/representations/mesh/__init__.py",
+      "size": 129,
+      "sha256": "8c029bd5340eccdb86b43df2070e078b80f642177a2134f1b9996f756fe40722"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/representations/voxel/voxel_model.py",
+      "size": 1586,
+      "sha256": "a0fedc3d7f870139236ff17ff8dbf29392dcb006930de7b94a280f6087a6ce37"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/representations/voxel/__init__.py",
+      "size": 30,
+      "sha256": "f3282f1059f0aa66d8490b7c37b1eef7079c94eef9fbe4c2d8e4ed730ab495dd"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/flow_matching/flow_matching.py",
+      "size": 13984,
+      "sha256": "7819c20703d11d896d8f97eeaa3e7327f8948309def8e9152eda8188a4fff7d3"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/flow_matching/sparse_flow_matching.py",
+      "size": 13829,
+      "sha256": "69bdf8fd517aeaee0a30edc15a6cc41f69050936296da164539a779520f50a70"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/vae/pbr_vae.py",
+      "size": 11761,
+      "sha256": "49750bdbc46a86fcdb13accef548164c4589da3de2fe16d95e5d53df73ed2380"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/vae/shape_vae.py",
+      "size": 11625,
+      "sha256": "7cec7bb181f7508e2ae2b998f3fe649a41812f1852a43c64b97bbcb2fca020a7"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/vae/sparse_structure_vae.py",
+      "size": 5069,
+      "sha256": "a616293d8c1d69646264cd83aba571bbc4087eafaf9193d42adf7dfe1118f518"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/flow_matching/mixins/classifier_free_guidance.py",
+      "size": 2408,
+      "sha256": "5f3a151d76dd37bed3a261aed84a721d99725b6aed7da8206b298c8d52c077b3"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/flow_matching/mixins/image_conditioned.py",
+      "size": 9155,
+      "sha256": "f83b74bd5011fb44fc79979dd502be9f043ff8dca32911763c08591a7d7a2763"
+    },
+    {
+      "root": "source",
+      "path": "trellis2/trainers/flow_matching/mixins/text_conditioned.py",
+      "size": 2517,
+      "sha256": "4bd667ff7a2e9930d795900e323114482390b865c919ae3214704f0737f5ded9"
+    }
+  ],
+  "python": {
+    "minor": 12
+  }
+}

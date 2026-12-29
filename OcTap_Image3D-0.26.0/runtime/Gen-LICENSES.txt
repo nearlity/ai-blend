@@ -1,0 +1,36 @@
+Image Scene Builder - independent TripoSR generation runtime
+
+TripoSR code: VAST AI / Stability AI, MIT.
+  https://github.com/VAST-AI-Research/TripoSR/tree/107cefdc244c39106fa830359024f6a2f1c78871
+  Full text: Gen-TripoSR-LICENSE.txt; unchanged source archive also retains LICENSE.
+  Apache-2.0 notices in the upstream transformer modules remain intact.
+TripoSR checkpoint: Stability AI / Tripo AI; official model card declares MIT.
+  https://huggingface.co/stabilityai/TripoSR/blob/5b521936b01fbe1890f6f9baed0254ab6351c04a/README.md
+  model.ckpt SHA256 429e2c6b22a0923967459de24d67f05962b235f79cde6b032aa7ed2ffcd970ee
+
+DINO ViT-B/16 configuration: facebook/dino-vitb16; official model card declares Apache-2.0.
+  https://huggingface.co/facebook/dino-vitb16/blob/f205d5d8e640a89a2b8ef0369670dfc37cc07fc2/README.md
+  Only config.json is separately distributed. No separate DINO checkpoint is downloaded.
+  Full Apache-2.0 terms: Gen-Apache-2.0.txt.
+Transformers 4.35.0: Hugging Face, Apache-2.0. Gen-Apache-2.0.txt is copied unchanged
+  from the exact wheel's transformers-4.35.0.dist-info/LICENSE.
+PyMCubes 0.1.6: P. M. Neila, BSD-3-Clause. Gen-PyMCubes-LICENSE.txt is copied from
+  the exact CP311 Windows wheel's original LICENSE.
+ANTLR4 Python runtime 4.9.3: The ANTLR Project, BSD-3-Clause.
+  https://github.com/antlr/antlr4/blob/4.9.3/LICENSE.txt
+  Full text: Gen-ANTLR-LICENSE.txt. Original Python source headers and egg-info
+  are copied from the hash-locked official source archive; setup.py is never run.
+
+Python 3.11.9 retains its PSF license inside the official NuGet archive.
+PyTorch/Torchvision retain BSD-style and bundled third-party licenses inside
+their unmodified wheels. Every other wheel retains all original license files,
+including native-library notices. These notices do not replace component terms.
+
+Exact URLs, versions, revisions, sizes and SHA256: gen_catalog.json and
+gen_requirements.lock. The small source patch only defers optional rembg/imageio
+imports. PyMCubes and local DINO configuration adapters are original project
+code; upstream archives and model checkpoint bytes are not rewritten.
+
+The add-on ZIP contains code, locks and these notices. The separate offline
+bundle contains pinned archives, wheels and model resources, not an installed
+venv, user images or projects. Import verification is not GPU/quality validation.

@@ -1,0 +1,1186 @@
+{
+  "schema_version": 1,
+  "runtime_id": "image-scene-builder-gen-runtime-v1",
+  "backend": "triposr",
+  "provider": "PyTorchCUDA",
+  "platform": "win_amd64",
+  "python": {
+    "major": 3,
+    "minor": 11,
+    "bits": 64
+  },
+  "cuda": "12.8",
+  "python_runtime": {
+    "version": "3.11.9",
+    "url": "https://api.nuget.org/v3-flatcontainer/python/3.11.9/python.3.11.9.nupkg",
+    "size": 17478009,
+    "sha256": "9283876d58c017e0e846f95b490da3bca0fc0a6ee1134b2870677cfb7eec3c67",
+    "python": "python/tools/python.exe",
+    "include": "python/tools/include",
+    "libs": "python/tools/libs",
+    "license": "PSF-2.0",
+    "license_file": "python/tools/LICENSE.txt",
+    "filename": "python.3.11.9.nupkg",
+    "required_files": {
+      "tools/python.exe": {
+        "size": 103192,
+        "sha256": "5f7b89a612c9b8af1d6456cdfcd1dbe5ca630849e79aebced9bee9a6694952ec"
+      },
+      "tools/include/Python.h": {
+        "size": 2963,
+        "sha256": "95c2b86df38ab7e696229feb3bb5b9ad7754afed6d0f585dcf65c2601e12fd45"
+      },
+      "tools/libs/python311.lib": {
+        "size": 360632,
+        "sha256": "e46f77c9c93172d4df1d959b86fe94c49b239271da8f7bebcb374eb8e08ca33d"
+      },
+      "tools/LICENSE.txt": {
+        "size": 36874,
+        "sha256": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419"
+      }
+    }
+  },
+  "dependencies": [
+    {
+      "name": "certifi",
+      "version": "2025.1.31",
+      "wheel": "certifi-2025.1.31-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/38/fc/bce832fd4fd99766c04d1ee0eead6b0ec6486fb100ae5e74c1d91292b982/certifi-2025.1.31-py3-none-any.whl",
+      "size": 166393,
+      "sha256": "ca78db4565a652026a4db2bcdf68f2fb589ea80d0be70e03929ed730746b84fe",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.4.1",
+      "wheel": "charset_normalizer-3.4.1-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/1e/ab/45b180e175de4402dcf7547e4fb617283bae54ce35c27930a6f35b6bef15/charset_normalizer-3.4.1-cp311-cp311-win_amd64.whl",
+      "size": 102441,
+      "sha256": "d7f50a1f8c450f3925cb367d011448c39239bb3eb4117c36a6d354794de4ce76",
+      "license": "MIT"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "wheel": "colorama-0.4.6-py2.py3-none-any.whl",
+      "size": 25335,
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "einops",
+      "version": "0.7.0",
+      "wheel": "einops-0.7.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/29/0b/2d1c0ebfd092e25935b86509a9a817159212d82aa43d7fb07eca4eeff2c2/einops-0.7.0-py3-none-any.whl",
+      "size": 44599,
+      "sha256": "0f3096f26b914f465f6ff3c66f5478f9a5e380bb367ffc6493a68143fbbf1fd1",
+      "license": "MIT"
+    },
+    {
+      "name": "filelock",
+      "version": "4.2.4",
+      "wheel": "filelock-4.2.4-py3-none-any.whl",
+      "size": 162475,
+      "sha256": "301241438c57936ef93f4243a94f2559022268bfcf9b375a9a72eb0f8db8358e",
+      "url": "https://files.pythonhosted.org/packages/e0/1b/5e74289a1878e666bb4b65fe5805a04cafcac2aa5f519ef1ead67ef91c56/filelock-4.2.4-py3-none-any.whl",
+      "license_expression": "MIT"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "wheel": "fsspec-2026.9.0-py3-none-any.whl",
+      "size": 221738,
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+      "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "0.17.3",
+      "wheel": "huggingface_hub-0.17.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/aa/f3/3fc97336a0e90516901befd4f500f08d691034d387406fdbde85bea827cc/huggingface_hub-0.17.3-py3-none-any.whl",
+      "size": 295010,
+      "sha256": "545eb3665f6ac587add946e73984148f2ea5c7877eac2e845549730570c1933a",
+      "license": "Apache"
+    },
+    {
+      "name": "idna",
+      "version": "3.10",
+      "wheel": "idna-3.10-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/76/c6/c88e154df9c4e1a2a66ccf0005a88dfb2650c1dffb6f5ce603dfbd452ce3/idna-3.10-py3-none-any.whl",
+      "size": 70442,
+      "sha256": "946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3",
+      "license": null
+    },
+    {
+      "name": "jinja2",
+      "version": "3.1.6",
+      "wheel": "jinja2-3.1.6-py3-none-any.whl",
+      "size": 134899,
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "wheel": "markupsafe-3.0.4-cp311-cp311-win_amd64.whl",
+      "size": 14328,
+      "sha256": "fdb4ca07ab75ffadab4a8b135ad59cdbb3156b99310f3d565370da74a15d6bd3",
+      "url": "https://files.pythonhosted.org/packages/91/89/f2b509f7bf79352e40117824c1070dbeafd4df67031d3fa98165a3134228/markupsafe-3.0.4-cp311-cp311-win_amd64.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "wheel": "mpmath-1.3.0-py3-none-any.whl",
+      "size": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1",
+      "wheel": "networkx-3.6.1-py3-none-any.whl",
+      "size": 2068504,
+      "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762",
+      "url": "https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "numpy",
+      "version": "1.26.4",
+      "wheel": "numpy-1.26.4-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/3f/6b/5610004206cf7f8e7ad91c5a85a8c71b2f2f8051a0c0c4d5916b76d6cbb2/numpy-1.26.4-cp311-cp311-win_amd64.whl",
+      "size": 15811913,
+      "sha256": "cd25bcecc4974d09257ffcd1f098ee778f7834c3ad767fe5db785be9a4aa9cb2",
+      "license": "See wheel license files"
+    },
+    {
+      "name": "omegaconf",
+      "version": "2.3.0",
+      "wheel": "omegaconf-2.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e3/94/1843518e420fa3ed6919835845df698c7e27e183cb997394e4a670973a65/omegaconf-2.3.0-py3-none-any.whl",
+      "size": 79500,
+      "sha256": "7b4df175cdb08ba400f45cae3bdcae7ba8365db4d165fc65fd04b050ab63b46b",
+      "license": ""
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "wheel": "packaging-26.3-py3-none-any.whl",
+      "size": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "url": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl",
+      "license_expression": "Apache-2.0 OR BSD-2-Clause"
+    },
+    {
+      "name": "pillow",
+      "version": "10.1.0",
+      "wheel": "Pillow-10.1.0-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/b1/38/31def4109acd4db10672df6f806b175c0d21458f845ddc0890e43238ba7c/Pillow-10.1.0-cp311-cp311-win_amd64.whl",
+      "size": 2609067,
+      "sha256": "0f7c276c05a9767e877a0b4c5050c8bee6a6d960d7f0c11ebda6b99746068c2a",
+      "license": "HPND"
+    },
+    {
+      "name": "pymcubes",
+      "version": "0.1.6",
+      "wheel": "PyMCubes-0.1.6-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/bd/4c/30cfeb335589ddcb72db0f4f68e5fce703ada8d05e4c2b37b5125bbae1a9/PyMCubes-0.1.6-cp311-cp311-win_amd64.whl",
+      "size": 50006,
+      "sha256": "4e326cba1471047567e016c39fa2b4934dd451e9f1feec63a35e23bbcab1d34c",
+      "license": "BSD 3-clause"
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "wheel": "pyyaml-6.0.3-cp311-cp311-win_amd64.whl",
+      "size": 158763,
+      "sha256": "9f3bfb4965eb874431221a3ff3fdcddc7e74e3b07799e0e84ca4a0f867d449bf",
+      "url": "https://files.pythonhosted.org/packages/da/e3/ea007450a105ae919a72393cb06f122f288ef60bba2dc64b26e2646fa315/pyyaml-6.0.3-cp311-cp311-win_amd64.whl",
+      "license_expression": null
+    },
+    {
+      "name": "regex",
+      "version": "2024.11.6",
+      "wheel": "regex-2024.11.6-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/80/32/763a6cc01d21fb3819227a1cc3f60fd251c13c37c27a73b8ff4315433a8e/regex-2024.11.6-cp311-cp311-win_amd64.whl",
+      "size": 274052,
+      "sha256": "02e28184be537f0e75c1f9b2f8847dc51e08e6e171c6bde130b2687e0c33cf60",
+      "license": "Apache Software License"
+    },
+    {
+      "name": "requests",
+      "version": "2.32.3",
+      "wheel": "requests-2.32.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f9/9b/335f9764261e915ed497fcdeb11df5dfd6f7bf257d4a6a2a686d80da4d54/requests-2.32.3-py3-none-any.whl",
+      "size": 64928,
+      "sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.4.5",
+      "wheel": "safetensors-0.4.5-cp311-none-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/6d/41/948c96c8a7e9fef57c2e051f1871c108a6dbbc6d285598bdb1d89b98617c/safetensors-0.4.5-cp311-none-win_amd64.whl",
+      "size": 285973,
+      "sha256": "cbd39cae1ad3e3ef6f63a6f07296b080c951f24cec60188378e43d3713000c04",
+      "license": null
+    },
+    {
+      "name": "scipy",
+      "version": "1.11.4",
+      "wheel": "scipy-1.11.4-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/43/d0/f3cd75b62e1b90f48dbf091261b2fc7ceec14a700e308c50f6a69c83d337/scipy-1.11.4-cp311-cp311-win_amd64.whl",
+      "size": 44095631,
+      "sha256": "acf8ed278cc03f5aff035e69cb511741e0418681d25fbbb86ca65429c4f4d9cd",
+      "license": "See wheel license files"
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "wheel": "setuptools-84.2.1-py3-none-any.whl",
+      "size": 876263,
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+      "license_expression": "MIT"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "wheel": "sympy-1.14.0-py3-none-any.whl",
+      "size": 6299353,
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.14.1",
+      "wheel": "tokenizers-0.14.1-cp311-none-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/c3/29/0d9975fb739bdbefc73b6c23f335ea18e752fe6d2e91f3266a10dc8be140/tokenizers-0.14.1-cp311-none-win_amd64.whl",
+      "size": 2195953,
+      "sha256": "c65d76052561c60e17cb4fa289885ed00a9995d59e97019fac2138bd45142057",
+      "license": ""
+    },
+    {
+      "name": "torch",
+      "version": "2.8.0+cu128",
+      "wheel": "torch-2.8.0+cu128-cp311-cp311-win_amd64.whl",
+      "size": 3461420395,
+      "sha256": "34c55443aafd31046a7963b63d30bc3b628ee4a704f826796c865fdfd05bb596",
+      "url": "https://download-r2.pytorch.org/whl/cu128/torch-2.8.0%2Bcu128-cp311-cp311-win_amd64.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.23.0+cu128",
+      "wheel": "torchvision-0.23.0+cu128-cp311-cp311-win_amd64.whl",
+      "size": 7539965,
+      "sha256": "70b3d8bfe04438006ec880c162b0e3aaac90c48b759aa41638dd714c732b182c",
+      "url": "https://download-r2.pytorch.org/whl/cu128/torchvision-0.23.0%2Bcu128-cp311-cp311-win_amd64.whl",
+      "license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "wheel": "tqdm-4.70.1-py3-none-any.whl",
+      "size": 80199,
+      "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+      "url": "https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl",
+      "license_expression": null
+    },
+    {
+      "name": "transformers",
+      "version": "4.35.0",
+      "wheel": "transformers-4.35.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/9a/06/e4ec2a321e57c03b7e9345d709d554a52c33760e5015fdff0919d9459af0/transformers-4.35.0-py3-none-any.whl",
+      "size": 7920519,
+      "sha256": "45aa9370d7d9ba1c43e6bfa04d7f8b61238497d4b646e573fd95e597fe4040ff",
+      "license": "Apache 2.0 License"
+    },
+    {
+      "name": "trimesh",
+      "version": "4.0.5",
+      "wheel": "trimesh-4.0.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/c4/28/f3c55fad13f908fdbedd763ed63bd07f409c32ef40bb0381d6107738fed3/trimesh-4.0.5-py3-none-any.whl",
+      "size": 688495,
+      "sha256": "d139a9108fc7d68a9cd3f5788528eadc20f25a10ae915922b4a2768e0b23d943",
+      "license": "See wheel license files"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "wheel": "typing_extensions-4.16.0-py3-none-any.whl",
+      "size": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+      "license_expression": "PSF-2.0"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.3.0",
+      "wheel": "urllib3-2.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/c8/19/4ec628951a74043532ca2cf5d97b7b14863931476d117c471e8e2b1eb39f/urllib3-2.3.0-py3-none-any.whl",
+      "size": 128369,
+      "sha256": "1cee9ad369867bfdbbb48b7dd50374c0967a0bb7710050facf0dd6911440e3df",
+      "license": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "triposr",
+      "revision": "107cefdc244c39106fa830359024f6a2f1c78871",
+      "filename": "triposr.zip",
+      "url": "https://codeload.github.com/VAST-AI-Research/TripoSR/zip/107cefdc244c39106fa830359024f6a2f1c78871",
+      "archive_prefix": "TripoSR-107cefdc244c39106fa830359024f6a2f1c78871",
+      "files": {
+        ".gitignore": {
+          "size": 3123,
+          "sha256": "0d1298d99b9fc0bb1b2590e90bce9c6b90b3879ed531b8d8685f506099b62d96"
+        },
+        "LICENSE": {
+          "size": 1080,
+          "sha256": "ade0a66629bdd7e01e46b3296b3851cff0fd27989bca53da470ad6e96ed620fb"
+        },
+        "README.md": {
+          "size": 5419,
+          "sha256": "ed40f078c5e451c58eae716187e0128f0ce8575e467aab2440b4ed9c75e490b9"
+        },
+        "examples/captured.jpeg": {
+          "size": 5944816,
+          "sha256": "c6eb2768703a0e3d6034daa7fd5e0b286450b1077a90f36da8110749bb1cb8a8"
+        },
+        "examples/chair.png": {
+          "size": 114705,
+          "sha256": "2503c12a74419d91a4c6c9f1affc48fee6e2b8b9091956ca6211e91ada57b5bf"
+        },
+        "examples/flamingo.png": {
+          "size": 93420,
+          "sha256": "962d39dc6f1673e1c1d5a747e01325682ecf3df45f31fc3e5191f18bc5aa1274"
+        },
+        "examples/hamburger.png": {
+          "size": 125172,
+          "sha256": "2f16cb1f2bb932ae643cd4acc09bb6ecb51c84eca32dd5a7c71ea4980b40b51a"
+        },
+        "examples/horse.png": {
+          "size": 257687,
+          "sha256": "629a0cc78a18e16f359afb22e2d8b9594f435ae09326560c86b0b095650d54e0"
+        },
+        "examples/iso_house.png": {
+          "size": 1260444,
+          "sha256": "b6063cbbc55b9aa4a4785ddbfcd13ca86fb07eca5a4ea7f9dda5eebcf7c17765"
+        },
+        "examples/marble.png": {
+          "size": 797408,
+          "sha256": "7b4e443fd2ac729891e8374749b0f9dc677039778e63b2ef7af160af03530a13"
+        },
+        "examples/police_woman.png": {
+          "size": 240269,
+          "sha256": "0f9e688ec2ff8fdd5ded7011fcc48b7b86f2e3445ae24c1253c4b895b4e95d7b"
+        },
+        "examples/poly_fox.png": {
+          "size": 633575,
+          "sha256": "255b3fe96ec357d8744343849f8d7cb39156988520c7ca0264edc6689d6e31ca"
+        },
+        "examples/robot.png": {
+          "size": 151541,
+          "sha256": "092ee61f1729ac9ed516c8d031d071f44dfa6e79f6ece04f32c988721b2b657a"
+        },
+        "examples/stripes.png": {
+          "size": 359613,
+          "sha256": "5ca1c5401cc25fcf03bb5110133fcc11bf21939ae929aa9283bb215222dddd90"
+        },
+        "examples/teapot.png": {
+          "size": 275764,
+          "sha256": "66b0b8f7dd759e97d20665999885e0548f96c95dadee6bf9762ccd877c596b8c"
+        },
+        "examples/tiger_girl.png": {
+          "size": 485849,
+          "sha256": "af24c8064d8149f578adb9b3f69e46dfced704d11a0a149935a7f0399c7e7963"
+        },
+        "examples/unicorn.png": {
+          "size": 530994,
+          "sha256": "35368caaf39cc5841a024d35cd4309f20aadae31fce58b6c63eb6d4b1bb9e129"
+        },
+        "figures/comparison800.gif": {
+          "size": 8871325,
+          "sha256": "887e69297e4446f122801ff2cc39962eda0933906d7ed7be7abf659e721914be"
+        },
+        "figures/scatter-comparison.png": {
+          "size": 326230,
+          "sha256": "531397494c63b414658ccc867203c39f201249d582d7c5a2e9320a384c23cfe1"
+        },
+        "figures/teaser800.gif": {
+          "size": 3842644,
+          "sha256": "52ecc6ff24e008b0d28236425a1b59718931841f6fb9f5e6f8471829fc9bc292"
+        },
+        "figures/visual_comparisons.jpg": {
+          "size": 10322597,
+          "sha256": "019235d716d8832aaa659acd31cf17267af94df6b5a9beca2a7002b41d59c8db"
+        },
+        "gradio_app.py": {
+          "size": 7147,
+          "sha256": "966639162b0e54b8d02748968e77c90aec38bbc123aa5db2d1d81eb92fda9f80"
+        },
+        "requirements.txt": {
+          "size": 203,
+          "sha256": "741408247598c63e9f08cdb5f6fc753d78ac9185bb961cbe7ba8c5c0132aae48"
+        },
+        "run.py": {
+          "size": 6292,
+          "sha256": "bc1c124b3439f8ceb00ebd441848487ae7650af71053a80b266ae5db15784282"
+        },
+        "tsr/bake_texture.py": {
+          "size": 5374,
+          "sha256": "931d066c25d5943dc7b71469b63c308df3f37b8e7f6df558ee5e348d7936d5b7"
+        },
+        "tsr/models/isosurface.py": {
+          "size": 1926,
+          "sha256": "94c9a2ec27f8fe3c2fb57558ef28be253eb77074d2c171d49a41cf73d95d6f5e"
+        },
+        "tsr/models/nerf_renderer.py": {
+          "size": 5673,
+          "sha256": "afe8c12c964078b2c6bb3922d2e30969aa59f7edbacb8cb73d2c3df839dc785f"
+        },
+        "tsr/models/network_utils.py": {
+          "size": 3473,
+          "sha256": "b3d48e86be9ca3f3abc1bfd774f640fd350e4365843d804e2a3145e7692e1419"
+        },
+        "tsr/models/tokenizers/image.py": {
+          "size": 2116,
+          "sha256": "f6da23124dfabe6a1f8d0d27693d0cece6574de68be15487a77781b6a9d73195"
+        },
+        "tsr/models/tokenizers/triplane.py": {
+          "size": 1237,
+          "sha256": "44811fbd53013d6f49e229ecfd0717f89dd8ebeb71608aeb1f8e5ed1d5e8e378"
+        },
+        "tsr/models/transformer/attention.py": {
+          "size": 26341,
+          "sha256": "347c1a707257cb4eb664ebe9ecd16db7b6006131e74925c049245d2c0101ba7e"
+        },
+        "tsr/models/transformer/basic_transformer_block.py": {
+          "size": 13202,
+          "sha256": "ced8ce4c5c5bbc13368130bc15dee1717cc6bc7f35699f64d03aeec185b1198e"
+        },
+        "tsr/models/transformer/transformer_1d.py": {
+          "size": 9325,
+          "sha256": "fd83a71d59d04ef0a45dbadcc63f9d56d354ebc011a40f5589eb1786a1dd15f4"
+        },
+        "tsr/system.py": {
+          "size": 6608,
+          "sha256": "7aec93e421394ad7c746b6d63a0189532b57b26af9a199fc75ac3bb7c993c94f"
+        },
+        "tsr/utils.py": {
+          "size": 15172,
+          "sha256": "d9d1a645fef7ea489615bff3471fd01a4941a2c0e138c5dff5daae619563279b"
+        }
+      },
+      "size": 31282920,
+      "sha256": "a7b3871a1b4377bef96cbfb99bdc952bdd4f5df9f65fea4208d978a343fd1162",
+      "installed_files": {
+        ".gitignore": {
+          "size": 3123,
+          "sha256": "0d1298d99b9fc0bb1b2590e90bce9c6b90b3879ed531b8d8685f506099b62d96"
+        },
+        "LICENSE": {
+          "size": 1080,
+          "sha256": "ade0a66629bdd7e01e46b3296b3851cff0fd27989bca53da470ad6e96ed620fb"
+        },
+        "README.md": {
+          "size": 5419,
+          "sha256": "ed40f078c5e451c58eae716187e0128f0ce8575e467aab2440b4ed9c75e490b9"
+        },
+        "examples/captured.jpeg": {
+          "size": 5944816,
+          "sha256": "c6eb2768703a0e3d6034daa7fd5e0b286450b1077a90f36da8110749bb1cb8a8"
+        },
+        "examples/chair.png": {
+          "size": 114705,
+          "sha256": "2503c12a74419d91a4c6c9f1affc48fee6e2b8b9091956ca6211e91ada57b5bf"
+        },
+        "examples/flamingo.png": {
+          "size": 93420,
+          "sha256": "962d39dc6f1673e1c1d5a747e01325682ecf3df45f31fc3e5191f18bc5aa1274"
+        },
+        "examples/hamburger.png": {
+          "size": 125172,
+          "sha256": "2f16cb1f2bb932ae643cd4acc09bb6ecb51c84eca32dd5a7c71ea4980b40b51a"
+        },
+        "examples/horse.png": {
+          "size": 257687,
+          "sha256": "629a0cc78a18e16f359afb22e2d8b9594f435ae09326560c86b0b095650d54e0"
+        },
+        "examples/iso_house.png": {
+          "size": 1260444,
+          "sha256": "b6063cbbc55b9aa4a4785ddbfcd13ca86fb07eca5a4ea7f9dda5eebcf7c17765"
+        },
+        "examples/marble.png": {
+          "size": 797408,
+          "sha256": "7b4e443fd2ac729891e8374749b0f9dc677039778e63b2ef7af160af03530a13"
+        },
+        "examples/police_woman.png": {
+          "size": 240269,
+          "sha256": "0f9e688ec2ff8fdd5ded7011fcc48b7b86f2e3445ae24c1253c4b895b4e95d7b"
+        },
+        "examples/poly_fox.png": {
+          "size": 633575,
+          "sha256": "255b3fe96ec357d8744343849f8d7cb39156988520c7ca0264edc6689d6e31ca"
+        },
+        "examples/robot.png": {
+          "size": 151541,
+          "sha256": "092ee61f1729ac9ed516c8d031d071f44dfa6e79f6ece04f32c988721b2b657a"
+        },
+        "examples/stripes.png": {
+          "size": 359613,
+          "sha256": "5ca1c5401cc25fcf03bb5110133fcc11bf21939ae929aa9283bb215222dddd90"
+        },
+        "examples/teapot.png": {
+          "size": 275764,
+          "sha256": "66b0b8f7dd759e97d20665999885e0548f96c95dadee6bf9762ccd877c596b8c"
+        },
+        "examples/tiger_girl.png": {
+          "size": 485849,
+          "sha256": "af24c8064d8149f578adb9b3f69e46dfced704d11a0a149935a7f0399c7e7963"
+        },
+        "examples/unicorn.png": {
+          "size": 530994,
+          "sha256": "35368caaf39cc5841a024d35cd4309f20aadae31fce58b6c63eb6d4b1bb9e129"
+        },
+        "figures/comparison800.gif": {
+          "size": 8871325,
+          "sha256": "887e69297e4446f122801ff2cc39962eda0933906d7ed7be7abf659e721914be"
+        },
+        "figures/scatter-comparison.png": {
+          "size": 326230,
+          "sha256": "531397494c63b414658ccc867203c39f201249d582d7c5a2e9320a384c23cfe1"
+        },
+        "figures/teaser800.gif": {
+          "size": 3842644,
+          "sha256": "52ecc6ff24e008b0d28236425a1b59718931841f6fb9f5e6f8471829fc9bc292"
+        },
+        "figures/visual_comparisons.jpg": {
+          "size": 10322597,
+          "sha256": "019235d716d8832aaa659acd31cf17267af94df6b5a9beca2a7002b41d59c8db"
+        },
+        "gradio_app.py": {
+          "size": 7147,
+          "sha256": "966639162b0e54b8d02748968e77c90aec38bbc123aa5db2d1d81eb92fda9f80"
+        },
+        "requirements.txt": {
+          "size": 203,
+          "sha256": "741408247598c63e9f08cdb5f6fc753d78ac9185bb961cbe7ba8c5c0132aae48"
+        },
+        "run.py": {
+          "size": 6292,
+          "sha256": "bc1c124b3439f8ceb00ebd441848487ae7650af71053a80b266ae5db15784282"
+        },
+        "tsr/bake_texture.py": {
+          "size": 5374,
+          "sha256": "931d066c25d5943dc7b71469b63c308df3f37b8e7f6df558ee5e348d7936d5b7"
+        },
+        "tsr/models/isosurface.py": {
+          "size": 1926,
+          "sha256": "94c9a2ec27f8fe3c2fb57558ef28be253eb77074d2c171d49a41cf73d95d6f5e"
+        },
+        "tsr/models/nerf_renderer.py": {
+          "size": 5673,
+          "sha256": "afe8c12c964078b2c6bb3922d2e30969aa59f7edbacb8cb73d2c3df839dc785f"
+        },
+        "tsr/models/network_utils.py": {
+          "size": 3473,
+          "sha256": "b3d48e86be9ca3f3abc1bfd774f640fd350e4365843d804e2a3145e7692e1419"
+        },
+        "tsr/models/tokenizers/image.py": {
+          "size": 2116,
+          "sha256": "f6da23124dfabe6a1f8d0d27693d0cece6574de68be15487a77781b6a9d73195"
+        },
+        "tsr/models/tokenizers/triplane.py": {
+          "size": 1237,
+          "sha256": "44811fbd53013d6f49e229ecfd0717f89dd8ebeb71608aeb1f8e5ed1d5e8e378"
+        },
+        "tsr/models/transformer/attention.py": {
+          "size": 26341,
+          "sha256": "347c1a707257cb4eb664ebe9ecd16db7b6006131e74925c049245d2c0101ba7e"
+        },
+        "tsr/models/transformer/basic_transformer_block.py": {
+          "size": 13202,
+          "sha256": "ced8ce4c5c5bbc13368130bc15dee1717cc6bc7f35699f64d03aeec185b1198e"
+        },
+        "tsr/models/transformer/transformer_1d.py": {
+          "size": 9325,
+          "sha256": "fd83a71d59d04ef0a45dbadcc63f9d56d354ebc011a40f5589eb1786a1dd15f4"
+        },
+        "tsr/system.py": {
+          "size": 6608,
+          "sha256": "7aec93e421394ad7c746b6d63a0189532b57b26af9a199fc75ac3bb7c993c94f"
+        },
+        "tsr/utils.py": {
+          "size": 15184,
+          "sha256": "9e3479c6997b576b010a67ad7ba57679f4f9724eb5955cd4d0c78ce56ae99741"
+        }
+      },
+      "patches": {
+        "tsr/utils.py": "lazy-unused-rembg-imageio-v1"
+      }
+    }
+  ],
+  "vendor": {
+    "name": "antlr4-python3-runtime",
+    "version": "4.9.3",
+    "filename": "antlr4-python3-runtime-4.9.3.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/3e/38/7859ff46355f76f8d19459005ca000b6e7012f2f1ca597746cbcd1fbfe5e/antlr4-python3-runtime-4.9.3.tar.gz",
+    "archive_prefix": "antlr4-python3-runtime-4.9.3",
+    "files": {
+      "MANIFEST.in": {
+        "size": 46,
+        "sha256": "0c40080d4ae8d7ec11ff70ad36efd16ab8ffc2a17b8269b975210b8aa399244a"
+      },
+      "PKG-INFO": {
+        "size": 282,
+        "sha256": "e429f7ad3decb95a8255138cec6a1f2d681f75ccc4d08cb052d044c85d1c459b"
+      },
+      "README.txt": {
+        "size": 186,
+        "sha256": "a7c46d10e83cbf0cde0fb9d0baf284a372e63527018f11b335ad5a25ac79fa6f"
+      },
+      "RELEASE-4.5.txt": {
+        "size": 387,
+        "sha256": "7393d6d3a8ad74f95b3b975e0943b2ddf91310161f3ddb24edcc0fd3c930497d"
+      },
+      "bin/pygrun": {
+        "size": 6111,
+        "sha256": "02d4202c724d47965d015e9d62ad2f243359b840516db9629ce964d4e1150461"
+      },
+      "setup.cfg": {
+        "size": 38,
+        "sha256": "1c473cbaee8da5fc46e7f0158794af5cea4414c34a3cf3f180c2001f5e38bd3e"
+      },
+      "setup.py": {
+        "size": 527,
+        "sha256": "00ce3bb1670e8e4961d9ef2414dfa6ac467b52465382841b432578f91733ec67"
+      },
+      "src/antlr4/BufferedTokenStream.py": {
+        "size": 10780,
+        "sha256": "fc1c26cce1f54ceeb22f6c82fd9694ce4821abcc3373450f1df2375299d95303"
+      },
+      "src/antlr4/CommonTokenFactory.py": {
+        "size": 2110,
+        "sha256": "4efd7ace0fe9583d43bf722986cc45bbc9f059d2de5d872a27c082e721f08c7f"
+      },
+      "src/antlr4/CommonTokenStream.py": {
+        "size": 2770,
+        "sha256": "34d2475f0460dbf667e3a6612720f166dbd9cec3d685be898d76bb063338e5e8"
+      },
+      "src/antlr4/FileStream.py": {
+        "size": 868,
+        "sha256": "f9947ffa397f21ff4820160b20d230950ae54d29aee64d5550a0dcde27bb591e"
+      },
+      "src/antlr4/InputStream.py": {
+        "size": 2334,
+        "sha256": "b208231368c41af4a0426c45bea79eb93dda39581c1f9b52ee63326d6f30292e"
+      },
+      "src/antlr4/IntervalSet.py": {
+        "size": 5965,
+        "sha256": "09dd162a177f9186e22d82a40cd9dc812335f4602e4bb39a4ce0b8fb962e6ece"
+      },
+      "src/antlr4/LL1Analyzer.py": {
+        "size": 7752,
+        "sha256": "a0906f3bbfd2f1c0256ff0f8a963717762252b4a8fe246bea1ea03c71d7a099e"
+      },
+      "src/antlr4/Lexer.py": {
+        "size": 11542,
+        "sha256": "0bbda1a9ac9f9329a9c5be3a01c4a784f0fd915674aae5a06e81b16ba81c21c8"
+      },
+      "src/antlr4/ListTokenSource.py": {
+        "size": 5356,
+        "sha256": "21f7cb328ed84270ff0a32abcabae03564a4d2ae5049877ba6e672c9493bbce9"
+      },
+      "src/antlr4/Parser.py": {
+        "size": 22883,
+        "sha256": "176436e73d3efff2877dadf9e0a4210eedd9395ccb15f6a0decda2c49e1d97fa"
+      },
+      "src/antlr4/ParserInterpreter.py": {
+        "size": 7206,
+        "sha256": "f9053d927e31dd6090f8b480f7d476df51e889c4ea6a488767928cef697e848a"
+      },
+      "src/antlr4/ParserRuleContext.py": {
+        "size": 6762,
+        "sha256": "c0701574ec4c00ee63914aa5a135d5ce7ff16272618876efbee859a6d874645f"
+      },
+      "src/antlr4/PredictionContext.py": {
+        "size": 22977,
+        "sha256": "71be0a23a106a52eec47327c52f3c4931a6120d66e5a1ca267de7be76837a6b2"
+      },
+      "src/antlr4/Recognizer.py": {
+        "size": 5383,
+        "sha256": "be6280b528c8811f4b42be58cee2b93a63d958c277c7af4eb95650fc54f34071"
+      },
+      "src/antlr4/RuleContext.py": {
+        "size": 8099,
+        "sha256": "1a2be246fda4fda97520181d24e104a03d2884969577efe1e53fc23c6fc1b268"
+      },
+      "src/antlr4/StdinStream.py": {
+        "size": 303,
+        "sha256": "30c487e3337c4fa8bf9eefb7fd394dfb71389cf3386f92a02b8193ea7fc55100"
+      },
+      "src/antlr4/Token.py": {
+        "size": 5206,
+        "sha256": "3ad58269be14b79d97fe72cb000fbcc78665eb1685e9310dfb4d37dee6a8684a"
+      },
+      "src/antlr4/TokenStreamRewriter.py": {
+        "size": 10324,
+        "sha256": "72e12b413ad7c02ff492a56fdccb135866529be135572d72cc0fb748e84a77fb"
+      },
+      "src/antlr4/Utils.py": {
+        "size": 931,
+        "sha256": "3b283c0890912f54eb17f41207f2cb955756381e25a1570a3a014d4fe89c3bb7"
+      },
+      "src/antlr4/__init__.py": {
+        "size": 1125,
+        "sha256": "83c506a5f96794c59c0322ed8a17a3ceb8003f5528ddbf468707c8f109d98edc"
+      },
+      "src/antlr4/atn/ATN.py": {
+        "size": 5789,
+        "sha256": "2d813c913f83f05a547797e93adc8e2eabd72c591449af374d5168c210960226"
+      },
+      "src/antlr4/atn/ATNConfig.py": {
+        "size": 6565,
+        "sha256": "b4d7480bafc6af15e5947071de7a405b20e1e8aae884b64357f5f23ebc9d44c6"
+      },
+      "src/antlr4/atn/ATNConfigSet.py": {
+        "size": 8312,
+        "sha256": "a91cd5b0178caa4dadc631b70eb1a9b7017a55bda11c2e70dee9a448bd06349c"
+      },
+      "src/antlr4/atn/ATNDeserializationOptions.py": {
+        "size": 1010,
+        "sha256": "95457f6c65ba9b18fbb76d1eb1d6b962ff97f66f94ff1d7ed3168b89f85720fa"
+      },
+      "src/antlr4/atn/ATNDeserializer.py": {
+        "size": 22252,
+        "sha256": "6982c30ed43ec32a3780877a03ec03d44dd09a97eb3d9957c63e3f2039be9946"
+      },
+      "src/antlr4/atn/ATNSimulator.py": {
+        "size": 2298,
+        "sha256": "98373e1b7185de449eaa97c60da6d438b27458b553aa26f166592f5d06260519"
+      },
+      "src/antlr4/atn/ATNState.py": {
+        "size": 7663,
+        "sha256": "35b9dd212594c050c5fefb817db4e2659f063c7a106ba51776a6c3fb28c913b7"
+      },
+      "src/antlr4/atn/ATNType.py": {
+        "size": 422,
+        "sha256": "c60bfc00c554eed734ed4ef7fe14539b502267b32f1a1a1a3f97d388eaeb0868"
+      },
+      "src/antlr4/atn/LexerATNSimulator.py": {
+        "size": 25465,
+        "sha256": "9185d1c14bc7a6d49153c4ff2bda52ac694293d632a5678794072382bcb5555a"
+      },
+      "src/antlr4/atn/LexerAction.py": {
+        "size": 10014,
+        "sha256": "294789c0a7a405c8749b5a6848fb241c887ed7975c2801b8951ef396af7cb737"
+      },
+      "src/antlr4/atn/LexerActionExecutor.py": {
+        "size": 6420,
+        "sha256": "eeb960d7b4c77302ecb939a1ecdb0bad36d11f80d3ae6f2a21d5bdff6df90847"
+      },
+      "src/antlr4/atn/ParserATNSimulator.py": {
+        "size": 80365,
+        "sha256": "20a0b3b032dcce744e495a2353e75a03280aaf7b2f9740e62b90e19149650126"
+      },
+      "src/antlr4/atn/PredictionMode.py": {
+        "size": 22486,
+        "sha256": "8bc07b3142c0eeffaa6d778263fc69eac822db590733a9326ea22b1baad2aeba"
+      },
+      "src/antlr4/atn/SemanticContext.py": {
+        "size": 10495,
+        "sha256": "76cd1398ce2a7a76f42cdfab976169fcdff107de7d69b37aec8d7d105eabb3ca"
+      },
+      "src/antlr4/atn/Transition.py": {
+        "size": 8762,
+        "sha256": "640b041696b923f9fecf10fa53e0dab8ce7fdf78c52bae71dcf5aeebe356d110"
+      },
+      "src/antlr4/atn/__init__.py": {
+        "size": 28,
+        "sha256": "82c9d076d4c7f085200a2554a507f3871c76a4546f92c5bbe928f0224ddf6129"
+      },
+      "src/antlr4/dfa/DFA.py": {
+        "size": 5388,
+        "sha256": "c1e221d2e6917da90fd76985bc7a3b534b6a3b718e355dfe9c7164736c64f991"
+      },
+      "src/antlr4/dfa/DFASerializer.py": {
+        "size": 2518,
+        "sha256": "d6cb7f1cef39c972d8cbb8089d3127933b6003a6a6e024fec917a1fa66b3a7d1"
+      },
+      "src/antlr4/dfa/DFAState.py": {
+        "size": 5583,
+        "sha256": "47b27029fd06b4012cf49fcc0ff63458a72ecddb740555f5b28c3ebaff721587"
+      },
+      "src/antlr4/dfa/__init__.py": {
+        "size": 28,
+        "sha256": "82c9d076d4c7f085200a2554a507f3871c76a4546f92c5bbe928f0224ddf6129"
+      },
+      "src/antlr4/error/DiagnosticErrorListener.py": {
+        "size": 4430,
+        "sha256": "1304b60ff3b1e829af09ad7a34f27db9de1060f1e694f5edebe59d9f58792a0f"
+      },
+      "src/antlr4/error/ErrorListener.py": {
+        "size": 2722,
+        "sha256": "c8ffcc0e0ba89780a3d3fa443f2373787defe19bd48d6e62c038e16135401db1"
+      },
+      "src/antlr4/error/ErrorStrategy.py": {
+        "size": 30391,
+        "sha256": "d2687314be7b6559e32a41abb5a76d6bddd99b7357745f875b5d03543d3b557b"
+      },
+      "src/antlr4/error/Errors.py": {
+        "size": 6759,
+        "sha256": "8652a781c9417d77640e20329a162cbe1d8e09796f98733691397f035be0a7ec"
+      },
+      "src/antlr4/error/__init__.py": {
+        "size": 28,
+        "sha256": "82c9d076d4c7f085200a2554a507f3871c76a4546f92c5bbe928f0224ddf6129"
+      },
+      "src/antlr4/tree/Chunk.py": {
+        "size": 695,
+        "sha256": "a022198e894babdc64c6d54344e103c5f50682775c127b035b479498b33b1a99"
+      },
+      "src/antlr4/tree/ParseTreeMatch.py": {
+        "size": 4485,
+        "sha256": "0dce86556494aa820015751a519a94c0252565f4dc8146c62c6ccd7fa43142f1"
+      },
+      "src/antlr4/tree/ParseTreePattern.py": {
+        "size": 2825,
+        "sha256": "01204d6903918777fb7fc2a715e6490b6c96145c78b90971bc2d98e7989f858d"
+      },
+      "src/antlr4/tree/ParseTreePatternMatcher.py": {
+        "size": 16388,
+        "sha256": "1ed13dca2d54aebd903cb18b24306faf4971bfa6e3ba3f421e5fb87256a149ef"
+      },
+      "src/antlr4/tree/RuleTagToken.py": {
+        "size": 2022,
+        "sha256": "9f8cd7726aeb7ec1b297dd698f965871cfc278a3213ebbd8914769a60301a5b6"
+      },
+      "src/antlr4/tree/TokenTagToken.py": {
+        "size": 1576,
+        "sha256": "4b7a370c985fccbe64a42971b0ac88f8897ec6fbae650881008b0b08a163447a"
+      },
+      "src/antlr4/tree/Tree.py": {
+        "size": 5572,
+        "sha256": "648ed4ff923104b9bf22b9df24eb5bd760423c85b2cdf799b4b9e11ca555648c"
+      },
+      "src/antlr4/tree/Trees.py": {
+        "size": 3968,
+        "sha256": "26d43b7185a62b023d4c804feb2f572208e5352e26623bf7011c0e7f059ce558"
+      },
+      "src/antlr4/tree/__init__.py": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "src/antlr4/xpath/XPath.py": {
+        "size": 13015,
+        "sha256": "3bdb38f840ef2db01b632b4ffdb69ef59da484b974880b51ccf02d55bb9650ce"
+      },
+      "src/antlr4/xpath/__init__.py": {
+        "size": 28,
+        "sha256": "82c9d076d4c7f085200a2554a507f3871c76a4546f92c5bbe928f0224ddf6129"
+      },
+      "src/antlr4_python3_runtime.egg-info/PKG-INFO": {
+        "size": 282,
+        "sha256": "e429f7ad3decb95a8255138cec6a1f2d681f75ccc4d08cb052d044c85d1c459b"
+      },
+      "src/antlr4_python3_runtime.egg-info/SOURCES.txt": {
+        "size": 1968,
+        "sha256": "2fc22be0f30a6f4c49a5b066f2bb663644dbf53c029aa488db8bc02fab7692c8"
+      },
+      "src/antlr4_python3_runtime.egg-info/dependency_links.txt": {
+        "size": 1,
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      "src/antlr4_python3_runtime.egg-info/requires.txt": {
+        "size": 34,
+        "sha256": "8fcd1d96b48b64e6c60bf1f3296fdd7c9849ab03a4d291c046541009b24574b4"
+      },
+      "src/antlr4_python3_runtime.egg-info/top_level.txt": {
+        "size": 7,
+        "sha256": "3aca19b21f5b6f7d308176f6cc1523743c18838e8c7d5f9155903a3e4f29701d"
+      }
+    },
+    "size": 117034,
+    "sha256": "f224469b4168294902bb1efa80a8bf7855f24c99aef99cbefc1bcd3cce77881b",
+    "installed_files": {
+      "antlr4/BufferedTokenStream.py": {
+        "size": 10780,
+        "sha256": "fc1c26cce1f54ceeb22f6c82fd9694ce4821abcc3373450f1df2375299d95303"
+      },
+      "antlr4/CommonTokenFactory.py": {
+        "size": 2110,
+        "sha256": "4efd7ace0fe9583d43bf722986cc45bbc9f059d2de5d872a27c082e721f08c7f"
+      },
+      "antlr4/CommonTokenStream.py": {
+        "size": 2770,
+        "sha256": "34d2475f0460dbf667e3a6612720f166dbd9cec3d685be898d76bb063338e5e8"
+      },
+      "antlr4/FileStream.py": {
+        "size": 868,
+        "sha256": "f9947ffa397f21ff4820160b20d230950ae54d29aee64d5550a0dcde27bb591e"
+      },
+      "antlr4/InputStream.py": {
+        "size": 2334,
+        "sha256": "b208231368c41af4a0426c45bea79eb93dda39581c1f9b52ee63326d6f30292e"
+      },
+      "antlr4/IntervalSet.py": {
+        "size": 5965,
+        "sha256": "09dd162a177f9186e22d82a40cd9dc812335f4602e4bb39a4ce0b8fb962e6ece"
+      },
+      "antlr4/LL1Analyzer.py": {
+        "size": 7752,
+        "sha256": "a0906f3bbfd2f1c0256ff0f8a963717762252b4a8fe246bea1ea03c71d7a099e"
+      },
+      "antlr4/Lexer.py": {
+        "size": 11542,
+        "sha256": "0bbda1a9ac9f9329a9c5be3a01c4a784f0fd915674aae5a06e81b16ba81c21c8"
+      },
+      "antlr4/ListTokenSource.py": {
+        "size": 5356,
+        "sha256": "21f7cb328ed84270ff0a32abcabae03564a4d2ae5049877ba6e672c9493bbce9"
+      },
+      "antlr4/Parser.py": {
+        "size": 22883,
+        "sha256": "176436e73d3efff2877dadf9e0a4210eedd9395ccb15f6a0decda2c49e1d97fa"
+      },
+      "antlr4/ParserInterpreter.py": {
+        "size": 7206,
+        "sha256": "f9053d927e31dd6090f8b480f7d476df51e889c4ea6a488767928cef697e848a"
+      },
+      "antlr4/ParserRuleContext.py": {
+        "size": 6762,
+        "sha256": "c0701574ec4c00ee63914aa5a135d5ce7ff16272618876efbee859a6d874645f"
+      },
+      "antlr4/PredictionContext.py": {
+        "size": 22977,
+        "sha256": "71be0a23a106a52eec47327c52f3c4931a6120d66e5a1ca267de7be76837a6b2"
+      },
+      "antlr4/Recognizer.py": {
+        "size": 5383,
+        "sha256": "be6280b528c8811f4b42be58cee2b93a63d958c277c7af4eb95650fc54f34071"
+      },
+      "antlr4/RuleContext.py": {
+        "size": 8099,
+        "sha256": "1a2be246fda4fda97520181d24e104a03d2884969577efe1e53fc23c6fc1b268"
+      },
+      "antlr4/StdinStream.py": {
+        "size": 303,
+        "sha256": "30c487e3337c4fa8bf9eefb7fd394dfb71389cf3386f92a02b8193ea7fc55100"
+      },
+      "antlr4/Token.py": {
+        "size": 5206,
+        "sha256": "3ad58269be14b79d97fe72cb000fbcc78665eb1685e9310dfb4d37dee6a8684a"
+      },
+      "antlr4/TokenStreamRewriter.py": {
+        "size": 10324,
+        "sha256": "72e12b413ad7c02ff492a56fdccb135866529be135572d72cc0fb748e84a77fb"
+      },
+      "antlr4/Utils.py": {
+        "size": 931,
+        "sha256": "3b283c0890912f54eb17f41207f2cb955756381e25a1570a3a014d4fe89c3bb7"
+      },
+      "antlr4/__init__.py": {
+        "size": 1125,
+        "sha256": "83c506a5f96794c59c0322ed8a17a3ceb8003f5528ddbf468707c8f109d98edc"
+      },
+      "antlr4/atn/ATN.py": {
+        "size": 5789,
+        "sha256": "2d813c913f83f05a547797e93adc8e2eabd72c591449af374d5168c210960226"
+      },
+      "antlr4/atn/ATNConfig.py": {
+        "size": 6565,
+        "sha256": "b4d7480bafc6af15e5947071de7a405b20e1e8aae884b64357f5f23ebc9d44c6"
+      },
+      "antlr4/atn/ATNConfigSet.py": {
+        "size": 8312,
+        "sha256": "a91cd5b0178caa4dadc631b70eb1a9b7017a55bda11c2e70dee9a448bd06349c"
+      },
+      "antlr4/atn/ATNDeserializationOptions.py": {
+        "size": 1010,
+        "sha256": "95457f6c65ba9b18fbb76d1eb1d6b962ff97f66f94ff1d7ed3168b89f85720fa"
+      },
+      "antlr4/atn/ATNDeserializer.py": {
+        "size": 22252,
+        "sha256": "6982c30ed43ec32a3780877a03ec03d44dd09a97eb3d9957c63e3f2039be9946"
+      },
+      "antlr4/atn/ATNSimulator.py": {
+        "size": 2298,
+        "sha256": "98373e1b7185de449eaa97c60da6d438b27458b553aa26f166592f5d06260519"
+      },
+      "antlr4/atn/ATNState.py": {
+        "size": 7663,
+        "sha256": "35b9dd212594c050c5fefb817db4e2659f063c7a106ba51776a6c3fb28c913b7"
+      },
+      "antlr4/atn/ATNType.py": {
+        "size": 422,
+        "sha256": "c60bfc00c554eed734ed4ef7fe14539b502267b32f1a1a1a3f97d388eaeb0868"
+      },
+      "antlr4/atn/LexerATNSimulator.py": {
+        "size": 25465,
+        "sha256": "9185d1c14bc7a6d49153c4ff2bda52ac694293d632a5678794072382bcb5555a"
+      },
+      "antlr4/atn/LexerAction.py": {
+        "size": 10014,
+        "sha256": "294789c0a7a405c8749b5a6848fb241c887ed7975c2801b8951ef396af7cb737"
+      },
+      "antlr4/atn/LexerActionExecutor.py": {
+        "size": 6420,
+        "sha256": "eeb960d7b4c77302ecb939a1ecdb0bad36d11f80d3ae6f2a21d5bdff6df90847"
+      },
+      "antlr4/atn/ParserATNSimulator.py": {
+        "size": 80365,
+        "sha256": "20a0b3b032dcce744e495a2353e75a03280aaf7b2f9740e62b90e19149650126"
+      },
+      "antlr4/atn/PredictionMode.py": {
+        "size": 22486,
+        "sha256": "8bc07b3142c0eeffaa6d778263fc69eac822db590733a9326ea22b1baad2aeba"
+      },
+      "antlr4/atn/SemanticContext.py": {
+        "size": 10495,
+        "sha256": "76cd1398ce2a7a76f42cdfab976169fcdff107de7d69b37aec8d7d105eabb3ca"
+      },
+      "antlr4/atn/Transition.py": {
+        "size": 8762,
+        "sha256": "640b041696b923f9fecf10fa53e0dab8ce7fdf78c52bae71dcf5aeebe356d110"
+      },
+      "antlr4/atn/__init__.py": {
+        "size": 28,
+        "sha256": "82c9d076d4c7f085200a2554a507f3871c76a4546f92c5bbe928f0224ddf6129"
+      },
+      "antlr4/dfa/DFA.py": {
+        "size": 5388,
+        "sha256": "c1e221d2e6917da90fd76985bc7a3b534b6a3b718e355dfe9c7164736c64f991"
+      },
+      "antlr4/dfa/DFASerializer.py": {
+        "size": 2518,
+        "sha256": "d6cb7f1cef39c972d8cbb8089d3127933b6003a6a6e024fec917a1fa66b3a7d1"
+      },
+      "antlr4/dfa/DFAState.py": {
+        "size": 5583,
+        "sha256": "47b27029fd06b4012cf49fcc0ff63458a72ecddb740555f5b28c3ebaff721587"
+      },
+      "antlr4/dfa/__init__.py": {
+        "size": 28,
+        "sha256": "82c9d076d4c7f085200a2554a507f3871c76a4546f92c5bbe928f0224ddf6129"
+      },
+      "antlr4/error/DiagnosticErrorListener.py": {
+        "size": 4430,
+        "sha256": "1304b60ff3b1e829af09ad7a34f27db9de1060f1e694f5edebe59d9f58792a0f"
+      },
+      "antlr4/error/ErrorListener.py": {
+        "size": 2722,
+        "sha256": "c8ffcc0e0ba89780a3d3fa443f2373787defe19bd48d6e62c038e16135401db1"
+      },
+      "antlr4/error/ErrorStrategy.py": {
+        "size": 30391,
+        "sha256": "d2687314be7b6559e32a41abb5a76d6bddd99b7357745f875b5d03543d3b557b"
+      },
+      "antlr4/error/Errors.py": {
+        "size": 6759,
+        "sha256": "8652a781c9417d77640e20329a162cbe1d8e09796f98733691397f035be0a7ec"
+      },
+      "antlr4/error/__init__.py": {
+        "size": 28,
+        "sha256": "82c9d076d4c7f085200a2554a507f3871c76a4546f92c5bbe928f0224ddf6129"
+      },
+      "antlr4/tree/Chunk.py": {
+        "size": 695,
+        "sha256": "a022198e894babdc64c6d54344e103c5f50682775c127b035b479498b33b1a99"
+      },
+      "antlr4/tree/ParseTreeMatch.py": {
+        "size": 4485,
+        "sha256": "0dce86556494aa820015751a519a94c0252565f4dc8146c62c6ccd7fa43142f1"
+      },
+      "antlr4/tree/ParseTreePattern.py": {
+        "size": 2825,
+        "sha256": "01204d6903918777fb7fc2a715e6490b6c96145c78b90971bc2d98e7989f858d"
+      },
+      "antlr4/tree/ParseTreePatternMatcher.py": {
+        "size": 16388,
+        "sha256": "1ed13dca2d54aebd903cb18b24306faf4971bfa6e3ba3f421e5fb87256a149ef"
+      },
+      "antlr4/tree/RuleTagToken.py": {
+        "size": 2022,
+        "sha256": "9f8cd7726aeb7ec1b297dd698f965871cfc278a3213ebbd8914769a60301a5b6"
+      },
+      "antlr4/tree/TokenTagToken.py": {
+        "size": 1576,
+        "sha256": "4b7a370c985fccbe64a42971b0ac88f8897ec6fbae650881008b0b08a163447a"
+      },
+      "antlr4/tree/Tree.py": {
+        "size": 5572,
+        "sha256": "648ed4ff923104b9bf22b9df24eb5bd760423c85b2cdf799b4b9e11ca555648c"
+      },
+      "antlr4/tree/Trees.py": {
+        "size": 3968,
+        "sha256": "26d43b7185a62b023d4c804feb2f572208e5352e26623bf7011c0e7f059ce558"
+      },
+      "antlr4/tree/__init__.py": {
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "antlr4/xpath/XPath.py": {
+        "size": 13015,
+        "sha256": "3bdb38f840ef2db01b632b4ffdb69ef59da484b974880b51ccf02d55bb9650ce"
+      },
+      "antlr4/xpath/__init__.py": {
+        "size": 28,
+        "sha256": "82c9d076d4c7f085200a2554a507f3871c76a4546f92c5bbe928f0224ddf6129"
+      },
+      "antlr4_python3_runtime.egg-info/PKG-INFO": {
+        "size": 282,
+        "sha256": "e429f7ad3decb95a8255138cec6a1f2d681f75ccc4d08cb052d044c85d1c459b"
+      },
+      "antlr4_python3_runtime.egg-info/SOURCES.txt": {
+        "size": 1968,
+        "sha256": "2fc22be0f30a6f4c49a5b066f2bb663644dbf53c029aa488db8bc02fab7692c8"
+      },
+      "antlr4_python3_runtime.egg-info/dependency_links.txt": {
+        "size": 1,
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      "antlr4_python3_runtime.egg-info/requires.txt": {
+        "size": 34,
+        "sha256": "8fcd1d96b48b64e6c60bf1f3296fdd7c9849ab03a4d291c046541009b24574b4"
+      },
+      "antlr4_python3_runtime.egg-info/top_level.txt": {
+        "size": 7,
+        "sha256": "3aca19b21f5b6f7d308176f6cc1523743c18838e8c7d5f9155903a3e4f29701d"
+      }
+    }
+  },
+  "model": {
+    "id": "triposr",
+    "revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+    "filename": "model.ckpt",
+    "path": "models/triposr/model.ckpt",
+    "url": "https://huggingface.co/stabilityai/TripoSR/resolve/5b521936b01fbe1890f6f9baed0254ab6351c04a/model.ckpt",
+    "size": 1677246742,
+    "sha256": "429e2c6b22a0923967459de24d67f05962b235f79cde6b032aa7ed2ffcd970ee",
+    "license": "MIT"
+  },
+  "resources": [
+    {
+      "path": "models/triposr/config.yaml",
+      "url": "https://huggingface.co/stabilityai/TripoSR/resolve/5b521936b01fbe1890f6f9baed0254ab6351c04a/config.yaml",
+      "filename": "config.yaml",
+      "size": 987,
+      "sha256": "74ca708ce086bf68e97709ea6b3d91f14717921c04691e84043f0eb8fcc68e62"
+    },
+    {
+      "path": "models/dino/config.json",
+      "url": "https://huggingface.co/facebook/dino-vitb16/resolve/f205d5d8e640a89a2b8ef0369670dfc37cc07fc2/config.json",
+      "filename": "config.json",
+      "size": 454,
+      "sha256": "b87c0270b97db085fd82cf114a761fd0f62ae7914fbd407c752a2260646b689c"
+    }
+  ]
+}
